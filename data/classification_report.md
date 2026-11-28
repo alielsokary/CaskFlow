@@ -1,6 +1,6 @@
 # Daily classification update
 
-Generated 2026-11-27
+Generated 2026-11-28
 
 ## Summary
 
@@ -13,4 +13,4 @@ Generated 2026-11-27
 
 | token | primary | secondary | confidence | reason |
 |---|---|---|---|---|
-| `stablebar` | menuBar | utilities | 0.90 | StableBar is a customizable menu bar/status bar replacement for macOS, the core defining use case of the menuBar category. |
+| `bloopemail` | communication | - | 0.95 | Bloop.email is a native Mac email client for Gmail, Outlook, iCloud and IMAP accounts. |

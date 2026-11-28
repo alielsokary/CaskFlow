@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedDate": "2026-11-27",
-  "totalCasks": 5027,
+  "generatedDate": "2026-11-28",
+  "totalCasks": 5028,
   "categories": {
     "developerTools": {
       "displayName": "Developer Tools",
@@ -2241,6 +2241,10 @@
       "secondary": [
         "ai"
       ]
+    },
+    "bloopemail": {
+      "primary": "communication",
+      "secondary": []
     },
     "blu-ray-player": {
       "primary": "videoMedia",
