@@ -3492,6 +3492,13 @@
     "error": "timed out"
   },
   {
+    "token": "bloopemail",
+    "homepage": "https://bloop.email/",
+    "title": "Bloop.email: every inbox, one native Mac app",
+    "meta_desc": "A fast, native Mac mail app for Gmail, Outlook, iCloud, Yahoo and any IMAP account. Your mail goes straight from your provider to your Mac.",
+    "og_desc": "A fast, native Mac mail app for Gmail, Outlook, iCloud, Yahoo and any IMAP account. Your mail goes straight from your provider to your Mac."
+  },
+  {
     "token": "blu-ray-player",
     "homepage": "https://www.macblurayplayer.com/",
     "title": "Mac Blu-ray Player: Enjoy High-Quality Movies on Your Mac",
