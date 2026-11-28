@@ -52998,6 +52998,19 @@
       ],
       "extractionVersion": 5,
       "diagnostics": []
+    },
+    "bloopemail": {
+      "caskVersion": "1.7.60",
+      "sourceURL": "https://25aickwyk13jptn2.public.blob.vercel-storage.com/releases/Bloop.email-1.7.60.zip",
+      "artifactSHA256": "b0606c3ed8246a63f3afb0a6ec6d0b97af11e4fc31c710e87677052c0b00b17a",
+      "apps": [
+        {
+          "bundleName": "Bloop.email.app",
+          "bundleIdentifier": "email.bloop.app"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     }
   }
 }
