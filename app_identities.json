@@ -53011,6 +53011,19 @@
       ],
       "extractionVersion": 5,
       "diagnostics": []
+    },
+    "nextcloud-office": {
+      "caskVersion": "9.3.8,0",
+      "sourceURL": "https://download.nextcloud.com/office/desktopeditors/9.3.8/0/Nextcloud-Office-DesktopEditors-9.3.8-0-macos-arm64.dmg",
+      "artifactSHA256": "93845ab6af8873c187d23ba4a277df25bfd70cc6824936e6a817060044651fd3",
+      "apps": [
+        {
+          "bundleName": "Nextcloud Office.app",
+          "bundleIdentifier": "asc.nextcloud-office.Nextcloud-Office"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     }
   }
 }
