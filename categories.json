@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedDate": "2026-11-28",
-  "totalCasks": 5028,
+  "generatedDate": "2026-11-29",
+  "totalCasks": 5030,
   "categories": {
     "developerTools": {
       "displayName": "Developer Tools",
@@ -12983,6 +12983,12 @@
       "primary": "cloudStorage",
       "secondary": []
     },
+    "nextcloud-office": {
+      "primary": "officeTools",
+      "secondary": [
+        "cloudStorage"
+      ]
+    },
     "nextcloud-talk": {
       "primary": "communication",
       "secondary": []
@@ -19329,6 +19335,12 @@
       "secondary": []
     },
     "t3-code": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
+    "t3-code-cli": {
       "primary": "developerTools",
       "secondary": [
         "ai"
