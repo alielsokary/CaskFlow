@@ -53024,6 +53024,84 @@
       ],
       "extractionVersion": 5,
       "diagnostics": []
+    },
+    "texturecraft": {
+      "caskVersion": "0.6.1",
+      "sourceURL": "https://github.com/storytold/texturecraft/releases/download/v0.6.1/texturecraft-0.6.1-macos-universal.dmg",
+      "artifactSHA256": "581b51964b812b517f82fadc1876cbfa2aeb9a399137366fa7401b92bd6bdd2d",
+      "apps": [
+        {
+          "bundleName": "TextureCraft.app",
+          "bundleIdentifier": "ai.storyteller.texturecraft"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "localsr": {
+      "caskVersion": "0.6.4-beta",
+      "sourceURL": "https://github.com/HerRei/local-upscale/releases/download/v0.6.4-beta/LocalSR-v0.6.4-beta-macOS-arm64.dmg",
+      "artifactSHA256": "5929b887aa56b4189ef0083d816627fe86db21f4eb361585c759b4d152dc367e",
+      "apps": [
+        {
+          "bundleName": "LocalSR.app",
+          "bundleIdentifier": "com.localsr.desktop.next"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "floodtide": {
+      "caskVersion": "1.6.5",
+      "sourceURL": "https://bhopstudio.com/floodtide/downloads/Floodtide-1.6.5.dmg",
+      "artifactSHA256": "6dca0bc7fc4bf69f37df9f29c5a7b4a7452c3fc8bb5ce4eb9157a0f9663ad4b5",
+      "apps": [
+        {
+          "bundleName": "Floodtide.app",
+          "bundleIdentifier": "com.getfloodtide.floodtide"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "greycard": {
+      "caskVersion": "0.13.1",
+      "sourceURL": "https://github.com/jessolmstead/greycard/releases/download/v0.13.1/greycard-0.13.1-aarch64-macos.dmg",
+      "artifactSHA256": "c5daba09740f0c72ee0b549ad34c682296ce65596081eb20f2222a1e58df49d6",
+      "apps": [
+        {
+          "bundleName": "greycard.app",
+          "bundleIdentifier": "org.greycard.greycard"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "anicraft": {
+      "caskVersion": "0.3.0",
+      "sourceURL": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-macos-universal.dmg",
+      "artifactSHA256": "4f49f9a2a19d7ef870c6d18f3043fee90801322207e199094deb91d74825824e",
+      "apps": [
+        {
+          "bundleName": "AniCraft.app",
+          "bundleIdentifier": "ai.storyteller.anicraft"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "materialcraft": {
+      "caskVersion": "0.4.1",
+      "sourceURL": "https://github.com/storytold/materialcraft/releases/download/v0.4.1/materialcraft-0.4.1-macos-universal.dmg",
+      "artifactSHA256": "4ece1977ac21f034b10ac3e751c97349bf2b85e8432464d7714a2e0bd03543ec",
+      "apps": [
+        {
+          "bundleName": "MaterialCraft.app",
+          "bundleIdentifier": "ai.storyteller.materialcraft"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     }
   }
 }
