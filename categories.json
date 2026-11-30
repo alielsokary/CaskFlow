@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedDate": "2026-11-29",
-  "totalCasks": 5030,
+  "generatedDate": "2026-11-30",
+  "totalCasks": 5036,
   "categories": {
     "developerTools": {
       "displayName": "Developer Tools",
@@ -875,6 +875,12 @@
       "primary": "utilities",
       "secondary": [
         "securityPrivacy"
+      ]
+    },
+    "anicraft": {
+      "primary": "designGraphics",
+      "secondary": [
+        "videoMedia"
       ]
     },
     "anka-build-cloud-controller": {
@@ -6539,6 +6545,10 @@
       "primary": "communication",
       "secondary": []
     },
+    "floodtide": {
+      "primary": "utilities",
+      "secondary": []
+    },
     "floorp": {
       "primary": "browsers",
       "secondary": []
@@ -7791,6 +7801,10 @@
     },
     "gretl": {
       "primary": "scienceEducation",
+      "secondary": []
+    },
+    "greycard": {
+      "primary": "designGraphics",
       "secondary": []
     },
     "grid": {
@@ -10562,6 +10576,13 @@
       "primary": "utilities",
       "secondary": []
     },
+    "localsr": {
+      "primary": "videoMedia",
+      "secondary": [
+        "designGraphics",
+        "ai"
+      ]
+    },
     "localxpose": {
       "primary": "developerTools",
       "secondary": []
@@ -11417,6 +11438,12 @@
     "material-maker": {
       "primary": "designGraphics",
       "secondary": []
+    },
+    "materialcraft": {
+      "primary": "designGraphics",
+      "secondary": [
+        "developerTools"
+      ]
     },
     "mathcha-notebook": {
       "primary": "scienceEducation",
@@ -19854,6 +19881,12 @@
     "textual": {
       "primary": "communication",
       "secondary": []
+    },
+    "texturecraft": {
+      "primary": "designGraphics",
+      "secondary": [
+        "developerTools"
+      ]
     },
     "texturepacker": {
       "primary": "developerTools",
