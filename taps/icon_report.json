@@ -4720,26 +4720,6 @@
     "reason": "sha256 mismatch (got dd5d28dec45e...)",
     "attempts": 3
   },
-  "thebusydev/linux/firefox": {
-    "status": "no_icon",
-    "reason": "no app/suite/pkg artifact"
-  },
-  "thebusydev/linux/msedit": {
-    "status": "no_icon",
-    "reason": "no app/suite/pkg artifact"
-  },
-  "thebusydev/linux/paraview": {
-    "status": "no_icon",
-    "reason": "no app/suite/pkg artifact"
-  },
-  "thebusydev/linux/ventoy": {
-    "status": "no_icon",
-    "reason": "no app/suite/pkg artifact"
-  },
-  "thebusydev/linux/vscode": {
-    "status": "no_icon",
-    "reason": "no app/suite/pkg artifact"
-  },
   "thedavidweng/tap/canvas": {
     "status": "no_icon",
     "reason": "no app/suite/pkg artifact"
@@ -4917,10 +4897,6 @@
     "reason": "no app/suite/pkg artifact"
   },
   "ublue-os/experimental-tap/dataspell-linux": {
-    "status": "no_icon",
-    "reason": "no app/suite/pkg artifact"
-  },
-  "ublue-os/experimental-tap/devpod-linux": {
     "status": "no_icon",
     "reason": "no app/suite/pkg artifact"
   },
