@@ -328,12 +328,26 @@
     "meta_desc": "Rayburst is an open-source download manager for files, torrents and live streams, native on macOS, Windows and Linux.",
     "og_desc": "Redefining the open-source download manager"
   },
+  "anomalyco/tap/furiten": {
+    "token": "anomalyco/tap/furiten",
+    "homepage": "https://github.com/anomalyco/furiten",
+    "title": "GitHub - anomalyco/furiten: Spaced repetition flascards · GitHub",
+    "meta_desc": "Spaced repetition flascards. Contribute to anomalyco/furiten development by creating an account on GitHub.",
+    "og_desc": "Spaced repetition flascards. Contribute to anomalyco/furiten development by creating an account on GitHub."
+  },
   "anomalyco/tap/hex": {
     "token": "anomalyco/tap/hex",
     "homepage": "https://anoma.ly/hex/",
     "title": "Hex: voice dictation for Mac, Windows, and Linux",
     "meta_desc": "Hex is private, local voice dictation for Mac, Windows, and Linux. Hold a shortcut, speak, and Hex types what you said wherever your cursor is.",
     "og_desc": "Private, local voice dictation. Hold the shortcut, speak, and release."
+  },
+  "anomalyco/tap/spaceman": {
+    "token": "anomalyco/tap/spaceman",
+    "homepage": "https://anoma.ly/spaceman/",
+    "title": "Spaceman - a tiling window manager for macOS",
+    "meta_desc": "Spaceman is a fast tiling window manager for macOS on Apple silicon. Windows open side by side, nothing on top of anything else, across ten keyboard workspaces.",
+    "og_desc": "A fast macOS tiling window manager for Apple silicon. Side by side, nothing on top of anything else."
   },
   "anthropics/tap/ant": {
     "token": "anthropics/tap/ant",
@@ -1896,6 +1910,13 @@
     "meta_desc": "A node-based visual tool for organizing thoughts and notes in a non-linear way. - graphif/project-graph",
     "og_desc": "A node-based visual tool for organizing thoughts and notes in a non-linear way. - graphif/project-graph"
   },
+  "brewforge/chinese/qoder-cn": {
+    "token": "brewforge/chinese/qoder-cn",
+    "homepage": "https://qoder.com.cn/",
+    "title": "研发编程助手",
+    "meta_desc": "Qoder CN 是新一代 AI 编程平台，提供智能代码补全、AI 对话编程、自动代码生成等功能，支持 VS Code、JetBrains 等主流 IDE。免费下载体验。",
+    "og_desc": "Qoder CN 是新一代 AI 编程平台，提供智能代码补全、AI 对话编程、自动代码生成等功能，支持 VS Code、JetBrains 等主流 IDE。免费下载体验。"
+  },
   "brewforge/chinese/qoderwork-cn": {
     "token": "brewforge/chinese/qoderwork-cn",
     "homepage": "https://qoder.com.cn/qoderwork",
@@ -2241,6 +2262,13 @@
     "title": "GitHub - MxIris-LyricsX-Project/LyricsX: 🎶 Ultimate lyrics app for macOS. · GitHub",
     "meta_desc": "🎶 Ultimate lyrics app for macOS. Contribute to MxIris-LyricsX-Project/LyricsX development by creating an account on GitHub.",
     "og_desc": "🎶 Ultimate lyrics app for macOS. Contribute to MxIris-LyricsX-Project/LyricsX development by creating an account on GitHub."
+  },
+  "brewforge/extras/naive-chat": {
+    "token": "brewforge/extras/naive-chat",
+    "homepage": "https://naivechat.com/",
+    "title": "NaïveChat",
+    "meta_desc": "NaïveChat - The Efficiency AI Chat App",
+    "og_desc": ""
   },
   "brewforge/extras/next-ai-drawio": {
     "token": "brewforge/extras/next-ai-drawio",
@@ -2759,6 +2787,13 @@
     "meta_desc": "Install and update ChatGPT on supported Ubuntu, Debian, Fedora, and Arch Linux desktop distributions",
     "og_desc": "Install and update ChatGPT on supported Ubuntu, Debian, Fedora, and Arch Linux desktop distributions"
   },
+  "chakachakakhan/tap/claude-desktop-linux": {
+    "token": "chakachakakhan/tap/claude-desktop-linux",
+    "homepage": "https://code.claude.com/docs/en/desktop-linux",
+    "title": "Claude Desktop on Linux (beta) - Claude Code Docs",
+    "meta_desc": "Install and update the Claude desktop app on Ubuntu and Debian",
+    "og_desc": "Install and update the Claude desktop app on Ubuntu and Debian"
+  },
   "chakachakakhan/tap/emacs-pgtk-linux": {
     "token": "chakachakakhan/tap/emacs-pgtk-linux",
     "homepage": "https://www.gnu.org/software/emacs/",
@@ -2775,6 +2810,13 @@
   },
   "chakachakakhan/tap/opencodex": {
     "token": "chakachakakhan/tap/opencodex",
+    "homepage": "https://github.com/lidge-jun/opencodex",
+    "title": "GitHub - lidge-jun/opencodex: Universal provider proxy for OpenAI Codex & Claude Code - use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama...) with Codex CLI, App, SDK, and Claude Code · GitHub",
+    "meta_desc": "Universal provider proxy for OpenAI Codex & Claude Code - use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama...) with Codex CLI, App, SDK, and Claude Code - lidge-jun/opencodex",
+    "og_desc": "Universal provider proxy for OpenAI Codex & Claude Code - use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama...) with Codex CLI, App, SDK, and Claude Code - lidge-jun/opencodex"
+  },
+  "chakachakakhan/tap/opencodex-cli": {
+    "token": "chakachakakhan/tap/opencodex-cli",
     "homepage": "https://github.com/lidge-jun/opencodex",
     "title": "GitHub - lidge-jun/opencodex: Universal provider proxy for OpenAI Codex & Claude Code - use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama...) with Codex CLI, App, SDK, and Claude Code · GitHub",
     "meta_desc": "Universal provider proxy for OpenAI Codex & Claude Code - use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama...) with Codex CLI, App, SDK, and Claude Code - lidge-jun/opencodex",
@@ -3072,6 +3114,13 @@
   },
   "codeforreal1/tap/compresso@4.2.0": {
     "token": "codeforreal1/tap/compresso@4.2.0",
+    "homepage": "https://github.com/codeforreal1/compressO",
+    "title": "GitHub - codeforreal1/compressO: Convert any video/image/audio into a tiny size. 100% free & open-source. Available for Mac, Windows & Linux. · GitHub",
+    "meta_desc": "Convert any video/image/audio into a tiny size. 100% free & open-source. Available for Mac, Windows & Linux. - codeforreal1/compressO",
+    "og_desc": "Convert any video/image/audio into a tiny size. 100% free & open-source. Available for Mac, Windows & Linux. - codeforreal1/compressO"
+  },
+  "codeforreal1/tap/compresso@4.3.0": {
+    "token": "codeforreal1/tap/compresso@4.3.0",
     "homepage": "https://github.com/codeforreal1/compressO",
     "title": "GitHub - codeforreal1/compressO: Convert any video/image/audio into a tiny size. 100% free & open-source. Available for Mac, Windows & Linux. · GitHub",
     "meta_desc": "Convert any video/image/audio into a tiny size. 100% free & open-source. Available for Mac, Windows & Linux. - codeforreal1/compressO",
@@ -3714,6 +3763,13 @@
   },
   "docker/tap/sbx@0.54.0": {
     "token": "docker/tap/sbx@0.54.0",
+    "homepage": "https://github.com/docker/sbx-releases",
+    "title": "GitHub - docker/sbx-releases: Docker Sandboxes run AI coding agents in isolated environments on your machine or on Docker-managed cloud infrastructure · GitHub",
+    "meta_desc": "Docker Sandboxes run AI coding agents in isolated environments on your machine or on Docker-managed cloud infrastructure - docker/sbx-releases",
+    "og_desc": "Docker Sandboxes run AI coding agents in isolated environments on your machine or on Docker-managed cloud infrastructure - docker/sbx-releases"
+  },
+  "docker/tap/sbx@0.54.1": {
+    "token": "docker/tap/sbx@0.54.1",
     "homepage": "https://github.com/docker/sbx-releases",
     "title": "GitHub - docker/sbx-releases: Docker Sandboxes run AI coding agents in isolated environments on your machine or on Docker-managed cloud infrastructure · GitHub",
     "meta_desc": "Docker Sandboxes run AI coding agents in isolated environments on your machine or on Docker-managed cloud infrastructure - docker/sbx-releases",
@@ -5520,6 +5576,13 @@
     "meta_desc": "Verso for Immich: your Immich library on the Linux desktop, a GTK gallery with the library as a drive in Files. Releases and installation (brew install jakobhviid/tap/verso). - jakobhviid/verso-releases",
     "og_desc": "Verso for Immich: your Immich library on the Linux desktop, a GTK gallery with the library as a drive in Files. Releases and installation (brew install jakobhviid/tap/verso). - jakobhviid/verso-rel..."
   },
+  "jakobhviid/tap/verso@beta": {
+    "token": "jakobhviid/tap/verso@beta",
+    "homepage": "https://jakob.hviid.phd/verso/",
+    "title": "Verso for Immich: your Immich library in a native app on the iPhone, the iPad, the Apple TV, the Mac and Linux",
+    "meta_desc": "Verso is a native app for a self-hosted Immich library on the iPhone, the iPad, the Apple TV, the Mac and the Linux desktop: browse, search, organise and share it, back your phone up to it, and keep the whole library as a drive in Files or Finder. Free and MIT licensed. Unofficial and independent.",
+    "og_desc": "Your Immich library in a native app on the iPhone, the iPad, the Apple TV, the Mac and the Linux desktop. Unofficial and independent."
+  },
   "jandedobbeleer/oh-my-posh/oh-my-posh": {
     "token": "jandedobbeleer/oh-my-posh/oh-my-posh",
     "homepage": "https://ohmyposh.dev",
@@ -6641,6 +6704,20 @@
     "meta_desc": "Loops is the email platform for SaaS teams and their agents. Send marketing, product, and transactional email from one contact record. Start for free.",
     "og_desc": "Loops is the email platform for SaaS teams and their agents. Send marketing, product, and transactional email from one contact record. Start for free."
   },
+  "loops-so/tap/loops@0.15.0": {
+    "token": "loops-so/tap/loops@0.15.0",
+    "homepage": "https://loops.so",
+    "title": "Loops | Email Platform for SaaS: Marketing & Transactional",
+    "meta_desc": "Loops is the email platform for SaaS teams and their agents. Send marketing, product, and transactional email from one contact record. Start for free.",
+    "og_desc": "Loops is the email platform for SaaS teams and their agents. Send marketing, product, and transactional email from one contact record. Start for free."
+  },
+  "loops-so/tap/loops@0.16.0": {
+    "token": "loops-so/tap/loops@0.16.0",
+    "homepage": "https://loops.so",
+    "title": "Loops | Email Platform for SaaS: Marketing & Transactional",
+    "meta_desc": "Loops is the email platform for SaaS teams and their agents. Send marketing, product, and transactional email from one contact record. Start for free.",
+    "og_desc": "Loops is the email platform for SaaS teams and their agents. Send marketing, product, and transactional email from one contact record. Start for free."
+  },
   "loops-so/tap/loops@0.2.0": {
     "token": "loops-so/tap/loops@0.2.0",
     "homepage": "https://loops.so",
@@ -6731,6 +6808,13 @@
     "title": "Loops | Email Platform for SaaS: Marketing & Transactional",
     "meta_desc": "Loops is the email platform for SaaS teams and their agents. Send marketing, product, and transactional email from one contact record. Start for free.",
     "og_desc": "Loops is the email platform for SaaS teams and their agents. Send marketing, product, and transactional email from one contact record. Start for free."
+  },
+  "lu-zhengda/tap/fold": {
+    "token": "lu-zhengda/tap/fold",
+    "homepage": "https://github.com/lu-zhengda/fold",
+    "title": "GitHub - lu-zhengda/fold: A local clipboard history app for macOS · GitHub",
+    "meta_desc": "A local clipboard history app for macOS. Contribute to lu-zhengda/fold development by creating an account on GitHub.",
+    "og_desc": "A local clipboard history app for macOS. Contribute to lu-zhengda/fold development by creating an account on GitHub."
   },
   "lu-zhengda/tap/toggle": {
     "token": "lu-zhengda/tap/toggle",
@@ -7498,6 +7582,13 @@
     "meta_desc": "Free and open-source iOS device manager for macOS. Browse backups, export messages, extract photos, manage apps - no subscriptions, no iCloud lock-in. - momenbasel/Phosphor",
     "og_desc": "Free and open-source iOS device manager for macOS. Browse backups, export messages, extract photos, manage apps - no subscriptions, no iCloud lock-in. - momenbasel/Phosphor"
   },
+  "momenbasel/puresnitch/purefence": {
+    "token": "momenbasel/puresnitch/purefence",
+    "homepage": "https://github.com/momenbasel/purefence",
+    "title": "GitHub - momenbasel/purefence: Free, open-source application firewall for macOS. Little Snitch alternative with zero telemetry. Native SwiftUI world map, rules manager, DNS over HTTPS, pf-based blocking. Signed, notarized, MIT licensed. · GitHub",
+    "meta_desc": "Free, open-source application firewall for macOS. Little Snitch alternative with zero telemetry. Native SwiftUI world map, rules manager, DNS over HTTPS, pf-based blocking. Signed, notarized, MIT licensed. - momenbasel/purefence",
+    "og_desc": "Free, open-source application firewall for macOS. Little Snitch alternative with zero telemetry. Native SwiftUI world map, rules manager, DNS over HTTPS, pf-based blocking. Signed, notarized, MIT l..."
+  },
   "momenbasel/puresnitch/puresnitch": {
     "token": "momenbasel/puresnitch/puresnitch",
     "homepage": "https://github.com/momenbasel/puresnitch",
@@ -7649,6 +7740,13 @@
     "title": "Install naisdevice - Nais",
     "meta_desc": "Nais documentation - The application platform for the Norwegian government",
     "og_desc": "Nais documentation - The application platform for the Norwegian government"
+  },
+  "nanako0129/tap/bopomola": {
+    "token": "nanako0129/tap/bopomola",
+    "homepage": "https://bopomola.nyanako.com/",
+    "title": "善解輸入法（BopoMola）｜開源 macOS 注音輸入法，打完一整句不用回頭改同音字",
+    "meta_desc": "善解輸入法（BopoMola）是開源（Apache-2.0）的 macOS 注音輸入法，需要 macOS 26 與 Apple 晶片。看游標前文整句解碼（每鍵 p95 1.9 ms），停頓時本機小模型重排前 8 名；除了檢查更新，善解不連網。",
+    "og_desc": "善解輸入法（BopoMola）：看游標前文整句解碼，停頓時本機小模型重排。開源 Apache-2.0，支援 macOS 26 以上與 Apple 晶片。"
   },
   "nanako0129/tap/limpet": {
     "token": "nanako0129/tap/limpet",
@@ -8415,6 +8513,13 @@
     "title": "Fader - per-app volume & audio output switcher for Mac",
     "meta_desc": "Free, open-source macOS menu bar app: per-app volume faders, one-click output switching, audio on two devices at once. Zero telemetry. macOS 15+, Apple silicon.",
     "og_desc": "Free, open-source macOS menu bar app: per-app volume faders, one-click output switching, audio on two devices at once. Zero telemetry. macOS 15+, Apple silicon."
+  },
+  "pantafive/tap/stenografista": {
+    "token": "pantafive/tap/stenografista",
+    "homepage": "https://stenografista.com/",
+    "title": "Stenografista - AI Meeting Summaries for macOS",
+    "meta_desc": "Record a call or import audio and video. Read the transcript by speaker, listen to a passage, or open the meeting summary.",
+    "og_desc": "Record a call or import audio and video. Read the transcript by speaker, listen to a passage, or open the meeting summary."
   },
   "pantsbuild/tap/pants": {
     "token": "pantsbuild/tap/pants",
@@ -13479,6 +13584,13 @@
     "meta_desc": "SuperCmd is a fast, native macOS launcher built in Swift with AI agents, unlimited clipboard history, snippets, window management, and Raycast extensions.",
     "og_desc": "A fast, native Mac launcher with AI agents, unlimited clipboard history, window management, snippets, and Raycast extensions."
   },
+  "supersonic-app/supersonic/supersonic": {
+    "token": "supersonic-app/supersonic/supersonic",
+    "homepage": "https://github.com/dweymouth/supersonic",
+    "title": "GitHub - supersonic-app/supersonic: A lightweight and full-featured cross-platform desktop client for self-hosted music servers · GitHub",
+    "meta_desc": "A lightweight and full-featured cross-platform desktop client for self-hosted music servers - supersonic-app/supersonic",
+    "og_desc": "A lightweight and full-featured cross-platform desktop client for self-hosted music servers - supersonic-app/supersonic"
+  },
   "surgedm/tap/surge": {
     "token": "surgedm/tap/surge",
     "homepage": "https://github.com/SurgeDM/Surge",
@@ -13633,6 +13745,13 @@
     "meta_desc": "Dragon App is a small studio reviving beloved, discontinued macOS apps as fast, native, open-source rebuilds - ClipMenu 2, Yahoo! KeyKey 2, and Ice 2.",
     "og_desc": "Dragon App is a small studio reviving beloved, discontinued macOS apps as fast, native, open-source rebuilds - ClipMenu 2, Yahoo! KeyKey 2, and Ice 2."
   },
+  "teddychan/tap/display-control": {
+    "token": "teddychan/tap/display-control",
+    "homepage": "https://github.com/teddychan/display-control-macos",
+    "title": "GitHub - teddychan/display-control-macos · GitHub",
+    "meta_desc": "Contribute to teddychan/display-control-macos development by creating an account on GitHub.",
+    "og_desc": "Contribute to teddychan/display-control-macos development by creating an account on GitHub."
+  },
   "teddychan/tap/dragon-sample-app": {
     "token": "teddychan/tap/dragon-sample-app",
     "homepage": "https://www.dragonapp.com/",
@@ -13703,8 +13822,22 @@
     "meta_desc": "The independent browser that has your back. Firefox blocks trackers, has a free built-in VPN, puts you in control of AI, and never sells your personal data.",
     "og_desc": "The independent browser that has your back. Firefox blocks trackers, has a free built-in VPN, puts you in control of AI, and never sells your personal data."
   },
+  "thebusydev/linux/firefox-linux": {
+    "token": "thebusydev/linux/firefox-linux",
+    "homepage": "https://www.mozilla.org/firefox/",
+    "title": "Firefox: The fast, private browser that keeps you safe - Firefox.com",
+    "meta_desc": "The independent browser that has your back. Firefox blocks trackers, has a free built-in VPN, puts you in control of AI, and never sells your personal data.",
+    "og_desc": "The independent browser that has your back. Firefox blocks trackers, has a free built-in VPN, puts you in control of AI, and never sells your personal data."
+  },
   "thebusydev/linux/msedit": {
     "token": "thebusydev/linux/msedit",
+    "homepage": "https://github.com/microsoft/edit",
+    "title": "GitHub - microsoft/edit: We all edit. · GitHub",
+    "meta_desc": "We all edit. Contribute to microsoft/edit development by creating an account on GitHub.",
+    "og_desc": "We all edit. Contribute to microsoft/edit development by creating an account on GitHub."
+  },
+  "thebusydev/linux/msedit-linux": {
+    "token": "thebusydev/linux/msedit-linux",
     "homepage": "https://github.com/microsoft/edit",
     "title": "GitHub - microsoft/edit: We all edit. · GitHub",
     "meta_desc": "We all edit. Contribute to microsoft/edit development by creating an account on GitHub.",
@@ -13717,8 +13850,22 @@
     "meta_desc": "ParaView was developed to analyze extremely large datasets using distributed memory computing resources. It can be run on supercomputers to analyze datasets of petascale size as well as on laptops for smaller data.",
     "og_desc": "ParaView was developed to analyze extremely large datasets using distributed memory computing resources. It can be run on supercomputers to analyze datasets of petascale size as well as on laptops for smaller data."
   },
+  "thebusydev/linux/paraview-linux": {
+    "token": "thebusydev/linux/paraview-linux",
+    "homepage": "https://www.paraview.org/",
+    "title": "ParaView - Open-source, multi-platform data analysis and visualization application",
+    "meta_desc": "ParaView was developed to analyze extremely large datasets using distributed memory computing resources. It can be run on supercomputers to analyze datasets of petascale size as well as on laptops for smaller data.",
+    "og_desc": "ParaView was developed to analyze extremely large datasets using distributed memory computing resources. It can be run on supercomputers to analyze datasets of petascale size as well as on laptops for smaller data."
+  },
   "thebusydev/linux/ventoy": {
     "token": "thebusydev/linux/ventoy",
+    "homepage": "https://www.ventoy.net/",
+    "title": "Ventoy",
+    "meta_desc": "",
+    "og_desc": ""
+  },
+  "thebusydev/linux/ventoy-linux": {
+    "token": "thebusydev/linux/ventoy-linux",
     "homepage": "https://www.ventoy.net/",
     "title": "Ventoy",
     "meta_desc": "",
@@ -13730,6 +13877,20 @@
     "title": "Visual Studio Code - Build what comes next",
     "meta_desc": "Code with precision, collaborate with agents, orchestrate a team of them, and continue your work wherever you are with Visual Studio Code.",
     "og_desc": "Code with precision, collaborate with agents, and continue your work wherever you are with Visual Studio Code."
+  },
+  "thebusydev/linux/vscode-linux": {
+    "token": "thebusydev/linux/vscode-linux",
+    "homepage": "https://code.visualstudio.com/",
+    "title": "Visual Studio Code - Build what comes next",
+    "meta_desc": "Code with precision, collaborate with agents, orchestrate a team of them, and continue your work wherever you are with Visual Studio Code.",
+    "og_desc": "Code with precision, collaborate with agents, and continue your work wherever you are with Visual Studio Code."
+  },
+  "thebusydev/linux/vscodium-linux": {
+    "token": "thebusydev/linux/vscodium-linux",
+    "homepage": "https://vscodium.com/",
+    "title": "VSCodium - Open Source Binaries of VSCode",
+    "meta_desc": "Free/Libre Open Source Software Binaries of VSCode",
+    "og_desc": ""
   },
   "thedavidweng/tap/apple-say": {
     "token": "thedavidweng/tap/apple-say",
