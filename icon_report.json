@@ -1917,7 +1917,7 @@
     "status": "no_icon",
     "reason": "unsupported container: 4.8.3-0-202609070646opensource.7z",
     "attempts": 0,
-    "updated": "2026-09-20"
+    "updated": "2026-11-30"
   },
   "quarto": {
     "status": "no_icon",
@@ -2572,6 +2572,12 @@
     "reason": "download failed: curl: (56) The requested URL returned error: 404",
     "attempts": 5,
     "updated": "2026-09-01"
+  },
+  "voicemod": {
+    "status": "failed",
+    "reason": "ditto failed: ditto: Couldn't read PKZip signature",
+    "attempts": 1,
+    "updated": "2026-11-30"
   },
   "volta-app": {
     "status": "failed",
