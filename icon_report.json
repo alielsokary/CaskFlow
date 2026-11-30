@@ -1709,6 +1709,12 @@
     "attempts": 0,
     "updated": "2026-10-13"
   },
+  "oversight": {
+    "status": "no_icon",
+    "reason": "only installer/updater apps in artifact",
+    "attempts": 0,
+    "updated": "2026-11-30"
+  },
   "p4": {
     "status": "no_icon",
     "reason": "CLI-only cask -- app renders a CLI tile by design",

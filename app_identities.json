@@ -6201,17 +6201,17 @@
       "diagnostics": []
     },
     "tabularis": {
-      "caskVersion": "0.24.0",
-      "sourceURL": "https://github.com/TabularisDB/tabularis/releases/download/v0.24.0/tabularis_0.24.0_aarch64.dmg",
-      "artifactSHA256": "433968aa2042b253a82785e301e21589b4b10e0e943faea3f5b4bcd22dd606aa",
-      "apps": [],
-      "extractionVersion": 2,
-      "diagnostics": [
+      "caskVersion": "0.34.0",
+      "sourceURL": "https://github.com/TabularisDB/tabularis/releases/download/v0.34.0/tabularis_0.34.0_aarch64.dmg",
+      "artifactSHA256": "8a2c51e44cd89f841db6e1a507d3d4fc02713f67e3e1b5b4a2e1e7775501df3f",
+      "apps": [
         {
-          "artifact": "tabularis.app",
-          "reason": "unsupported CFBundleIdentifier: 'tabularis'"
+          "bundleName": "tabularis.app",
+          "bundleIdentifier": "tabularis"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "jan": {
       "caskVersion": "0.8.4",
@@ -6672,15 +6672,17 @@
       ]
     },
     "paraview": {
-      "caskVersion": "6.1.1,MPI-OSX11.0-Python3.12",
-      "sourceURL": "https://www.paraview.org/paraview-downloads/download.php?submit=Download&version=v6.1&type=binary&os=macOS&downloadFile=ParaView-6.1.1-MPI-OSX11.0-Python3.12-arm64.dmg",
-      "artifactSHA256": "d6066631ed3dbd5bc237f611bc3fae13bfef3f15229e8e5b993716ab4a19ec30",
+      "caskVersion": "6.2.1,MPI-OSX11.0-Python3.12",
+      "sourceURL": "https://www.paraview.org/paraview-downloads/download.php?submit=Download&version=v6.2&type=binary&os=macOS%20Silicon&downloadFile=ParaView-6.2.1-MPI-OSX11.0-Python3.12-arm64.dmg",
+      "artifactSHA256": "14ab14fb68adab31677c21c008a2d987145093b001ac2424c7a025dc6d765b57",
       "apps": [
         {
-          "bundleName": "ParaView-6.1.1.app",
+          "bundleName": "ParaView-6.2.1.app",
           "bundleIdentifier": "org.paraview.ParaView"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "openinterminal": {
       "caskVersion": "2.3.9",
@@ -8678,14 +8680,14 @@
       "caskVersion": "5.57",
       "sourceURL": "https://pages.uoregon.edu/koch/texshop/texshop-64/texshop557.zip",
       "artifactSHA256": "08aa26a5dfacfa67bacedbc73d57fe07b64dcfe49e9fab34a3be1dc5372d20d4",
-      "apps": [],
-      "extractionVersion": 2,
-      "diagnostics": [
+      "apps": [
         {
-          "artifact": "TeXShop.app",
-          "reason": "unsupported CFBundleIdentifier: 'TeXShop'"
+          "bundleName": "TeXShop.app",
+          "bundleIdentifier": "TeXShop"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "lark": {
       "caskVersion": "8.0.3,eee2e5a8",
@@ -9029,17 +9031,17 @@
       ]
     },
     "modrinth": {
-      "caskVersion": "0.21.4",
-      "sourceURL": "https://launcher-files.modrinth.com/versions/0.21.4/macos/Modrinth%20App_0.21.4_universal.dmg",
-      "artifactSHA256": "72fbe25e951e57c77cefbe28d021a313e01dc4db5e4c01ba037cacfe47d133c7",
-      "apps": [],
-      "extractionVersion": 2,
-      "diagnostics": [
+      "caskVersion": "0.23.5",
+      "sourceURL": "https://launcher-files.modrinth.com/versions/0.23.5/macos/Modrinth%20App_0.23.5_universal.dmg",
+      "artifactSHA256": "4575bef6ae1ef2012d5e6d9e46a5426eb6adc90d6f588959e50eec3e3879caf7",
+      "apps": [
         {
-          "artifact": "Modrinth App.app",
-          "reason": "unsupported CFBundleIdentifier: 'ModrinthApp'"
+          "bundleName": "Modrinth App.app",
+          "bundleIdentifier": "ModrinthApp"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "numi": {
       "caskVersion": "3.32.721",
@@ -9836,15 +9838,17 @@
       ]
     },
     "tldraw": {
-      "caskVersion": "1.19.1",
-      "sourceURL": "https://github.com/tldraw/tldraw-offline/releases/download/v1.19.1/tldraw-offline-mac-universal.dmg",
-      "artifactSHA256": "be40c42a2e72f1859eefe9c381cc7e536a8c291eaa4a1594805dae95869d1d39",
+      "caskVersion": "1.25.0",
+      "sourceURL": "https://github.com/tldraw/tldraw-office/releases/download/v1.25.0/tldraw-office-mac-universal.dmg",
+      "artifactSHA256": "4a681cdd40d4764b6a8c314990a51a53efff8fa42dd686d60ca46e097b5272ab",
       "apps": [
         {
-          "bundleName": "tldraw offline.app",
+          "bundleName": "tldraw office.app",
           "bundleIdentifier": "com.tldraw.desktop"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "megasync": {
       "caskVersion": "6.6.1.0",
@@ -9928,17 +9932,17 @@
       ]
     },
     "ultimaker-cura": {
-      "caskVersion": "5.13.0",
-      "sourceURL": "https://github.com/Ultimaker/Cura/releases/download/5.13.0/UltiMaker-Cura-5.13.0-macos-ARM64.dmg",
-      "artifactSHA256": "1483806486a19728bc0f363f847d75be3f179ea43c7f074bfc327f5b5c6e05ad",
-      "apps": [],
-      "extractionVersion": 2,
-      "diagnostics": [
+      "caskVersion": "5.14.0",
+      "sourceURL": "https://github.com/Ultimaker/Cura/releases/download/5.14.0/UltiMaker-Cura-5.14.0-macos-ARM64.dmg",
+      "artifactSHA256": "b517488218c134ef36a7845540dd0778205ffedb24f83f0ee41f67423ffcbf21",
+      "apps": [
         {
-          "artifact": "UltiMaker Cura.app",
-          "reason": "unsupported CFBundleIdentifier: 'nl.ultimaker.cura_UltiMaker_Cura'"
+          "bundleName": "UltiMaker Cura.app",
+          "bundleIdentifier": "nl.ultimaker.cura_UltiMaker_Cura"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "jumpcut": {
       "caskVersion": "0.84",
@@ -11161,17 +11165,17 @@
       ]
     },
     "idevice-pair": {
-      "caskVersion": "1.1.0",
-      "sourceURL": "https://github.com/jkcoxson/idevice_pair/releases/download/v1.1.0/idevice_pair--macos-universal.dmg",
-      "artifactSHA256": "9ff54171dccdb0a9b0e72ec89e43a479823c53ee54c2121fe9f053cc2cb940ce",
-      "apps": [],
-      "extractionVersion": 2,
-      "diagnostics": [
+      "caskVersion": "1.2.0",
+      "sourceURL": "https://github.com/jkcoxson/idevice_pair/releases/download/v1.2.0/idevice_pair--macos-universal.dmg",
+      "artifactSHA256": "b3a7039d5ea0b93b0c1ae931ddac15de68639d325bd16cbd654b0423e897a59e",
+      "apps": [
         {
-          "artifact": "idevice_pair.app",
-          "reason": "unsupported CFBundleIdentifier: 'com.jkcoxson.idevice_pair'"
+          "bundleName": "idevice_pair.app",
+          "bundleIdentifier": "com.jkcoxson.idevice_pair"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "sakura": {
       "caskVersion": "3.2.0",
@@ -11207,17 +11211,17 @@
       ]
     },
     "youtube-to-mp3": {
-      "caskVersion": "3.9.23",
+      "caskVersion": "3.9.24",
       "sourceURL": "https://www.mediahuman.net/files/YouTubeToMP3-arm.dmg",
-      "artifactSHA256": "27f0e77915874d8697be62b8375f3191a9bfea27e0b6205d8493835e1da34f58",
-      "apps": [],
-      "extractionVersion": 2,
-      "diagnostics": [
+      "artifactSHA256": "17e07b8b30327ab50ff416589d5ab7ef7c8b0293b29d7a83c65341aa5eabe43f",
+      "apps": [
         {
-          "artifact": "YouTube to MP3.app",
-          "reason": "unsupported CFBundleIdentifier: 'com.mediahuman.YouTube to MP3'"
+          "bundleName": "YouTube to MP3.app",
+          "bundleIdentifier": "com.mediahuman.YouTube to MP3"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "fresh": {
       "caskVersion": "4.0.7",
@@ -11420,17 +11424,17 @@
       ]
     },
     "electrum": {
-      "caskVersion": "4.8.2",
-      "sourceURL": "https://download.electrum.org/4.8.2/electrum-4.8.2.dmg",
-      "artifactSHA256": "d0715488995ea671a3ac3f382a0ebf9aefb0c1430871940b35718a56a01d5311",
-      "apps": [],
-      "extractionVersion": 2,
-      "diagnostics": [
+      "caskVersion": "4.8.4",
+      "sourceURL": "https://download.electrum.org/4.8.4/electrum-4.8.4.dmg",
+      "artifactSHA256": "f0cd2d62961fb7e528fe05b7899ce1836118453ca17cf3c5205e91c936820832",
+      "apps": [
         {
-          "artifact": "Electrum.app",
-          "reason": "unsupported CFBundleIdentifier: 'Electrum'"
+          "bundleName": "Electrum.app",
+          "bundleIdentifier": "Electrum"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "sameboy": {
       "caskVersion": "1.0.3",
@@ -11659,17 +11663,17 @@
       ]
     },
     "mstystudio": {
-      "caskVersion": "2.9.11",
-      "sourceURL": "https://next-assets.msty.studio/app/latest/mac/MstyStudio_arm64.dmg",
-      "artifactSHA256": "ee527eac78dfc9c7c84ac8812802d261518a6eeb827b9851d84d42afb299316e",
-      "apps": [],
-      "extractionVersion": 2,
-      "diagnostics": [
+      "caskVersion": "3.0.1",
+      "sourceURL": "https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_arm64.dmg",
+      "artifactSHA256": "477dadbe39f782ec7286150801680fac801ec29787ec6ecc770b726fbff8542f",
+      "apps": [
         {
-          "artifact": "MstyStudio.app",
-          "reason": "unsupported CFBundleIdentifier: 'MstyStudio'"
+          "bundleName": "MstyStudio.app",
+          "bundleIdentifier": "MstyStudio"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "rapidapi": {
       "caskVersion": "4.5.5",
@@ -11826,17 +11830,17 @@
       ]
     },
     "wifi-explorer": {
-      "caskVersion": "3.6.9",
-      "sourceURL": "https://www.intuitibits.com/downloads/WiFiExplorer_3.6.9.dmg",
-      "artifactSHA256": "8c5841dcd4427ecb1bb6b77c05fb22ef1ccb082e73aa2701ff710ad00df9ceee",
-      "apps": [],
-      "extractionVersion": 2,
-      "diagnostics": [
+      "caskVersion": "3.7",
+      "sourceURL": "https://www.intuitibits.com/downloads/WiFiExplorer_3.7.dmg",
+      "artifactSHA256": "e36c45d96958dd5387367a1e008913838677b238caa64ae0e8cd4d04a1f55589",
+      "apps": [
         {
-          "artifact": "WiFi Explorer.app",
-          "reason": "unsupported CFBundleIdentifier: 'wifiexplorer'"
+          "bundleName": "WiFi Explorer.app",
+          "bundleIdentifier": "wifiexplorer"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "powerphotos": {
       "caskVersion": "3.4.7",
@@ -12136,17 +12140,17 @@
       ]
     },
     "mediahuman-audio-converter": {
-      "caskVersion": "2.3.8",
+      "caskVersion": "2.4.1",
       "sourceURL": "https://www.mediahuman.com/files/MHAudioConverter-arm.dmg",
-      "artifactSHA256": "ee67a54648cde4debededa4ae995047557fad8274ca4598cf8f47b9c0f45486f",
-      "apps": [],
-      "extractionVersion": 2,
-      "diagnostics": [
+      "artifactSHA256": "758c5db2b03875d29522b69e84671ea61faa0f04129ae9b08218531b8918fee2",
+      "apps": [
         {
-          "artifact": "MediaHuman Audio Converter.app",
-          "reason": "unsupported CFBundleIdentifier: 'com.mediahuman.Audio Converter'"
+          "bundleName": "MediaHuman Audio Converter.app",
+          "bundleIdentifier": "com.mediahuman.AudioConverter"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "easy-move+resize": {
       "caskVersion": "1.8.1",
@@ -12613,17 +12617,17 @@
       ]
     },
     "blockbench": {
-      "caskVersion": "5.2.0",
-      "sourceURL": "https://github.com/JannisX11/blockbench/releases/download/v5.2.0/Blockbench_arm64_5.2.0.dmg",
-      "artifactSHA256": "9f9fa9813b2845390b5c056e901f8c0c3a19cc5e78918bd2614f76b330424f25",
-      "apps": [],
-      "extractionVersion": 2,
-      "diagnostics": [
+      "caskVersion": "5.2.4",
+      "sourceURL": "https://github.com/JannisX11/blockbench/releases/download/v5.2.4/Blockbench_arm64_5.2.4.dmg",
+      "artifactSHA256": "0076145d63597d860f80b37fa4481b1104fa3c872a38204ce99c122bf62d377f",
+      "apps": [
         {
-          "artifact": "Blockbench.app",
-          "reason": "unsupported CFBundleIdentifier: 'blockbench'"
+          "bundleName": "Blockbench.app",
+          "bundleIdentifier": "blockbench"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "netiquette": {
       "caskVersion": "2.3.0",
@@ -12780,15 +12784,17 @@
       ]
     },
     "elgato-control-center": {
-      "caskVersion": "1.9,20829",
-      "sourceURL": "https://edge.elgato.com/egc/macos/eccm/1.9/ElgatoControlCenter-1.9.20829.app.zip",
-      "artifactSHA256": "0bb521ee9413ca48aa0fa85db07fd98f1301490bab9001d003a06960681fc0a1",
+      "caskVersion": "1.9.2,21032",
+      "sourceURL": "https://edge.elgato.com/egc/macos/eccm/1.9.2/ElgatoControlCenter-1.9.2.21032.app.zip",
+      "artifactSHA256": "77d332b5c04ced0843b05c2981a6988b25b22d047ed0e8ce52614c5c8479cd23",
       "apps": [
         {
-          "bundleName": "Elgato Control Center.app",
+          "bundleName": "ControlCenter.app",
           "bundleIdentifier": "com.corsair.ControlCenter"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "yattee": {
       "caskVersion": "1.5.1",
@@ -13066,17 +13072,17 @@
       ]
     },
     "octarine": {
-      "caskVersion": "0.53.0",
-      "sourceURL": "https://pub-3d35bc018fc54f11bde129e3e73e8002.r2.dev/0.53.0/arm/octarine_0.53.0_aarch64.dmg",
-      "artifactSHA256": "f9789d432b8496e4ff803ccba7128829c97f5cfb26e564ad99e3f30a76d8714f",
-      "apps": [],
-      "extractionVersion": 2,
-      "diagnostics": [
+      "caskVersion": "0.59.0",
+      "sourceURL": "https://downloads.octarine.app/0.59.0/arm/octarine_0.59.0_aarch64.dmg",
+      "artifactSHA256": "78746637f55388e87fc27684ca87c77e963d0f8ff0e1ef69962718cf7fa78909",
+      "apps": [
         {
-          "artifact": "Octarine.app",
-          "reason": "unsupported CFBundleIdentifier: 'Octarine'"
+          "bundleName": "Octarine.app",
+          "bundleIdentifier": "Octarine"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "xkey": {
       "caskVersion": "1.2.25,20260919.1",
@@ -14159,17 +14165,17 @@
       ]
     },
     "koharu": {
-      "caskVersion": "0.83.4",
-      "sourceURL": "https://github.com/mayocream/koharu/releases/download/0.83.4/koharu_0.83.4_aarch64.dmg",
-      "artifactSHA256": "731af6c2c1716ddb8a0bae49b5f5aee10e54563b919667b92e21b8ed28c2b10f",
-      "apps": [],
-      "extractionVersion": 2,
-      "diagnostics": [
+      "caskVersion": "0.102.2",
+      "sourceURL": "https://github.com/mayocream/koharu/releases/download/0.102.2/koharu_0.102.2_aarch64.dmg",
+      "artifactSHA256": "ddd9da07c68128f6aef6453e36da628ebd171a31b0525ec83f604947b30cb611",
+      "apps": [
         {
-          "artifact": "koharu.app",
-          "reason": "unsupported CFBundleIdentifier: 'Koharu'"
+          "bundleName": "koharu.app",
+          "bundleIdentifier": "Koharu"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "equibop": {
       "caskVersion": "3.3.1",
@@ -14216,15 +14222,17 @@
       ]
     },
     "manus": {
-      "caskVersion": "1.7.6",
-      "sourceURL": "https://download.manus.im/Manus-Setup-1.7.6.dmg",
-      "artifactSHA256": "41e9915db4bde4ce3234deba5df6e762b1e2a73b5490abe35769c51a14c94ba0",
+      "caskVersion": "2.1.9",
+      "sourceURL": "https://download.manus.im/Manus-Setup-2.1.9.dmg",
+      "artifactSHA256": "318059626c8c12ba976a7ea5aa829fe28217fe3e75b3cec318e574a7dcef9c78",
       "apps": [
         {
-          "bundleName": "Manus.app",
+          "bundleName": "Manus Studio.app",
           "bundleIdentifier": "im.manus.desktop"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "prism": {
       "caskVersion": "11.1.0",
@@ -24724,15 +24732,17 @@
       ]
     },
     "knime": {
-      "caskVersion": "5.12.0",
-      "sourceURL": "https://download.knime.org/analytics-platform/macosx/knime_5.12.0.app.macosx.cocoa.aarch64.dmg",
-      "artifactSHA256": "a7e28a83be9e7af38677bf9764c36cf88bc44066744ba47c1a3b93c0d689dea7",
+      "caskVersion": "5.12.1",
+      "sourceURL": "https://download.knime.org/analytics-platform/macosx/knime_5.12.1.app.macosx.cocoa.aarch64.dmg",
+      "artifactSHA256": "5bc4a6a6011a36c85ecdec5bbdcea32ecf7378af8380ff8ca92f0d0f639ccb20",
       "apps": [
         {
-          "bundleName": "KNIME 5.12.0.app",
+          "bundleName": "KNIME 5.12.1.app",
           "bundleIdentifier": "org.knime.product"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "kubeterm": {
       "caskVersion": "2.8.0",
@@ -25878,15 +25888,17 @@
       ]
     },
     "marginnote": {
-      "caskVersion": "4.4.6",
-      "sourceURL": "https://dist.marginnote.cn/MarginNote4.4.6.dmg",
-      "artifactSHA256": "2e6f0f4cace14aa7033592febefc65bde042c4fa5033978a82b9581399dd1c20",
+      "caskVersion": "5.0.3",
+      "sourceURL": "https://dist.marginnote.cn/MarginNote5.0.3.dmg",
+      "artifactSHA256": "72bd7b7c96d095b43a16c23f5dd038e22bca2af79ed9077ddf11ae94de92b632",
       "apps": [
         {
-          "bundleName": "MarginNote 4.app",
+          "bundleName": "MarginNote 5.app",
           "bundleIdentifier": "QReader.MarginStudy.easy"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "mdb-accdb-viewer": {
       "caskVersion": "2.3.2",
@@ -27925,17 +27937,17 @@
       ]
     },
     "onionshare": {
-      "caskVersion": "2.6.5",
-      "sourceURL": "https://onionshare.org/dist/2.6.5/OnionShare-2.6.5.dmg",
-      "artifactSHA256": "4426a52c9668799b4b1fa3823936e378f93ba01688b7e881bfdcf529e1b5c633",
-      "apps": [],
-      "extractionVersion": 2,
-      "diagnostics": [
+      "caskVersion": "2.7.3",
+      "sourceURL": "https://onionshare.org/dist/2.7.3/OnionShare-2.7.3.dmg",
+      "artifactSHA256": "6fa4fe394834cea3082f4e13f2972cefef3a3edb5bdf73ca2d473b61890c7f03",
+      "apps": [
         {
-          "artifact": "OnionShare.app",
-          "reason": "unsupported CFBundleIdentifier: 'OnionShare'"
+          "bundleName": "OnionShare.app",
+          "bundleIdentifier": "OnionShare"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "omnioutliner": {
       "caskVersion": "6.3",
@@ -38075,17 +38087,17 @@
       "diagnostics": []
     },
     "kindle-comic-converter": {
-      "caskVersion": "12.0.0",
-      "sourceURL": "https://github.com/ciromattia/kcc/releases/download/v12.0.0/kcc_macos_arm_12.0.0.dmg",
-      "artifactSHA256": "bbfd451af6c215949b5b6e040152e577da2023b3684ace726c6b9e777ad7540b",
-      "apps": [],
-      "extractionVersion": 5,
-      "diagnostics": [
+      "caskVersion": "13.0.4",
+      "sourceURL": "https://github.com/ciromattia/kcc/releases/download/v13.0.4/kcc_macos_arm_13.0.4.dmg",
+      "artifactSHA256": "f1cbfe95b0e12b2386593d6b137a341b80673229f94c2973900a12335e19262f",
+      "apps": [
         {
-          "artifact": "Kindle Comic Converter.app",
-          "reason": "unsupported CFBundleIdentifier: 'Kindle Comic Converter'"
+          "bundleName": "Kindle Comic Converter.app",
+          "bundleIdentifier": "Kindle Comic Converter"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "unity-version-control": {
       "caskVersion": "11.0.16.10371",
@@ -53098,6 +53110,58 @@
         {
           "bundleName": "MaterialCraft.app",
           "bundleIdentifier": "ai.storyteller.materialcraft"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "oversight": {
+      "caskVersion": "2.4.0",
+      "sourceURL": "https://github.com/objective-see/OverSight/releases/download/v2.4.0/OverSight_2.4.0.zip",
+      "artifactSHA256": "2352214830d0c6c827b8e010d8dea59351dcba15019683a6e4686119174b99b9",
+      "apps": [],
+      "extractionVersion": 5,
+      "diagnostics": [
+        {
+          "artifact": "OverSight Installer.app/Contents/Resources/OverSight.app",
+          "reason": "declared app matched 0 bundles"
+        }
+      ]
+    },
+    "lap": {
+      "caskVersion": "0.4.1",
+      "sourceURL": "https://github.com/julyx10/lap/releases/download/v0.4.1/Lap_0.4.1_aarch64.dmg",
+      "artifactSHA256": "5cc7b9563f130540bb678534d299356ab08e8f7743b92ed6abd72d4bd1abeb7c",
+      "apps": [
+        {
+          "bundleName": "Lap.app",
+          "bundleIdentifier": "com.julyx10.lap"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "dimble": {
+      "caskVersion": "0.4.1",
+      "sourceURL": "https://github.com/fif7y/dimble/releases/download/v0.4.1/Dimble-0.4.1.dmg",
+      "artifactSHA256": "af17fc46db768dc10c8ee577e2605706d7c8e6afd9d6727c1dbfdb5f7a7a9592",
+      "apps": [
+        {
+          "bundleName": "Dimble.app",
+          "bundleIdentifier": "app.fif7y.Pelmet"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "hyprmac": {
+      "caskVersion": "0.29.1",
+      "sourceURL": "https://github.com/zacharytgray/HyprMac/releases/download/v0.29.1/HyprMac.dmg",
+      "artifactSHA256": "d76a1584519565cbcf2e37d919228fe48b6d4bceb638183b2e0a271806883133",
+      "apps": [
+        {
+          "bundleName": "HyprMac.app",
+          "bundleIdentifier": "com.zachgray.HyprMac"
         }
       ],
       "extractionVersion": 5,
