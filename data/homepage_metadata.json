@@ -1317,6 +1317,13 @@
     "og_desc": ""
   },
   {
+    "token": "anicraft",
+    "homepage": "https://github.com/storytold/anicraft",
+    "title": "GitHub - storytold/anicraft: AniCraft: An open-source 2D animation editor written from scratch in pure Rust. · GitHub",
+    "meta_desc": "AniCraft: An open-source 2D animation editor written from scratch in pure Rust. - storytold/anicraft",
+    "og_desc": "AniCraft: An open-source 2D animation editor written from scratch in pure Rust. - storytold/anicraft"
+  },
+  {
     "token": "anka-build-cloud-controller",
     "homepage": "https://veertu.com/",
     "title": "MacOS Container-like Virtualization for DevOps and iOS CI/CD - Veertu",
@@ -10320,6 +10327,13 @@
     "title": "Team Messenger & Online Collaboration Platform - Flock",
     "meta_desc": "Flock, the best team communication app and online collaboration platform, comes with team messaging, project management and other great features that improve productivity and boost speed of execution.",
     "og_desc": "Flock, the best team communication app and online collaboration platform, comes with team messaging, project management and other great features that improve productivity and boost speed of execution."
+  },
+  {
+    "token": "floodtide",
+    "homepage": "https://bhopstudio.com/floodtide",
+    "title": "Floodtide: Mac app updater and MacUpdater alternative",
+    "meta_desc": "Floodtide checks Mac apps through Sparkle, Homebrew, GitHub and the App Store, then updates the ones you choose. £10.99 once for 3 Macs; the Tide is optional.",
+    "og_desc": "Reads each app's own update source, so there is no database to go dark. £10.99 once, 3 Macs."
   },
   {
     "token": "floorp",
@@ -30064,6 +30078,13 @@
     "error": "HTTP 403"
   },
   {
+    "token": "greycard",
+    "homepage": "https://greycard.org/",
+    "title": "greycard: a raw photo editor",
+    "meta_desc": "greycard is a free, open-source raw photo editor with a scene-referred, color-managed pipeline, for Linux, macOS, and Windows.",
+    "og_desc": "greycard is a free, open-source raw photo editor with a scene-referred, color-managed pipeline, for Linux, macOS, and Windows."
+  },
+  {
     "token": "grid",
     "homepage": "https://macgrid.app/",
     "title": "Grid - Window Manager for macOS | The fast, easy way to organize windows on your Mac",
@@ -34316,6 +34337,13 @@
     "og_desc": ""
   },
   {
+    "token": "localsr",
+    "homepage": "https://localsr.com/",
+    "title": "LocalSR · Free AI image and video upscaler for Mac, Windows and Linux",
+    "meta_desc": "Free, open-source AI image and video upscaler that runs offline on Mac, Windows and Linux. Upscale, denoise, unblur and restore old photos and videos. No account, no upload, no watermark.",
+    "og_desc": "Free and open source for macOS, Windows and Linux. Works offline: no account, nothing uploaded."
+  },
+  {
     "token": "localxpose",
     "homepage": "https://localxpose.io/",
     "title": "Docker",
@@ -35626,6 +35654,13 @@
     "title": "Material Maker by RodZilla",
     "meta_desc": "Procedural textures authoring tool",
     "og_desc": "Procedural textures authoring tool"
+  },
+  {
+    "token": "materialcraft",
+    "homepage": "https://getartcraft.com/apps/materialcraft",
+    "title": "MaterialCraft: Procedural materials, node by node. - ArtCraft",
+    "meta_desc": "Build tileable PBR materials from noises, patterns and filters in a node graph, watch them update live in 2D and on a 3D model, and export the maps for any engine. Open source, offline, and yours.",
+    "og_desc": "Open-source, node-based procedural materials, built in pure Rust."
   },
   {
     "token": "mathcha-notebook",
@@ -48935,6 +48970,13 @@
     "title": "Textual: IRC for macOS",
     "meta_desc": "Textual is an IRC client created specifically for macOS",
     "og_desc": ""
+  },
+  {
+    "token": "texturecraft",
+    "homepage": "https://github.com/storytold/texturecraft",
+    "title": "GitHub - storytold/texturecraft: TextureCraft: An open-source, 3D texture painting workflow written from scratch in pure Rust · GitHub",
+    "meta_desc": "TextureCraft: An open-source, 3D texture painting workflow written from scratch in pure Rust - storytold/texturecraft",
+    "og_desc": "TextureCraft: An open-source, 3D texture painting workflow written from scratch in pure Rust - storytold/texturecraft"
   },
   {
     "token": "texturepacker",
