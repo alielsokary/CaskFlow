@@ -53242,6 +53242,45 @@
       ],
       "extractionVersion": 5,
       "diagnostics": []
+    },
+    "wordpress-studio": {
+      "caskVersion": "2.4.0,27047",
+      "sourceURL": "https://appscdn.wordpress.com/downloads/wordpress-com-studio/mac-silicon/v2.4.0/27047/update/studio-arm64-v2.4.0.zip",
+      "artifactSHA256": "909f280d74e38e8b85238f15e27ead94f0853f3b74dd9b8474e76fb2adcab494",
+      "apps": [
+        {
+          "bundleName": "Studio.app",
+          "bundleIdentifier": "com.electron.studio"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "grok-build-app": {
+      "caskVersion": "3.32.24,35373c21b6adbc9abeeaff77fdc78e2c008ba8a2",
+      "sourceURL": "https://downloads.cursor.com/production/35373c21b6adbc9abeeaff77fdc78e2c008ba8a2/darwin/arm64/Cursor-darwin-arm64.zip",
+      "artifactSHA256": "79034e3399360b00f02d5752474040029add8b1d2e6da786886bc67381c6ec1c",
+      "apps": [
+        {
+          "bundleName": "Grok Build.app",
+          "bundleIdentifier": "com.todesktop.230313mzl4w4u92"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "tinyhand": {
+      "caskVersion": "1.1.0",
+      "sourceURL": "https://github.com/nilbuild/tinyhand/releases/download/v1.1.0/TinyHand-1.1.0.dmg",
+      "artifactSHA256": "7ada4aa2ff1b2075c0bb9516374dd22dcf0f54fa86aa977cfa8e6769adbc4702",
+      "apps": [
+        {
+          "bundleName": "TinyHand.app",
+          "bundleIdentifier": "com.kamranahmed.tinyhand"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     }
   }
 }
