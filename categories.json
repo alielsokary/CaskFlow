@@ -1,7 +1,7 @@
 {
   "version": 2,
   "generatedDate": "2026-12-01",
-  "totalCasks": 5040,
+  "totalCasks": 5041,
   "categories": {
     "developerTools": {
       "displayName": "Developer Tools",
@@ -4294,12 +4294,6 @@
       "primary": "games",
       "secondary": []
     },
-    "cursor": {
-      "primary": "developerTools",
-      "secondary": [
-        "ai"
-      ]
-    },
     "cursor-cli": {
       "primary": "developerTools",
       "secondary": []
@@ -7869,6 +7863,12 @@
       ]
     },
     "grok-build": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
+    "grok-build-app": {
       "primary": "developerTools",
       "secondary": [
         "ai"
@@ -20276,6 +20276,12 @@
         "ai"
       ]
     },
+    "tinyhand": {
+      "primary": "utilities",
+      "secondary": [
+        "videoMedia"
+      ]
+    },
     "tinymediamanager": {
       "primary": "videoMedia",
       "secondary": []
@@ -22436,12 +22442,12 @@
         "officeTools"
       ]
     },
-    "wordpresscom": {
-      "primary": "productivity",
+    "wordpress-studio": {
+      "primary": "developerTools",
       "secondary": []
     },
-    "wordpresscom-studio": {
-      "primary": "developerTools",
+    "wordpresscom": {
+      "primary": "productivity",
       "secondary": []
     },
     "wordservice": {
