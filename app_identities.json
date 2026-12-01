@@ -53203,6 +53203,45 @@
       ],
       "extractionVersion": 5,
       "diagnostics": []
+    },
+    "avec": {
+      "caskVersion": "1.0.1",
+      "sourceURL": "https://www.avec.ai/mac",
+      "artifactSHA256": "46718b97a5f2155a426912108bf311801468a086baaeb23335af3428c8ca081f",
+      "apps": [
+        {
+          "bundleName": "Avec.app",
+          "bundleIdentifier": "inc.net.avec.desktop"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "tabletist": {
+      "caskVersion": "0.8.0",
+      "sourceURL": "https://github.com/igor-alexandrov/tabletist/releases/download/v0.8.0/tabletist-v0.8.0-macos-universal.dmg",
+      "artifactSHA256": "6cfab6bf960c134284df94df4b20f45d397fff40f1cbb31e5c39c4b7d632c397",
+      "apps": [
+        {
+          "bundleName": "Tabletist.app",
+          "bundleIdentifier": "dev.tabletist.Tabletist"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "bambusuite": {
+      "caskVersion": "01.06.00.00,20261103_165339_121",
+      "sourceURL": "https://public-cdn.bblmw.com/general_pkg/prod/setup/20261103_165339_121/Bambu_Suite_Public_Mac_01.06.00.00.dmg",
+      "artifactSHA256": "26d038442446658c5172acbbdb612fbd4fc084b23bda437a28ed3d3108ef9732",
+      "apps": [
+        {
+          "bundleName": "BambuSuite.app",
+          "bundleIdentifier": "com.bambulab.BambuSuite"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     }
   }
 }
