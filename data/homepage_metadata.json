@@ -49587,6 +49587,13 @@
     "og_desc": "A free, open source macOS launcher with app search, clipboard history, snippets, custom commands, window management, your own AI keys and Raycast extensions."
   },
   {
+    "token": "tinyhand",
+    "homepage": "https://tinyhand.app/",
+    "title": "TinyHand: a tiny hand pointer for your Mac",
+    "meta_desc": "TinyHand puts a toy hand on a stick on your Mac screen. It points at things, taps when you click and draws when you drag. Great for screen recordings, demos and calls. Free, open source, 37 pointers.",
+    "og_desc": "A toy hand on a stick that points at things on your screen. Click to tap, hold and drag to draw. Free and open source."
+  },
+  {
     "token": "tinymediamanager",
     "homepage": "https://www.tinymediamanager.org/",
     "title": "tinyMediaManager",
