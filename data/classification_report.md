@@ -1,21 +1,25 @@
 # Daily classification update
 
-Generated 2026-11-30
+Generated 2026-12-01
 
 ## Summary
 
-- 6 new casks classified
-- 0 classifications require manual review (confidence below 0.75)
+- 4 new casks classified
+- 1 classifications require manual review (confidence below 0.75)
 - 0 new casks **skipped** (LLM/validation failures, will retry tomorrow)
 - 0 casks renamed in Homebrew (classification migrated, no LLM call)
+
+## Manual review required
+
+| token | primary | secondary | confidence | reason |
+|---|---|---|---|---|
+| `bambusuite` | utilities | designGraphics | 0.55 | Software for controlling laser/blade cutting and pen drawing hardware is a device-control utility with design-related output. |
 
 ## New classifications
 
 | token | primary | secondary | confidence | reason |
 |---|---|---|---|---|
-| `anicraft` | designGraphics | videoMedia | 0.75 | A 2D animation editor is primarily a design/creative tool with video/animation overlap. |
-| `floodtide` | utilities | - | 0.90 | An app updater that checks and installs updates for installed Mac applications is a system utility. |
-| `greycard` | designGraphics | - | 0.95 | Raw photo editing application with color-managed pipeline falls under design & graphics tools. |
-| `localsr` | videoMedia | designGraphics, ai | 0.75 | AI-powered upscaler for both images and videos, offline tool for restoring/enhancing media files. |
-| `materialcraft` | designGraphics | developerTools | 0.85 | Node-based procedural material designer for creating PBR textures used in game/3D asset pipelines. |
-| `texturecraft` | designGraphics | developerTools | 0.85 | A 3D texture painting tool is a design/graphics creation application. |
+| `avec` | communication | productivity | 0.85 | Avec is an email client for Gmail, placing it in communication with productivity overlap. |
+| `bambusuite` | utilities | designGraphics | 0.55 | Software for controlling laser/blade cutting and pen drawing hardware is a device-control utility with design-related output. |
+| `bibigpt` | videoMedia | ai, productivity | 0.75 | AI tool that summarizes video/audio content, blending video media with AI-driven productivity.' |
+| `tabletist` | developerTools | - | 0.95 | Tabletist is a native database client for multiple SQL databases and data files, a developer tool. |
