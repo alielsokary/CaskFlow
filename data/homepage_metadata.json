@@ -2056,6 +2056,13 @@
     "og_desc": "Makers of Astropad Studio and Luna Display. Turn your iPad into a drawing tablet with Astropad Studio. Extend your Mac display to any iPad or Mac with Luna Display."
   },
   {
+    "token": "asyar",
+    "homepage": "https://asyar.org/",
+    "title": "Asyar - Fast, local-first command launcher.",
+    "meta_desc": "Fast, local-first command launcher. Native, open-source launcher for macOS, Windows, and Linux.",
+    "og_desc": "Fast, local-first command launcher. Native, open-source launcher for macOS, Windows, and Linux."
+  },
+  {
     "token": "atemosc",
     "homepage": "https://atemosc.com/",
     "title": "Banyan AV",
@@ -37208,6 +37215,13 @@
     "og_desc": ""
   },
   {
+    "token": "motty",
+    "homepage": "https://motty.page/",
+    "title": "Motty - 原生 SSH 客户端：SFTP、VNC 与 RDP",
+    "meta_desc": "原生桌面 SSH 工作台：终端、SFTP/SCP、端口转发、VNC 与 RDP 远程桌面、AI 助手都在一个窗口里。Go 编写，没有 Electron，空闲时保持安静。免费开源，支持 macOS、Windows 和 Linux。",
+    "og_desc": "原生桌面 SSH 工作台：终端、SFTP/SCP、端口转发、VNC 与 RDP 远程桌面、AI 助手都在一个窗口里。Go 编写，没有 Electron，空闲时保持安静。免费开源，支持 macOS、Windows 和 Linux。"
+  },
+  {
     "token": "motu-m-series",
     "homepage": "https://motu.com/en-us/download/product/408/",
     "title": "Asset 1",
@@ -42333,6 +42347,13 @@
     "title": "Prudent - Your personal finance as a journal",
     "meta_desc": "",
     "og_desc": ""
+  },
+  {
+    "token": "pruneo",
+    "homepage": "https://pruneo.app/",
+    "title": "Pruneo: free Mac cleaner, fast and safe | macOS 14+",
+    "meta_desc": "Free Mac cleaner that adapts to your Mac, scans in seconds, sorts what's safe to delete and keeps it in quarantine so you can undo it. With an AI agent and MCP. No account.",
+    "og_desc": "Free Mac cleaner that adapts to your Mac, scans in seconds, sorts what's safe to delete and keeps it in quarantine so you can undo it. With an AI agent and MCP. No account."
   },
   {
     "token": "prusaslicer",
