@@ -53307,6 +53307,19 @@
       ],
       "extractionVersion": 5,
       "diagnostics": []
+    },
+    "hermit-crab": {
+      "caskVersion": "1.0.3",
+      "sourceURL": "https://belkadan.com/hermitcrab/updates/HermitCrab-1.0.3.zip",
+      "artifactSHA256": "f948f646c1a27f77921a21800f859653134db2631926c4b2f68658f84dd063a1",
+      "apps": [
+        {
+          "bundleName": "Hermit Crab.app",
+          "bundleIdentifier": "com.belkadan.Hermit-Crab"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     }
   }
 }
