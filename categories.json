@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedDate": "2026-12-01",
-  "totalCasks": 5041,
+  "generatedDate": "2026-12-02",
+  "totalCasks": 5044,
   "categories": {
     "developerTools": {
       "displayName": "Developer Tools",
@@ -1335,6 +1335,12 @@
     "astropad-studio": {
       "primary": "designGraphics",
       "secondary": []
+    },
+    "asyar": {
+      "primary": "productivity",
+      "secondary": [
+        "utilities"
+      ]
     },
     "atemosc": {
       "primary": "videoMedia",
@@ -12405,6 +12411,13 @@
       "primary": "utilities",
       "secondary": []
     },
+    "motty": {
+      "primary": "developerTools",
+      "secondary": [
+        "utilities",
+        "ai"
+      ]
+    },
     "motu-m-series": {
       "primary": "other",
       "secondary": []
@@ -15669,6 +15682,12 @@
     "prudent": {
       "primary": "financeCrypto",
       "secondary": []
+    },
+    "pruneo": {
+      "primary": "utilities",
+      "secondary": [
+        "ai"
+      ]
     },
     "prusaslicer": {
       "primary": "designGraphics",
