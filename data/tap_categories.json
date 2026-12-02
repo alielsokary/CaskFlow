@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedDate": "2026-11-23",
+  "generatedDate": "2026-11-30",
   "casks": {
     "0xjemm/youtube-music-macos/youtube-music-macos": {
       "primary": "audioMusic",
@@ -258,10 +258,22 @@
       "primary": "utilities",
       "secondary": []
     },
+    "anomalyco/tap/furiten": {
+      "primary": "scienceEducation",
+      "secondary": [
+        "productivity"
+      ]
+    },
     "anomalyco/tap/hex": {
       "primary": "productivity",
       "secondary": [
         "ai"
+      ]
+    },
+    "anomalyco/tap/spaceman": {
+      "primary": "utilities",
+      "secondary": [
+        "productivity"
       ]
     },
     "anthropics/tap/ant": {
@@ -1407,6 +1419,12 @@
         "designGraphics"
       ]
     },
+    "brewforge/chinese/qoder-cn": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
     "brewforge/chinese/qoderwork-cn": {
       "primary": "developerTools",
       "secondary": [
@@ -1680,6 +1698,12 @@
       "primary": "audioMusic",
       "secondary": [
         "menuBar"
+      ]
+    },
+    "brewforge/extras/naive-chat": {
+      "primary": "productivity",
+      "secondary": [
+        "ai"
       ]
     },
     "brewforge/extras/next-ai-drawio": {
@@ -2107,6 +2131,12 @@
         "ai"
       ]
     },
+    "chakachakakhan/tap/claude-desktop-linux": {
+      "primary": "productivity",
+      "secondary": [
+        "ai"
+      ]
+    },
     "chakachakakhan/tap/emacs-pgtk-linux": {
       "primary": "developerTools",
       "secondary": [
@@ -2120,6 +2150,12 @@
       ]
     },
     "chakachakakhan/tap/opencodex": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
+    "chakachakakhan/tap/opencodex-cli": {
       "primary": "developerTools",
       "secondary": [
         "ai"
@@ -2359,6 +2395,12 @@
       ]
     },
     "codeforreal1/tap/compresso@4.2.0": {
+      "primary": "videoMedia",
+      "secondary": [
+        "utilities"
+      ]
+    },
+    "codeforreal1/tap/compresso@4.3.0": {
       "primary": "videoMedia",
       "secondary": [
         "utilities"
@@ -2885,6 +2927,12 @@
       ]
     },
     "docker/tap/sbx@0.54.0": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
+    "docker/tap/sbx@0.54.1": {
       "primary": "developerTools",
       "secondary": [
         "ai"
@@ -3438,12 +3486,6 @@
     "ffurrer2/tap/semver": {
       "primary": "developerTools",
       "secondary": []
-    },
-    "fif7y/tap/dimble": {
-      "primary": "menuBar",
-      "secondary": [
-        "utilities"
-      ]
     },
     "fif7y/tap/nook": {
       "primary": "menuBar",
@@ -4264,6 +4306,12 @@
       "secondary": []
     },
     "jakobhviid/tap/verso": {
+      "primary": "designGraphics",
+      "secondary": [
+        "cloudStorage"
+      ]
+    },
+    "jakobhviid/tap/verso@beta": {
       "primary": "designGraphics",
       "secondary": [
         "cloudStorage"
@@ -5167,6 +5215,18 @@
         "communication"
       ]
     },
+    "loops-so/tap/loops@0.15.0": {
+      "primary": "developerTools",
+      "secondary": [
+        "communication"
+      ]
+    },
+    "loops-so/tap/loops@0.16.0": {
+      "primary": "developerTools",
+      "secondary": [
+        "communication"
+      ]
+    },
     "loops-so/tap/loops@0.2.0": {
       "primary": "developerTools",
       "secondary": [
@@ -5243,6 +5303,12 @@
       "primary": "developerTools",
       "secondary": [
         "communication"
+      ]
+    },
+    "lu-zhengda/tap/fold": {
+      "primary": "productivity",
+      "secondary": [
+        "utilities"
       ]
     },
     "lu-zhengda/tap/toggle": {
@@ -5836,7 +5902,7 @@
         "cloudStorage"
       ]
     },
-    "momenbasel/puresnitch/puresnitch": {
+    "momenbasel/puresnitch/purefence": {
       "primary": "securityPrivacy",
       "secondary": [
         "utilities"
@@ -5965,15 +6031,17 @@
         "developerTools"
       ]
     },
+    "nanako0129/tap/bopomola": {
+      "primary": "utilities",
+      "secondary": [
+        "scienceEducation"
+      ]
+    },
     "nanako0129/tap/limpet": {
       "primary": "cloudStorage",
       "secondary": [
         "menuBar"
       ]
-    },
-    "nanako0129/tap/shanjie": {
-      "primary": "utilities",
-      "secondary": []
     },
     "nanako0129/tap/syrtis": {
       "primary": "menuBar",
@@ -6471,12 +6539,6 @@
         "videoMedia"
       ]
     },
-    "openselena/tap/omniget": {
-      "primary": "utilities",
-      "secondary": [
-        "videoMedia"
-      ]
-    },
     "opgginc/tap/opencode-bar": {
       "primary": "menuBar",
       "secondary": [
@@ -6573,6 +6635,13 @@
     "pantafive/tap/fader": {
       "primary": "menuBar",
       "secondary": [
+        "audioMusic"
+      ]
+    },
+    "pantafive/tap/stenografista": {
+      "primary": "productivity",
+      "secondary": [
+        "ai",
         "audioMusic"
       ]
     },
@@ -8917,12 +8986,6 @@
         "designGraphics"
       ]
     },
-    "romankurnovskii/awesome-brew/etemaro": {
-      "primary": "financeCrypto",
-      "secondary": [
-        "ai"
-      ]
-    },
     "romankurnovskii/awesome-brew/ezcast": {
       "primary": "videoMedia",
       "secondary": [
@@ -9960,6 +10023,10 @@
         "utilities"
       ]
     },
+    "supersonic-app/supersonic/supersonic": {
+      "primary": "audioMusic",
+      "secondary": []
+    },
     "surgedm/tap/surge": {
       "primary": "utilities",
       "secondary": [
@@ -10078,6 +10145,12 @@
         "menuBar"
       ]
     },
+    "teddychan/tap/display-control": {
+      "primary": "utilities",
+      "secondary": [
+        "menuBar"
+      ]
+    },
     "teddychan/tap/dragon-sample-app": {
       "primary": "menuBar",
       "secondary": [
@@ -10128,31 +10201,33 @@
         "utilities"
       ]
     },
-    "thebusydev/linux/firefox": {
+    "thebusydev/linux/firefox-linux": {
       "primary": "browsers",
       "secondary": []
     },
-    "thebusydev/linux/msedit": {
+    "thebusydev/linux/msedit-linux": {
       "primary": "developerTools",
       "secondary": [
         "productivity"
       ]
     },
-    "thebusydev/linux/paraview": {
+    "thebusydev/linux/paraview-linux": {
       "primary": "scienceEducation",
       "secondary": [
         "designGraphics"
       ]
     },
-    "thebusydev/linux/ventoy": {
+    "thebusydev/linux/ventoy-linux": {
       "primary": "utilities",
       "secondary": []
     },
-    "thebusydev/linux/vscode": {
+    "thebusydev/linux/vscode-linux": {
       "primary": "developerTools",
-      "secondary": [
-        "ai"
-      ]
+      "secondary": []
+    },
+    "thebusydev/linux/vscodium-linux": {
+      "primary": "developerTools",
+      "secondary": []
     },
     "thedavidweng/tap/apple-say": {
       "primary": "audioMusic",
@@ -10559,10 +10634,6 @@
       "secondary": [
         "scienceEducation"
       ]
-    },
-    "ublue-os/experimental-tap/devpod-linux": {
-      "primary": "developerTools",
-      "secondary": []
     },
     "ublue-os/experimental-tap/dockerd-linux": {
       "primary": "developerTools",
@@ -11922,7 +11993,6 @@
     "sw33tlie/macshot/macshot-offline": "macshot-offline",
     "t8y2/tap/dbx": "dbx",
     "tabularisdb/tabularis/tabularis": "tabularis",
-    "thebusydev/linux/vscodium": "vscodium",
     "thedavidweng/tap/fluidvoice": "fluidvoice",
     "thedavidweng/unsigned-tap/1kc-razer": "1kc-razer",
     "thedavidweng/unsigned-tap/3dgenceslicer": "3dgenceslicer",
