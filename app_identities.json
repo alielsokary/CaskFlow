@@ -53346,6 +53346,32 @@
       ],
       "extractionVersion": 5,
       "diagnostics": []
+    },
+    "asyar": {
+      "caskVersion": "0.1.2",
+      "sourceURL": "https://github.com/Xoshbin/asyar/releases/download/v0.1.2/asyar_0.1.2_aarch64.dmg",
+      "artifactSHA256": "48899cca1d8e2d540663628b2ae438023eec62a613b3d7eac533deca9b5a075e",
+      "apps": [
+        {
+          "bundleName": "asyar.app",
+          "bundleIdentifier": "org.asyar"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "pruneo": {
+      "caskVersion": "1.6.1",
+      "sourceURL": "https://pruneo.app/d",
+      "artifactSHA256": "31c07dc28c6afcb7ca31d6285222dbff084c0a86ed592b4ab1604c523a89c19a",
+      "apps": [
+        {
+          "bundleName": "Pruneo.app",
+          "bundleIdentifier": "com.pruneo.app"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     }
   }
 }
