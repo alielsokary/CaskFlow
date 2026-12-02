@@ -2344,6 +2344,13 @@
     "og_desc": ""
   },
   {
+    "token": "avec",
+    "homepage": "https://www.avec.ai/",
+    "title": "Avec - Handle your inbox in one minute a day",
+    "meta_desc": "Made for people who hate email. Works with your existing Gmail account. Download for free on the App Store.",
+    "og_desc": "Made for people who hate email. Works with your existing Gmail account. Download for free on the App Store."
+  },
+  {
     "token": "avg-antivirus",
     "homepage": "https://www.avg.com/us-en/avg-antivirus-for-mac",
     "title": "Close-icon",
@@ -2607,6 +2614,13 @@
     "token": "bambu-studio",
     "homepage": "https://bambulab.com/en/download/studio",
     "title": "Software Bambu Studio | Bambu Lab",
+    "meta_desc": "",
+    "og_desc": ""
+  },
+  {
+    "token": "bambusuite",
+    "homepage": "https://bambulab.com/en/download/suite",
+    "title": "Software Bambu Suite | Bambu Lab",
     "meta_desc": "",
     "og_desc": ""
   },
@@ -3079,6 +3093,13 @@
     "token": "bibdesk",
     "homepage": "https://bibdesk.sourceforge.io/",
     "error": "HTTP 403"
+  },
+  {
+    "token": "bibigpt",
+    "homepage": "https://bibigpt.co/",
+    "title": "Summarize YouTube Videos - Free AI Transcript & Video Summarizer | BibiGPT",
+    "meta_desc": "Free AI video summarizer for YouTube, podcasts, and any video or audio: paste a link, get the summary, transcript, chapters, and a mind map in one click.",
+    "og_desc": "Free AI video summarizer for YouTube, podcasts, and any video or audio: paste a link, get the summary, transcript, chapters, and a mind map in one click."
   },
   {
     "token": "bifrost",
@@ -48267,6 +48288,13 @@
     "og_desc": "Native database client for Mac and iPhone. MySQL, PostgreSQL, SQLite, MongoDB, Redis, and 15+ more. Free and open-source."
   },
   {
+    "token": "tabletist",
+    "homepage": "https://igor.works/tabletist/",
+    "title": "Tabletist",
+    "meta_desc": "A fast, native database client for PostgreSQL, MySQL, MariaDB, SQLite and BigQuery, and for your CSV, Parquet and JSON files.",
+    "og_desc": "A fast, native database client for PostgreSQL, MySQL, MariaDB, SQLite and BigQuery, and for your CSV, Parquet and JSON files."
+  },
+  {
     "token": "tabtab",
     "homepage": "https://tabtabapp.net/",
     "title": "TabTab: Search & Switch Windows and Tabs on Mac",
@@ -49557,6 +49585,13 @@
     "title": "Tinycast: a free, native launcher for macOS",
     "meta_desc": "A free, open source macOS launcher with app search, clipboard history, snippets, custom commands, window management, your own AI keys and Raycast extensions.",
     "og_desc": "A free, open source macOS launcher with app search, clipboard history, snippets, custom commands, window management, your own AI keys and Raycast extensions."
+  },
+  {
+    "token": "tinyhand",
+    "homepage": "https://tinyhand.app/",
+    "title": "TinyHand: a tiny hand pointer for your Mac",
+    "meta_desc": "TinyHand puts a toy hand on a stick on your Mac screen. It points at things, taps when you click and draws when you drag. Great for screen recordings, demos and calls. Free, open source, 37 pointers.",
+    "og_desc": "A toy hand on a stick that points at things on your screen. Click to tap, hold and drag to draw. Free and open source."
   },
   {
     "token": "tinymediamanager",

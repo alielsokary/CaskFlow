@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedDate": "2026-11-30",
-  "totalCasks": 5036,
+  "generatedDate": "2026-12-01",
+  "totalCasks": 5041,
   "categories": {
     "developerTools": {
       "displayName": "Developer Tools",
@@ -1528,6 +1528,12 @@
       "primary": "audioMusic",
       "secondary": []
     },
+    "avec": {
+      "primary": "communication",
+      "secondary": [
+        "productivity"
+      ]
+    },
     "avg-antivirus": {
       "primary": "securityPrivacy",
       "secondary": []
@@ -1696,6 +1702,12 @@
     "bambu-studio": {
       "primary": "designGraphics",
       "secondary": []
+    },
+    "bambusuite": {
+      "primary": "utilities",
+      "secondary": [
+        "designGraphics"
+      ]
     },
     "banana-cake-pop": {
       "primary": "developerTools",
@@ -1980,6 +1992,13 @@
     "bibdesk": {
       "primary": "scienceEducation",
       "secondary": []
+    },
+    "bibigpt": {
+      "primary": "videoMedia",
+      "secondary": [
+        "ai",
+        "productivity"
+      ]
     },
     "bifrost": {
       "primary": "utilities",
@@ -4274,12 +4293,6 @@
     "curseforge": {
       "primary": "games",
       "secondary": []
-    },
-    "cursor": {
-      "primary": "developerTools",
-      "secondary": [
-        "ai"
-      ]
     },
     "cursor-cli": {
       "primary": "developerTools",
@@ -7850,6 +7863,12 @@
       ]
     },
     "grok-build": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
+    "grok-build-app": {
       "primary": "developerTools",
       "secondary": [
         "ai"
@@ -19433,6 +19452,10 @@
       "primary": "developerTools",
       "secondary": []
     },
+    "tabletist": {
+      "primary": "developerTools",
+      "secondary": []
+    },
     "tabtab": {
       "primary": "productivity",
       "secondary": [
@@ -20251,6 +20274,12 @@
       "secondary": [
         "utilities",
         "ai"
+      ]
+    },
+    "tinyhand": {
+      "primary": "utilities",
+      "secondary": [
+        "videoMedia"
       ]
     },
     "tinymediamanager": {
@@ -22413,12 +22442,12 @@
         "officeTools"
       ]
     },
-    "wordpresscom": {
-      "primary": "productivity",
+    "wordpress-studio": {
+      "primary": "developerTools",
       "secondary": []
     },
-    "wordpresscom-studio": {
-      "primary": "developerTools",
+    "wordpresscom": {
+      "primary": "productivity",
       "secondary": []
     },
     "wordservice": {
