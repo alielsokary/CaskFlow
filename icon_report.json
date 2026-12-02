@@ -1424,8 +1424,8 @@
   "messenger": {
     "status": "failed",
     "reason": "download failed: curl: (56) The requested URL returned error: 404",
-    "attempts": 3,
-    "updated": "2026-11-01"
+    "attempts": 4,
+    "updated": "2026-12-02"
   },
   "metasploit": {
     "status": "no_icon",
@@ -1436,8 +1436,8 @@
   "micro-sniff": {
     "status": "failed",
     "reason": "download failed: curl: (56) The requested URL returned error: 404",
-    "attempts": 5,
-    "updated": "2026-11-01"
+    "attempts": 6,
+    "updated": "2026-12-02"
   },
   "microsoft-office": {
     "status": "review",
@@ -1454,8 +1454,8 @@
   "mimecast": {
     "status": "failed",
     "reason": "download failed: curl: (23) Failure writing output to destination, passed 16100 returned 4294967295",
-    "attempts": 8,
-    "updated": "2026-11-01"
+    "attempts": 9,
+    "updated": "2026-12-02"
   },
   "miniconda": {
     "status": "curated",
@@ -1598,8 +1598,8 @@
   "olympus": {
     "status": "failed",
     "reason": "download failed: curl: (56) The requested URL returned error: 404",
-    "attempts": 3,
-    "updated": "2026-11-01"
+    "attempts": 4,
+    "updated": "2026-12-02"
   },
   "openforis-collect": {
     "status": "no_icon",
@@ -1682,8 +1682,8 @@
   "outguess": {
     "status": "failed",
     "reason": "download failed: curl: (56) The requested URL returned error: 403",
-    "attempts": 3,
-    "updated": "2026-11-02"
+    "attempts": 4,
+    "updated": "2026-12-02"
   },
   "output-factory": {
     "status": "no_icon",
@@ -1717,15 +1717,15 @@
   },
   "pdf-converter-master": {
     "status": "failed",
-    "reason": "download failed: curl: (7) Failed to connect to www.lightenpdf.com port 443 after 133 ms: Couldn't connect to server",
-    "attempts": 5,
-    "updated": "2026-11-01"
+    "reason": "download failed: curl: (7) Failed to connect to www.lightenpdf.com port 443 after 279 ms: Couldn't connect to server",
+    "attempts": 6,
+    "updated": "2026-12-02"
   },
   "pdf-toolbox": {
     "status": "failed",
-    "reason": "download failed: curl: (7) Failed to connect to www.lightenpdf.com port 443 after 331 ms: Couldn't connect to server",
-    "attempts": 3,
-    "updated": "2026-11-02"
+    "reason": "download failed: curl: (7) Failed to connect to www.lightenpdf.com port 443 after 37 ms: Couldn't connect to server",
+    "attempts": 4,
+    "updated": "2026-12-02"
   },
   "photozoom-pro": {
     "status": "no_icon",
@@ -1754,19 +1754,13 @@
   "pokemon-reborn": {
     "status": "failed",
     "reason": "download failed: curl: (56) The requested URL returned error: 403",
-    "attempts": 3,
-    "updated": "2026-11-02"
+    "attempts": 4,
+    "updated": "2026-12-02"
   },
   "pololu-avr-programmer-v2": {
     "status": "review",
     "reason": "non-exact .app selection: single",
     "attempts": 0,
-    "updated": "2026-11-01"
-  },
-  "postbox": {
-    "status": "failed",
-    "reason": "download failed:   0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0curl: (6) Could not resolve host: d3nx85trn0lqsg.cloudfront.net",
-    "attempts": 8,
     "updated": "2026-11-01"
   },
   "postman-cli": {
@@ -1916,8 +1910,8 @@
   "quickhash": {
     "status": "failed",
     "reason": "download failed: curl: (56) The requested URL returned error: 404",
-    "attempts": 3,
-    "updated": "2026-11-02"
+    "attempts": 4,
+    "updated": "2026-12-02"
   },
   "quicklook-csv": {
     "status": "no_icon",
@@ -1970,14 +1964,14 @@
   "raven-reader": {
     "status": "failed",
     "reason": "download failed: curl: (56) The requested URL returned error: 403",
-    "attempts": 8,
-    "updated": "2026-11-01"
+    "attempts": 9,
+    "updated": "2026-12-02"
   },
   "realforce": {
     "status": "failed",
     "reason": "download failed: curl: (56) The requested URL returned error: 403",
-    "attempts": 3,
-    "updated": "2026-11-02"
+    "attempts": 4,
+    "updated": "2026-12-02"
   },
   "realtek-rtl815x-ethernet": {
     "status": "review",
@@ -2000,14 +1994,14 @@
   "rewind": {
     "status": "failed",
     "reason": "download failed:   0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0curl: (6) Could not resolve host: download.rewind.ai",
-    "attempts": 3,
-    "updated": "2026-11-02"
+    "attempts": 4,
+    "updated": "2026-12-02"
   },
   "ringcentral-phone": {
     "status": "failed",
     "reason": "download failed: curl: (22) The requested URL returned error: 403",
-    "attempts": 8,
-    "updated": "2026-11-01"
+    "attempts": 9,
+    "updated": "2026-12-02"
   },
   "rnnoise": {
     "status": "no_icon",
@@ -2018,8 +2012,8 @@
   "roaringapps": {
     "status": "failed",
     "reason": "download failed: curl: (56) The requested URL returned error: 404",
-    "attempts": 5,
-    "updated": "2026-11-01"
+    "attempts": 6,
+    "updated": "2026-12-02"
   },
   "rq": {
     "status": "no_icon",
@@ -2030,8 +2024,8 @@
   "safeincloud-password-manager": {
     "status": "failed",
     "reason": "download failed: curl: (56) The requested URL returned error: 404",
-    "attempts": 3,
-    "updated": "2026-11-02"
+    "attempts": 4,
+    "updated": "2026-12-02"
   },
   "salesforce-cli": {
     "status": "no_icon",
@@ -2048,8 +2042,8 @@
   "saoimageds9": {
     "status": "failed",
     "reason": "download failed: curl: (22) The requested URL returned error: 404",
-    "attempts": 3,
-    "updated": "2026-11-02"
+    "attempts": 4,
+    "updated": "2026-12-02"
   },
   "sapmachine-jdk": {
     "status": "curated",
@@ -2072,8 +2066,8 @@
   "scidvsmac": {
     "status": "failed",
     "reason": "sha256 mismatch (got 3a6ba7b47bdc...)",
-    "attempts": 3,
-    "updated": "2026-11-02"
+    "attempts": 4,
+    "updated": "2026-12-02"
   },
   "scriptql": {
     "status": "no_icon",
@@ -2089,9 +2083,9 @@
   },
   "securesafe": {
     "status": "failed",
-    "reason": "pkgutil failed: Could not unarchive /var/folders/n6/hn37q6pj7sj_9dmqqc2113800000gn/T/icon-securesafe-bdfwbfvt/securesafe-2.25.0.pkg (The operation couldn’t be completed. cpio read error: bad file format)",
-    "attempts": 7,
-    "updated": "2026-11-01"
+    "reason": "pkgutil failed: Could not unarchive /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/icon-securesafe-greoy5sy/securesafe-2.25.4.pkg (The operation couldn’t be completed. cpio read error: bad file format)",
+    "attempts": 8,
+    "updated": "2026-12-02"
   },
   "segger-jlink": {
     "status": "no_icon",
@@ -2114,8 +2108,8 @@
   "serene": {
     "status": "failed",
     "reason": "download failed: curl: (56) The requested URL returned error: 403",
-    "attempts": 3,
-    "updated": "2026-11-02"
+    "attempts": 4,
+    "updated": "2026-12-02"
   },
   "session-manager-plugin": {
     "status": "no_icon",
@@ -2141,12 +2135,6 @@
     "attempts": 0,
     "updated": "2026-11-01"
   },
-  "simpletex": {
-    "status": "failed",
-    "reason": "download failed: curl: (28) Operation timed out after 600008 milliseconds with 5537720 out of 97747850 bytes received",
-    "attempts": 5,
-    "updated": "2026-11-01"
-  },
   "sioyek": {
     "status": "no_icon",
     "reason": "no .icns in Resources",
@@ -2162,14 +2150,14 @@
   "skype": {
     "status": "failed",
     "reason": "download failed:   0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0curl: (6) Could not resolve host: download.skype.com",
-    "attempts": 3,
-    "updated": "2026-11-02"
+    "attempts": 4,
+    "updated": "2026-12-02"
   },
   "skype-for-business": {
     "status": "failed",
     "reason": "download failed: curl: (56) The requested URL returned error: 404",
-    "attempts": 3,
-    "updated": "2026-11-02"
+    "attempts": 4,
+    "updated": "2026-12-02"
   },
   "slack-cli": {
     "status": "no_icon",
@@ -2185,15 +2173,15 @@
   },
   "sonic-lineup": {
     "status": "failed",
-    "reason": "download failed: curl: (7) Failed to connect to code.soundsoftware.ac.uk port 443 after 6393 ms: Couldn't connect to server",
-    "attempts": 8,
-    "updated": "2026-11-01"
+    "reason": "download failed: curl: (7) Failed to connect to code.soundsoftware.ac.uk port 443 after 5261 ms: Couldn't connect to server",
+    "attempts": 9,
+    "updated": "2026-12-02"
   },
   "sonic3air": {
     "status": "failed",
     "reason": "sha256 mismatch (got 3631938e71df...)",
-    "attempts": 8,
-    "updated": "2026-11-01"
+    "attempts": 9,
+    "updated": "2026-12-02"
   },
   "soothe2": {
     "status": "no_icon",

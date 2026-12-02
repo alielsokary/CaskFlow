@@ -53320,6 +53320,32 @@
       ],
       "extractionVersion": 5,
       "diagnostics": []
+    },
+    "simpletex": {
+      "caskVersion": "0.2.12",
+      "sourceURL": "https://update.simpletex.net/publish/electron/darwin/SimpleTex-0.2.12-arm64.dmg",
+      "artifactSHA256": "ce69d50773583fc2026922fe3d2367c46971e95123198c734fb49d8978b5be7a",
+      "apps": [
+        {
+          "bundleName": "SimpleTex.app",
+          "bundleIdentifier": "com.spt.SimpleTex"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "postbox": {
+      "caskVersion": "7.0.65",
+      "sourceURL": "https://dist.postbox-inc.com/7.0.65/mac/postbox-7.0.65-mac64.dmg",
+      "artifactSHA256": "baa32f662fe1d3663f1bec4e3afb4120a31809bd6478d13f1b94d72a0363559c",
+      "apps": [
+        {
+          "bundleName": "Postbox.app",
+          "bundleIdentifier": "com.postbox-inc.postbox"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     }
   }
 }
