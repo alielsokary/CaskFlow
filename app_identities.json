@@ -53281,6 +53281,32 @@
       ],
       "extractionVersion": 5,
       "diagnostics": []
+    },
+    "filepane": {
+      "caskVersion": "2.0.19",
+      "sourceURL": "https://dl.devmate.com/com.mymixapps.FilePane/FilePane.dmg",
+      "artifactSHA256": "3b78223b04a84a0bb86aa9c32c1297e57f8a7e527291310956ddb8456004293f",
+      "apps": [
+        {
+          "bundleName": "FilePane.app",
+          "bundleIdentifier": "com.mymixapps.FilePane"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "audius": {
+      "caskVersion": "1.5.182",
+      "sourceURL": "https://download.audius.co/Audius-1.5.182-arm64.dmg",
+      "artifactSHA256": "7bd0cdcfd36922dc2cc5c019f178f6ba8914b8df507650d1ebfb6b75a09c0fe1",
+      "apps": [
+        {
+          "bundleName": "Audius.app",
+          "bundleIdentifier": "co.audius.app"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     }
   }
 }
