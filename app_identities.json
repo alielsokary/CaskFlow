@@ -53372,6 +53372,45 @@
       ],
       "extractionVersion": 5,
       "diagnostics": []
+    },
+    "sozoro": {
+      "caskVersion": "1.199.1,366",
+      "sourceURL": "https://github.com/K9i-0/sozoro/releases/download/macos/v1.199.1%2B366/Sozoro-macos-v1.199.1.dmg",
+      "artifactSHA256": "26b48d1d4057bb9dfd6a9f8f679ff94b9b52382418f205d2c147bb013b5cebde",
+      "apps": [
+        {
+          "bundleName": "Sozoro.app",
+          "bundleIdentifier": "com.k9i.ccpocket"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "craft-anything": {
+      "caskVersion": "0.6.1",
+      "sourceURL": "https://github.com/storytold/craft-anything/releases/download/v0.6.1/craft-anything-0.6.1-macos-universal.dmg",
+      "artifactSHA256": "bbb777d221a4ffe693323c1b6e625f02e71bfa04d74d32a5d50c4542655ed664",
+      "apps": [
+        {
+          "bundleName": "Craft Anything.app",
+          "bundleIdentifier": "ai.storyteller.craft-anything"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "network-share-mounter": {
+      "caskVersion": "4.2.2",
+      "sourceURL": "https://gitlab.rrze.fau.de/api/v4/projects/506/packages/generic/networksharemounter/release-4.2.2/NetworkShareMounter-4.2.2.dmg",
+      "artifactSHA256": "43fe3dd2e8581277f06c0f9831209c3dc30124328ebc6cbab3a27679facd9a7a",
+      "apps": [
+        {
+          "bundleName": "Network Share Mounter.app",
+          "bundleIdentifier": "de.fau.rrze.NetworkShareMounter"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     }
   }
 }
