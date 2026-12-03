@@ -6468,6 +6468,13 @@
     "og_desc": "An open source desktop app for working with AI agents. Connect any API or MCP server. Multitask naturally. Make it yours."
   },
   {
+    "token": "craft-anything",
+    "homepage": "https://getartcraft.com/apps/craft-anything",
+    "title": "Craft Anything: Understand how software works, then craft your own. - ArtCraft",
+    "meta_desc": "Study websites, apps, games and files with evidence-backed tools, then work with a coding agent to build and check your own project.",
+    "og_desc": "Explore how software works and build your own version."
+  },
+  {
     "token": "crashplan",
     "homepage": "https://www.crashplan.com/",
     "title": "CrashPlan | Backup & Recovery Solutions for Businesses & Individuals",
@@ -38176,6 +38183,13 @@
     "title": "Network Radar",
     "meta_desc": "Network Radar is a powerful network scanning and management tool for macOS that anyone can use.",
     "og_desc": ""
+  },
+  {
+    "token": "network-share-mounter",
+    "homepage": "https://www.nsm.faumac.rrze.de/",
+    "title": "Network Share Mounter",
+    "meta_desc": "Eine macOS Menüleisten-App für Netzlaufwerke.",
+    "og_desc": "Automatische Netzlaufwerke für macOS. Enterprise-ready und Open-Source."
   },
   {
     "token": "network-weather",
