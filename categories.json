@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedDate": "2026-12-02",
-  "totalCasks": 5044,
+  "generatedDate": "2026-12-03",
+  "totalCasks": 5046,
   "categories": {
     "developerTools": {
       "displayName": "Developer Tools",
@@ -2976,12 +2976,6 @@
       "primary": "games",
       "secondary": []
     },
-    "cc-pocket": {
-      "primary": "developerTools",
-      "secondary": [
-        "ai"
-      ]
-    },
     "cc-switch": {
       "primary": "developerTools",
       "secondary": [
@@ -4176,6 +4170,12 @@
     },
     "craft-agents": {
       "primary": "productivity",
+      "secondary": [
+        "ai"
+      ]
+    },
+    "craft-anything": {
+      "primary": "developerTools",
       "secondary": [
         "ai"
       ]
@@ -13022,6 +13022,12 @@
       "primary": "utilities",
       "secondary": []
     },
+    "network-share-mounter": {
+      "primary": "utilities",
+      "secondary": [
+        "menuBar"
+      ]
+    },
     "network-weather": {
       "primary": "utilities",
       "secondary": [
@@ -18438,6 +18444,12 @@
     "sourcetree": {
       "primary": "developerTools",
       "secondary": []
+    },
+    "sozoro": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
     },
     "space-capsule": {
       "primary": "utilities",

@@ -1,18 +1,21 @@
 # Daily classification update
 
-Generated 2026-12-02
+Generated 2026-12-03
 
 ## Summary
 
-- 3 new casks classified
+- 2 new casks classified
 - 0 classifications require manual review (confidence below 0.75)
 - 0 new casks **skipped** (LLM/validation failures, will retry tomorrow)
-- 0 casks renamed in Homebrew (classification migrated, no LLM call)
+- 1 casks renamed in Homebrew (classification migrated, no LLM call)
+
+## Renamed (classification migrated)
+
+- `cc-pocket` → `sozoro`
 
 ## New classifications
 
 | token | primary | secondary | confidence | reason |
 |---|---|---|---|---|
-| `asyar` | productivity | utilities | 0.75 | A command launcher and productivity toolbox akin to Alfred/Raycast, best fitting productivity with utility overlap. |
-| `motty` | developerTools | utilities, ai | 0.80 | SSH/SFTP client with terminal, port forwarding, and remote desktop features, fitting developer tools with AI assistant trait. |
-| `pruneo` | utilities | ai | 0.90 | Disk cleaner utility that quarantines files before deletion, with an AI agent feature. |
+| `craft-anything` | developerTools | ai | 0.75 | A reverse-engineering/app rebuilding tool aimed at developers that works with a coding agent, fitting developer tools with an AI trait. |
+| `network-share-mounter` | utilities | menuBar | 0.80 | A menu-bar utility that automatically mounts network shares (SMB/AFP/WebDAV), which is a system-level file access task. |
