@@ -1,7 +1,7 @@
 {
   "version": 2,
   "generatedDate": "2026-12-04",
-  "totalCasks": 5052,
+  "totalCasks": 5053,
   "categories": {
     "developerTools": {
       "displayName": "Developer Tools",
@@ -18265,6 +18265,10 @@
       "secondary": [
         "utilities"
       ]
+    },
+    "snowflake-odbc": {
+      "primary": "developerTools",
+      "secondary": []
     },
     "snowflake-snowsql": {
       "primary": "developerTools",
