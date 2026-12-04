@@ -46397,6 +46397,13 @@
     "og_desc": "Powerful text expander and snippet manager for macOS and iOS. Expand keywords instantly, automate typing, and sync across all your Apple devices."
   },
   {
+    "token": "snowflake-odbc",
+    "homepage": "https://docs.snowflake.com/en/developer-guide/odbc/odbc",
+    "title": "ODBC Driver | Snowflake Documentation",
+    "meta_desc": "Choose installation, update, or migration instructions for Snowflake ODBC Driver 3.x and 4.x.",
+    "og_desc": ""
+  },
+  {
     "token": "snowflake-snowsql",
     "homepage": "https://snowflake.com/",
     "title": "Snowflake AI Data Cloud",
