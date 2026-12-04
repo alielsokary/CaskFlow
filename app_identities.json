@@ -53411,6 +53411,97 @@
       ],
       "extractionVersion": 5,
       "diagnostics": []
+    },
+    "snowflake-odbc": {
+      "caskVersion": "4.4.0",
+      "sourceURL": "https://sfc-repo.snowflakecomputing.com/odbc/macuniversal/4.4.0/snowflake-odbc-4.4.0.universal.dmg",
+      "artifactSHA256": "78773a53495e733d14a6c98757fdcef7caea1fa8f5c752d1e6e34d48ab8f1659",
+      "apps": [],
+      "extractionVersion": 5,
+      "diagnostics": [
+        {
+          "artifact": "PackageInfo",
+          "reason": "no application payload under /Applications"
+        }
+      ]
+    },
+    "scape": {
+      "caskVersion": "0.61.1333",
+      "sourceURL": "https://api.v2.scape.app/desktop/download?arch=arm64&platform=darwin",
+      "artifactSHA256": "6a58c484e94114696847a24c58ac75076cb19e370f9645a4cdee981170111022",
+      "apps": [
+        {
+          "bundleName": "Scape.app",
+          "bundleIdentifier": "com.todesktop.250714ze0s6yf"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "quiet-md": {
+      "caskVersion": "0.2.1",
+      "sourceURL": "https://github.com/s1dashu/quiet-md/releases/download/v0.2.1/quiet-md-0.2.1-macos-arm64.dmg",
+      "artifactSHA256": "ff4e3bd33bd15eb0faeacccbe4c0338a8c5e42982f7e54adc53ce27ada31414d",
+      "apps": [
+        {
+          "bundleName": "Quiet.app",
+          "bundleIdentifier": "com.s1dashu.quietmd"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "numara": {
+      "caskVersion": "8.2.0",
+      "sourceURL": "https://github.com/bornova/numara-calculator/releases/download/v8.2.0/Numara-8.2.0-arm64.dmg",
+      "artifactSHA256": "812eb11a11907d360352ca468494d0a320079c2e794c35ba4b0918789a36aa3e",
+      "apps": [
+        {
+          "bundleName": "Numara.app",
+          "bundleIdentifier": "com.numara.app"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "rex-app": {
+      "caskVersion": "1.0.0,2275",
+      "sourceURL": "https://blob.superlogical.com/public/rex-app/stable-arm64/Rex-1.0.0-2275.dmg",
+      "artifactSHA256": "c34b74e98ccdbeb318945534f23cb49330d9a45a3ec4d7e5d71f5db12479ab62",
+      "apps": [
+        {
+          "bundleName": "Rex.app",
+          "bundleIdentifier": "com.superlogical.rex"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "fluxdown": {
+      "caskVersion": "0.6.10",
+      "sourceURL": "https://github.com/zerx-lab/FluxDown/releases/download/v0.6.10/FluxDown-0.6.10-macos-arm64.dmg",
+      "artifactSHA256": "b52479a5ec44d5baf0065bbf88e776bcabeef352197c314e5d831be8592fbd9b",
+      "apps": [
+        {
+          "bundleName": "FluxDown.app",
+          "bundleIdentifier": "com.fluxdown.app"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "oxideterm": {
+      "caskVersion": "2.5.0",
+      "sourceURL": "https://github.com/AnalyseDeCircuit/oxideterm/releases/download/v2.5.0/OxideTerm_2.5.0_macos_arm64.dmg",
+      "artifactSHA256": "88cf1b2f1bebf1cc5f801ff18e413226db03125f82b1805da44ffe9a176ec67f",
+      "apps": [
+        {
+          "bundleName": "OxideTerm.app",
+          "bundleIdentifier": "com.oxideterm.app"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     }
   }
 }

@@ -2165,6 +2165,12 @@
     "attempts": 0,
     "updated": "2026-07-08"
   },
+  "snowflake-odbc": {
+    "status": "no_icon",
+    "reason": "no .app found in expanded artifact",
+    "attempts": 0,
+    "updated": "2026-12-04"
+  },
   "sonarqube-cli": {
     "status": "no_icon",
     "reason": "CLI-only cask -- app renders a CLI tile by design",
