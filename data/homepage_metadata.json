@@ -10469,6 +10469,13 @@
     "og_desc": "Software to warm up your computer display at night, to match your indoor lighting."
   },
   {
+    "token": "fluxdown",
+    "homepage": "https://fluxdown.com/",
+    "title": "macOS",
+    "meta_desc": "A native, GPU-rendered download manager with a Rust engine: runtime dynamic segmentation, HTTP/FTP/BitTorrent/eD2K/HLS/DASH, browser capture, plugins, CLI, API, a headless server and Android & iOS apps. Free and open source.",
+    "og_desc": "A native, GPU-rendered download manager with a Rust engine: runtime dynamic segmentation, HTTP/FTP/BitTorrent/eD2K/HLS/DASH, browser capture, plugins, CLI, API, a headless server and Android & iOS apps. Free and open source."
+  },
+  {
     "token": "fluxer",
     "homepage": "https://fluxer.app/",
     "title": "Fluxer - A chat app that puts you first",
@@ -38730,6 +38737,13 @@
     "og_desc": ""
   },
   {
+    "token": "numara",
+    "homepage": "https://numara.io/",
+    "title": "Numara Calculator",
+    "meta_desc": "A simple but powerful notepad calculator that gives answers as you type. Features support for symbolic computation, with a large set of built-in functions and constants, unit conversion including currencies, variables, function plotting, percentages, and much more.",
+    "og_desc": ""
+  },
+  {
     "token": "numi",
     "homepage": "https://numi.app/",
     "title": "Numi. Beautiful calculator app for Mac, Windows & Linux.",
@@ -40215,6 +40229,13 @@
     "title": "GitHub - AuroraWright/owocr: Multi-service, multi-platform optical character recognition · GitHub",
     "meta_desc": "Multi-service, multi-platform optical character recognition - AuroraWright/owocr",
     "og_desc": "Multi-service, multi-platform optical character recognition - AuroraWright/owocr"
+  },
+  {
+    "token": "oxideterm",
+    "homepage": "https://oxideterm.app/",
+    "title": "OxideTerm - Native SSH workspace for remote servers",
+    "meta_desc": "A free, native GPUI SSH client for remote servers: terminals, SFTP, port forwarding, remote editing, RDP/VNC, local shells, and BYOK OxideSens AI. No Electron, no telemetry, no subscription.",
+    "og_desc": "A free, native GPUI SSH client for remote servers: terminals, SFTP, port forwarding, remote editing, RDP/VNC, local shells, and BYOK OxideSens AI. No Electron, no telemetry, no subscription."
   },
   {
     "token": "oxygen-xml-developer",
@@ -43126,6 +43147,13 @@
     "og_desc": ""
   },
   {
+    "token": "quiet-md",
+    "homepage": "https://quiet.md/",
+    "title": "quiet.md - 又快又安静的本地笔记",
+    "meta_desc": "Rust + GPUI 原生绘制的本地笔记应用。百万字文档依然流畅，笔记全部存在你的电脑上，兼容飞书文档格式。支持 macOS、Windows 和 Linux（实验性）。",
+    "og_desc": "原生绘制，本地优先，兼容飞书文档格式。macOS、Windows 与 Linux 免费下载。"
+  },
+  {
     "token": "quip",
     "homepage": "https://quip.com/",
     "title": "Quip Logo",
@@ -44063,6 +44091,13 @@
     "og_desc": "RewriteBar is the leading macOS AI writing assistant. Fix grammar, translate to 500+ languages, and enhance your writing in any app with AI-powered actions."
   },
   {
+    "token": "rex-app",
+    "homepage": "https://www.superlogical.com/rex",
+    "title": "Rex. The magical, modern terminal.",
+    "meta_desc": "Rex is a modern terminal built to make any machine feel like your machine.",
+    "og_desc": "A terminal that makes every machine feel local, built by the makers of Ghostty. Free, on Mac, iPhone and iPad, and Windows."
+  },
+  {
     "token": "rhino-app",
     "homepage": "https://www.rhino3d.com/",
     "title": "Rhino - Rhinoceros 3D",
@@ -44767,6 +44802,13 @@
     "title": "Scala IDEs | \n      \n      Scala Documentation",
     "meta_desc": "",
     "og_desc": ""
+  },
+  {
+    "token": "scape",
+    "homepage": "https://scape.app/",
+    "title": "The intelligent email inbox | Scape",
+    "meta_desc": "Scape is an AI email client that proactively drafts replies and surfaces what matters. Built for professionals who live in their inbox.",
+    "og_desc": "Scape is an AI email client that proactively drafts replies and surfaces what matters. Built for professionals who live in their inbox."
   },
   {
     "token": "scapple",

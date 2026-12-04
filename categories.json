@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedDate": "2026-12-03",
-  "totalCasks": 5046,
+  "generatedDate": "2026-12-04",
+  "totalCasks": 5052,
   "categories": {
     "developerTools": {
       "displayName": "Developer Tools",
@@ -6631,6 +6631,12 @@
     "flux-app": {
       "primary": "utilities",
       "secondary": []
+    },
+    "fluxdown": {
+      "primary": "utilities",
+      "secondary": [
+        "developerTools"
+      ]
     },
     "fluxer": {
       "primary": "communication",
@@ -13383,6 +13389,12 @@
       "primary": "audioMusic",
       "secondary": []
     },
+    "numara": {
+      "primary": "productivity",
+      "secondary": [
+        "scienceEducation"
+      ]
+    },
     "numi": {
       "primary": "productivity",
       "secondary": [
@@ -14333,6 +14345,12 @@
     "owocr": {
       "primary": "utilities",
       "secondary": []
+    },
+    "oxideterm": {
+      "primary": "developerTools",
+      "secondary": [
+        "utilities"
+      ]
     },
     "oxygen-xml-developer": {
       "primary": "developerTools",
@@ -16193,6 +16211,10 @@
         "securityPrivacy"
       ]
     },
+    "quiet-md": {
+      "primary": "productivity",
+      "secondary": []
+    },
     "quip": {
       "primary": "productivity",
       "secondary": []
@@ -16800,6 +16822,12 @@
         "ai"
       ]
     },
+    "rex-app": {
+      "primary": "developerTools",
+      "secondary": [
+        "utilities"
+      ]
+    },
     "rhino-app": {
       "primary": "designGraphics",
       "secondary": []
@@ -17259,6 +17287,12 @@
     "scansnap-home": {
       "primary": "other",
       "secondary": []
+    },
+    "scape": {
+      "primary": "communication",
+      "secondary": [
+        "ai"
+      ]
     },
     "scapple": {
       "primary": "productivity",
