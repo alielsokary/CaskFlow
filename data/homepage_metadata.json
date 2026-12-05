@@ -5638,6 +5638,13 @@
     "og_desc": "Desktop application that helps you understand and reduce your AWS billing costs."
   },
   {
+    "token": "cloudroom",
+    "homepage": "https://www.cloudroom.dev/",
+    "title": "Cloudroom | open-source cloud agents",
+    "meta_desc": "Any model. Any harness. Any subscription. Cloudroom gives you cloud agents for free, and it is fully open source.",
+    "og_desc": "Any model. Any harness. Any subscription. Cloudroom gives you cloud agents for free, and it is fully open source."
+  },
+  {
     "token": "cloudup",
     "homepage": "https://cloudup.com/download",
     "title": "Cloudup",
@@ -6452,6 +6459,13 @@
     "title": "GitHub - yusukeshib/cpuinfo: cpumeter menubar app for mac. · GitHub",
     "meta_desc": "cpumeter menubar app for mac. Contribute to yusukeshib/cpuinfo development by creating an account on GitHub.",
     "og_desc": "cpumeter menubar app for mac. Contribute to yusukeshib/cpuinfo development by creating an account on GitHub."
+  },
+  {
+    "token": "cra",
+    "homepage": "https://crabrowser.app/",
+    "title": "Cra - Free, open-source Arc replacement for macOS",
+    "meta_desc": "The free, open-source Arc replacement for macOS. Spaces, pinned tabs, split view and Arc's shortcuts, with your Arc sidebar imported in one go.",
+    "og_desc": "The free, open-source Arc replacement for macOS. Spaces, pinned tabs, split view and Arc's shortcuts, with your Arc sidebar imported in one go."
   },
   {
     "token": "craft",
@@ -33205,6 +33219,13 @@
     "og_desc": ""
   },
   {
+    "token": "kiri",
+    "homepage": "https://runkiri.com/",
+    "title": "Kiri: faster Docker alternative and Docker Desktop replacement",
+    "meta_desc": "Replace Docker Desktop with Kiri, a faster Docker alternative for Mac, Windows and Linux: free, open source, one Rust daemon, docker run in 22 ms on a Mac.",
+    "og_desc": "Replace Docker Desktop with Kiri, a faster Docker alternative for Mac, Windows and Linux: free, open source, one Rust daemon, docker run in 22 ms on a Mac."
+  },
+  {
     "token": "kiro",
     "homepage": "https://kiro.dev/",
     "title": "Kiro: Agentic AI development from prototype to production",
@@ -38112,6 +38133,13 @@
     "homepage": "https://netbeans.apache.org/",
     "title": "Welcome to Apache NetBeans",
     "meta_desc": "Apache NetBeans",
+    "og_desc": ""
+  },
+  {
+    "token": "netbird-app",
+    "homepage": "https://netbird.io/",
+    "title": "NetBird - Open Source Zero Trust Networking",
+    "meta_desc": "WireGuard®-based overlay network and Zero Trust Network Access in one platform for reliable and secure connectivity",
     "og_desc": ""
   },
   {
@@ -52663,6 +52691,13 @@
     "title": "MikroTik\n                    · Routers and Wireless",
     "meta_desc": "MikroTik makes networking hardware and software, which is used in nearly all countries of the world. Our mission is to make existing Internet technologies faster, more powerful and affordable to wider range of users.",
     "og_desc": "MikroTik makes networking hardware and software, which is used in nearly all countries of the world. Our mission is to make existing Internet technologies faster, more powerful and affordable to wider range of users."
+  },
+  {
+    "token": "winc",
+    "homepage": "https://winc.si/",
+    "title": "Winc: A Fast, Native Code Editor Built in Rust",
+    "meta_desc": "A native code editor built in Rust. Launches in 0.1 s, holds a 100 MB file in 35 MB, with diffs, Git, and a terminal built in. For macOS, Linux, and Windows.",
+    "og_desc": "A native code editor built in Rust. Launches in 0.1 s, holds a 100 MB file in 35 MB, with diffs, Git, and a terminal built in. For macOS, Linux, and Windows."
   },
   {
     "token": "winclone",

@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedDate": "2026-12-04",
-  "totalCasks": 5053,
+  "generatedDate": "2026-12-05",
+  "totalCasks": 5058,
   "categories": {
     "developerTools": {
       "displayName": "Developer Tools",
@@ -3626,6 +3626,12 @@
       "primary": "developerTools",
       "secondary": []
     },
+    "cloudroom": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
     "cloudup": {
       "primary": "cloudStorage",
       "secondary": []
@@ -4161,6 +4167,10 @@
       "secondary": [
         "utilities"
       ]
+    },
+    "cra": {
+      "primary": "browsers",
+      "secondary": []
     },
     "craft": {
       "primary": "productivity",
@@ -9832,6 +9842,10 @@
       "primary": "utilities",
       "secondary": []
     },
+    "kiri": {
+      "primary": "developerTools",
+      "secondary": []
+    },
     "kiro": {
       "primary": "developerTools",
       "secondary": [
@@ -12985,6 +12999,12 @@
     "netbeans": {
       "primary": "developerTools",
       "secondary": []
+    },
+    "netbird-app": {
+      "primary": "securityPrivacy",
+      "secondary": [
+        "utilities"
+      ]
     },
     "netdownloadhelpercoapp": {
       "primary": "utilities",
@@ -22311,6 +22331,10 @@
     },
     "winbox": {
       "primary": "other",
+      "secondary": []
+    },
+    "winc": {
+      "primary": "developerTools",
       "secondary": []
     },
     "winclone": {
