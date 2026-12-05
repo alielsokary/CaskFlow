@@ -53502,6 +53502,73 @@
       ],
       "extractionVersion": 5,
       "diagnostics": []
+    },
+    "cra": {
+      "caskVersion": "0.1.64",
+      "sourceURL": "https://github.com/VictorKildahl/cra/releases/download/v0.1.64/Cra.dmg",
+      "artifactSHA256": "2ea077c060af9fafb20568491f3e3e0cb8a0b9e10ba3bc73f316e86aaa226304",
+      "apps": [
+        {
+          "bundleName": "Cra.app",
+          "bundleIdentifier": "dk.kildahl.cra"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "netbird-app": {
+      "caskVersion": "0.84.1",
+      "sourceURL": "https://github.com/netbirdio/netbird/releases/download/v0.84.1/netbird_0.84.1_darwin.pkg",
+      "artifactSHA256": "160eca45455cd60a7cb78503b1110ef3a55910326aa8999cb69552760b1bebd3",
+      "apps": [
+        {
+          "bundleName": "NetBird.app",
+          "bundleIdentifier": "io.netbird.client",
+          "packageIdentifier": "io.netbird.client",
+          "installedPath": "/Applications/NetBird.app"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "kiri": {
+      "caskVersion": "0.3.0",
+      "sourceURL": "https://github.com/libracoder/kiri/releases/download/v0.3.0/Kiri-0.3.0-arm64.dmg",
+      "artifactSHA256": "efa89acd6fa0223b417a23d36e86eaa3f03c32f5ec348b15ab9a0ac703ef1282",
+      "apps": [
+        {
+          "bundleName": "Kiri.app",
+          "bundleIdentifier": "dev.kiri.app"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "winc": {
+      "caskVersion": "0.2.441",
+      "sourceURL": "https://github.com/DEEIX-AI/Winc/releases/download/v0.2.441/Winc-0.2.441-macos-arm64.dmg",
+      "artifactSHA256": "8b52bcf02887c7d96a75841d54755038eec89dd25ca0fc000ca2a25de9f39b1a",
+      "apps": [
+        {
+          "bundleName": "winc.app",
+          "bundleIdentifier": "com.deeix.winc"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "cloudroom": {
+      "caskVersion": "188",
+      "sourceURL": "https://github.com/davidondrej/cloudroom/releases/download/gui-v188/Cloudroom-v188-arm64.zip",
+      "artifactSHA256": "34ef37777df062dae8a239bf474e4bedd1370a03252441498c5f0292af81cfe1",
+      "apps": [
+        {
+          "bundleName": "Cloudroom.app",
+          "bundleIdentifier": "dev.cloudroom.gui"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     }
   }
 }
