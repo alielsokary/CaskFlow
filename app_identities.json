@@ -282,15 +282,17 @@
       ]
     },
     "nvidia-pair": {
-      "caskVersion": "0.1.1",
-      "sourceURL": "https://github.com/NVIDIA/Personal-AI-Router/releases/download/v0.1.1/NVPAIR-Setup-0.1.1-arm64.dmg",
-      "artifactSHA256": "ee719fd699308c87e289f799cd780b799636343865638e8af65a57b953cb3f44",
+      "caskVersion": "1.1.1",
+      "sourceURL": "https://github.com/NVIDIA/Personal-AI-Router/releases/download/v1.1.1/NVPAIR-Setup-1.1.1-arm64.dmg",
+      "artifactSHA256": "f8144bbf777c918e066967a4496d2a0871489d9b01a2a2749e80e80c7e45a6bf",
       "apps": [
         {
-          "bundleName": "PAIR.app",
+          "bundleName": "NVIDIA PAIR.app",
           "bundleIdentifier": "com.nvidia.nvpair"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "kkterm": {
       "caskVersion": "3000.0.17",
@@ -16377,14 +16379,14 @@
       "caskVersion": "1.2.0",
       "sourceURL": "https://speechpulse.com/download/avbeam.dmg",
       "artifactSHA256": "254e16c5973ceefa5c1c27a8b311585ea7fb2a064d26d377377a8dbc27404590",
-      "apps": [],
-      "extractionVersion": 2,
-      "diagnostics": [
+      "apps": [
         {
-          "artifact": "avbeam.app",
-          "reason": "unsupported CFBundleIdentifier: 'avbeam'"
+          "bundleName": "avbeam.app",
+          "bundleIdentifier": "avbeam"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "audiocupcake": {
       "caskVersion": "1.0.19",
@@ -16840,15 +16842,17 @@
       ]
     },
     "beatunes": {
-      "caskVersion": "5.2.36",
-      "sourceURL": "https://coxy.beatunes.com/download/beaTunes-5-2-36.dmg",
-      "artifactSHA256": "c0420fec7f20decb52a27909bd0c27a572a735624b5a2a4e9a55f67f39db7b31",
+      "caskVersion": "6.0.3",
+      "sourceURL": "https://coxy.beatunes.com/download/beaTunes-6-0-3-arm64.dmg",
+      "artifactSHA256": "477edced2e79780c6b9d5ccebf6838df8d9858be039193c0983aac726b4c9df6",
       "apps": [
         {
-          "bundleName": "beaTunes5.app",
+          "bundleName": "beaTunes.app",
           "bundleIdentifier": "com.tagtraum.beatunes"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "bit-slicer": {
       "caskVersion": "1.9.2",
@@ -17618,17 +17622,17 @@
       ]
     },
     "bria": {
-      "caskVersion": "6.8.8,131080",
-      "sourceURL": "https://counterpath.s3.amazonaws.com/downloads/Bria_6.8.8_131080.dmg",
-      "artifactSHA256": "bce3749db091916ffc4441ee3e854684b7ff7c01aa7818f443d476bc16572986",
-      "apps": [],
-      "extractionVersion": 2,
-      "diagnostics": [
+      "caskVersion": "6.8.8.2,131593",
+      "sourceURL": "https://counterpath.s3.amazonaws.com/downloads/Bria_6.8.8.2_131593.dmg",
+      "artifactSHA256": "03451c771c81efda2d9926e9bdfdf11b74a5d6b4c78734156b22229924bd2734",
+      "apps": [
         {
-          "artifact": "Bria.app",
-          "reason": "unsupported CFBundleIdentifier: 'com.CounterPath_Corporation.Bria'"
+          "bundleName": "Bria.app",
+          "bundleIdentifier": "com.CounterPath_Corporation.Bria"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "butt": {
       "caskVersion": "1.47.0",
@@ -17790,14 +17794,14 @@
       "caskVersion": "2.0.66",
       "sourceURL": "https://www.calmlywriter.com/releases/Calmly%20Writer-2.0.66-arm64.dmg",
       "artifactSHA256": "68d4901681e4eb908ed34db32ae529bf93cccf1c52e0313482eaa91132006428",
-      "apps": [],
-      "extractionVersion": 2,
-      "diagnostics": [
+      "apps": [
         {
-          "artifact": "Calmly Writer.app",
-          "reason": "unsupported CFBundleIdentifier: 'calmlywriter'"
+          "bundleName": "Calmly Writer.app",
+          "bundleIdentifier": "calmlywriter"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "captin": {
       "caskVersion": "2.0.1",
@@ -17888,17 +17892,17 @@
       ]
     },
     "carbide-create": {
-      "caskVersion": "853",
-      "sourceURL": "https://carbide-downloads.website-us-east-1.linodeobjects.com/cc/stable/853/CarbideCreate-853.dmg",
-      "artifactSHA256": "35a06405128209a149480a0f73a54e8adfd694c97b20b11c30f1b87c1066e80e",
-      "apps": [],
-      "extractionVersion": 2,
-      "diagnostics": [
+      "caskVersion": "876",
+      "sourceURL": "https://carbide-downloads.website-us-east-1.linodeobjects.com/cc/stable/876/CarbideCreate-876.dmg",
+      "artifactSHA256": "d430027fe869d9c8d8ad0c788e68243a91301e12a7dfb2b8853c85be88897e35",
+      "apps": [
         {
-          "artifact": "Carbide Create.app",
-          "reason": "unsupported CFBundleIdentifier: 'com.carbide3d.Carbide Create'"
+          "bundleName": "Carbide Create.app",
+          "bundleIdentifier": "com.carbide3d.Carbide Create"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "cardhop": {
       "caskVersion": "2.5",
@@ -21712,17 +21716,17 @@
       ]
     },
     "fontcreator": {
-      "caskVersion": "16.0.0.3082",
-      "sourceURL": "https://www.high-logic.com/previousrelease/FontCreator16.0.0.3082.dmg",
-      "artifactSHA256": "41a17d2baa849142333acacf504ad3ef8b01ca2e01ee86a3bf223884cca04bd8",
-      "apps": [],
-      "extractionVersion": 2,
-      "diagnostics": [
+      "caskVersion": "16.0.0.3087",
+      "sourceURL": "https://www.high-logic.com/previousrelease/FontCreator16.0.0.3087.dmg",
+      "artifactSHA256": "a79c793fbdab9c37e72c871a2c3a877ac49c1057a1565900ea2cdc3ec84eba35",
+      "apps": [
         {
-          "artifact": "FontCreator.app",
-          "reason": "unsupported CFBundleIdentifier: 'FontCreator'"
+          "bundleName": "FontCreator.app",
+          "bundleIdentifier": "FontCreator"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "fontfinagler": {
       "caskVersion": "2.0.3",
@@ -22212,14 +22216,14 @@
       "caskVersion": "2025.09.0,17.09.25_860732f",
       "sourceURL": "https://github.com/gama-platform/gama/releases/download/2025.09.0/GAMA_2025.09.0_MacOS_M1_with_JDK_17.09.25_860732f.dmg",
       "artifactSHA256": "239959e7c593fbb91814b8b4385d9fb11f3c861507f7f66e622d4f9efadddd50",
-      "apps": [],
-      "extractionVersion": 2,
-      "diagnostics": [
+      "apps": [
         {
-          "artifact": "Gama.app",
-          "reason": "unsupported CFBundleIdentifier: 'Gama'"
+          "bundleName": "Gama.app",
+          "bundleIdentifier": "Gama"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "gdevelop": {
       "caskVersion": "5.6.282",
@@ -22236,14 +22240,14 @@
       "caskVersion": "2025.09.0,17.09.25_860732f",
       "sourceURL": "https://github.com/gama-platform/gama/releases/download/2025.09.0/GAMA_2025.09.0_MacOS_M1_17.09.25_860732f.dmg",
       "artifactSHA256": "e88709354ba28b05b6cf01e879401b1d964a3f4a6bbd8026ae8afc9e7c55ca05",
-      "apps": [],
-      "extractionVersion": 2,
-      "diagnostics": [
+      "apps": [
         {
-          "artifact": "Gama.app",
-          "reason": "unsupported CFBundleIdentifier: 'Gama'"
+          "bundleName": "Gama.app",
+          "bundleIdentifier": "Gama"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "gamma-control": {
       "caskVersion": "6.3.5",
@@ -24373,14 +24377,14 @@
       "caskVersion": "4.7.0",
       "sourceURL": "https://keymanager.trustasia.com/release/KeyManager-4.7.0-arm64.dmg",
       "artifactSHA256": "3f8f57626280fd077b8b87367e13b73d5ca8516c5466c0cb19ebd3e93b6f88ee",
-      "apps": [],
-      "extractionVersion": 2,
-      "diagnostics": [
+      "apps": [
         {
-          "artifact": "KeyManager.app",
-          "reason": "unsupported CFBundleIdentifier: 'keymanager'"
+          "bundleName": "KeyManager.app",
+          "bundleIdentifier": "keymanager"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "katalon-studio": {
       "caskVersion": "10.3.2",
@@ -25025,17 +25029,17 @@
       ]
     },
     "linkandroid": {
-      "caskVersion": "2.3.0",
-      "sourceURL": "https://github.com/modstart-lib/linkandroid/releases/download/v2.3.0/LinkAndroid-2.3.0-mac-arm64.dmg",
-      "artifactSHA256": "3107388eb8057d7c18cbd3c0478128dd76d7b4eef7c943c64035a080c7a96320",
-      "apps": [],
-      "extractionVersion": 2,
-      "diagnostics": [
+      "caskVersion": "2.6.0",
+      "sourceURL": "https://github.com/modstart-lib/linkandroid/releases/download/v2.6.0/LinkAndroid-2.6.0-mac-arm64.dmg",
+      "artifactSHA256": "d561e1897e9c61a625ad84d8f2bc2cbc810469af67ae525888f78bd48b66e850",
+      "apps": [
         {
-          "artifact": "LinkAndroid.app",
-          "reason": "unsupported CFBundleIdentifier: 'LinkAndroid'"
+          "bundleName": "LinkAndroid.app",
+          "bundleIdentifier": "LinkAndroid"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "linguax": {
       "caskVersion": "2025.12,5200",
@@ -25568,17 +25572,17 @@
       ]
     },
     "macrorecorder": {
-      "caskVersion": "4.0.51",
+      "caskVersion": "5.0.42",
       "sourceURL": "https://www.macrorecorder.com/MacroRecorderSetup.dmg",
-      "artifactSHA256": "eb95f1f7fe4b2f6ee9d8962de8a6ac8b3e3fc97de446fdbe246133290bbba67a",
-      "apps": [],
-      "extractionVersion": 2,
-      "diagnostics": [
+      "artifactSHA256": "54a6a7fd173dcc88a7fef7fc0e5f7f7f26aa2aa54e869d38b8e3dee16dc82804",
+      "apps": [
         {
-          "artifact": "MacroRecorder.app",
-          "reason": "unsupported CFBundleIdentifier: 'MacroRecorder'"
+          "bundleName": "MacroRecorder.app",
+          "bundleIdentifier": "MacroRecorder"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "maestral": {
       "caskVersion": "1.9.5",
@@ -25867,17 +25871,17 @@
       ]
     },
     "mediahuman-youtube-downloader": {
-      "caskVersion": "3.9.23",
+      "caskVersion": "3.9.24",
       "sourceURL": "https://www.mediahuman.net/files/YouTubeDownloader-arm.dmg",
-      "artifactSHA256": "1c60a38cdfbdb7bb36b6ee02c46a52f1c4013a8962917413795aaa5beba8d891",
-      "apps": [],
-      "extractionVersion": 2,
-      "diagnostics": [
+      "artifactSHA256": "955d910bc027703994dce1a907601fe0877d085f62212c0703d5c875a087717c",
+      "apps": [
         {
-          "artifact": "MediaHuman YouTube Downloader.app",
-          "reason": "unsupported CFBundleIdentifier: 'com.mediahuman.YouTube Downloader'"
+          "bundleName": "MediaHuman YouTube Downloader.app",
+          "bundleIdentifier": "com.mediahuman.YouTube Downloader"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "mathcha-notebook": {
       "caskVersion": "1.0.463",
@@ -27475,14 +27479,14 @@
       "caskVersion": "1.1",
       "sourceURL": "https://webvault.cs.uchicago.edu/sandlab/fawkes/files/nightshade/Nightshade-1.1-m1.dmg",
       "artifactSHA256": "ce9df85dd4227763bb89505a275e3b0dba58452b8c86a9b4ceec159fca188e0a",
-      "apps": [],
-      "extractionVersion": 2,
-      "diagnostics": [
+      "apps": [
         {
-          "artifact": "Nightshade.app",
-          "reason": "unsupported CFBundleIdentifier: 'Nightshade'"
+          "bundleName": "Nightshade.app",
+          "bundleIdentifier": "Nightshade"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "network-radar": {
       "caskVersion": "3.2",
@@ -30347,28 +30351,30 @@
       ]
     },
     "readyapi": {
-      "caskVersion": "4.2.0",
-      "sourceURL": "https://dl.eviware.com/ready-api/4.2.0/ReadyAPI-arm64-4.2.0.dmg",
-      "artifactSHA256": "e1e5ca628fe41b12d17da9b4aacb1f82b33126657c9c3e1f0e6c44ef6a7dc9f1",
+      "caskVersion": "4.4.0",
+      "sourceURL": "https://dl.eviware.com/ready-api/4.4.0/ReadyAPI-arm64-4.4.0.dmg",
+      "artifactSHA256": "8b8a5a3fd16bb3a935548c75747d2a9045fe883f267fbf10f4f66f67d14dff0e",
       "apps": [
         {
-          "bundleName": "ReadyAPI-4.2.0.app",
+          "bundleName": "ReadyAPI-4.4.0.app",
           "bundleIdentifier": "com.install4j.3080-8797-1984-6034.102895"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "quiet": {
-      "caskVersion": "11.0.1",
-      "sourceURL": "https://github.com/TryQuiet/quiet/releases/download/@quiet/desktop@11.0.1/Quiet-11.0.1-arm64.dmg",
-      "artifactSHA256": "f6e80723748d0fa6fe263284393a7c604d39cb6b6e08cee88a7f6cb305d91670",
-      "apps": [],
-      "extractionVersion": 2,
-      "diagnostics": [
+      "caskVersion": "11.3.1",
+      "sourceURL": "https://github.com/TryQuiet/quiet/releases/download/@quiet/desktop@11.3.1/Quiet-11.3.1-arm64.dmg",
+      "artifactSHA256": "375816cc338df46aeb8c1a92c191726633fb1e3ea164b0bdde242f27c7704301",
+      "apps": [
         {
-          "artifact": "Quiet.app",
-          "reason": "unsupported CFBundleIdentifier: 'Quiet'"
+          "bundleName": "Quiet.app",
+          "bundleIdentifier": "Quiet"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "recents": {
       "caskVersion": "2.5.0",
@@ -32235,17 +32241,17 @@
       ]
     },
     "sjmcl": {
-      "caskVersion": "1.3.1",
-      "sourceURL": "https://github.com/UNIkeEN/SJMCL/releases/download/v1.3.1/SJMCL_1.3.1_macos_aarch64.dmg",
-      "artifactSHA256": "815fff70148c26b113218af9fb88c010f80ea67dc1c506b43943dce835bcaefd",
-      "apps": [],
-      "extractionVersion": 2,
-      "diagnostics": [
+      "caskVersion": "1.5.0",
+      "sourceURL": "https://github.com/UNIkeEN/SJMCL/releases/download/v1.5.0/SJMCL_1.5.0_macos_aarch64.dmg",
+      "artifactSHA256": "9632965cdfaf908fa4562821eda0e8d541e25d2ee68a14c03127575b73a65ca2",
+      "apps": [
         {
-          "artifact": "SJMCL.app",
-          "reason": "unsupported CFBundleIdentifier: 'SJMCL'"
+          "bundleName": "SJMCL.app",
+          "bundleIdentifier": "SJMCL"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "slab": {
       "caskVersion": "1.8.0",
@@ -33242,17 +33248,17 @@
       ]
     },
     "supremo": {
-      "caskVersion": "4.12.0.2999",
-      "sourceURL": "https://assets.nanosystems.com/AutoUpdateS/macOS/standard/stable/Supremo_4.12.0.2999.dmg",
-      "artifactSHA256": "458a2263b9164f7cfddfd7df16379d9a38c3109ac65421dfae54290a1abed61a",
-      "apps": [],
-      "extractionVersion": 2,
-      "diagnostics": [
+      "caskVersion": "4.12.0.3004",
+      "sourceURL": "https://assets.nanosystems.com/AutoUpdateS/macOS/standard/stable/Supremo_4.12.0.3004.dmg",
+      "artifactSHA256": "878611cd82a49c6a9f26c35a1ed473e97546f3f1083f39ae20f212ffa3e79307",
+      "apps": [
         {
-          "artifact": "Supremo.app",
-          "reason": "unsupported CFBundleIdentifier: 'Supremo'"
+          "bundleName": "Supremo.app",
+          "bundleIdentifier": "Supremo"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "stravu-crystal": {
       "caskVersion": "0.3.5",
@@ -34215,15 +34221,17 @@
       ]
     },
     "tinderbox": {
-      "caskVersion": "11.8.0",
-      "sourceURL": "https://www.eastgate.com/download/tbx1180.dmg",
-      "artifactSHA256": "f7173867596f84292fcb26fc3ca59875d109fd67a00282a8f89e5b6a5375e9a9",
+      "caskVersion": "12.0.0",
+      "sourceURL": "https://www.eastgate.com/download/tbx1200.dmg",
+      "artifactSHA256": "2d3e7b1e7a9170a1de74af49f68a619b41e5f4575b4ee55527556efc34b82915",
       "apps": [
         {
-          "bundleName": "Tinderbox 11.app",
-          "bundleIdentifier": "com.eastgate.Tinderbox-11"
+          "bundleName": "Tinderbox 12.app",
+          "bundleIdentifier": "com.eastgate.Tinderbox-12"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "tiger-trade": {
       "caskVersion": "9.26.2",
@@ -53578,6 +53586,58 @@
         {
           "bundleName": "Foqos for Mac.app",
           "bundleIdentifier": "dev.ambitionsoftware.foqos.mac"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "motty": {
+      "caskVersion": "0.4.66",
+      "sourceURL": "https://github.com/t8y2/motty/releases/download/v0.4.66/motty-0.4.66-darwin-arm64.dmg",
+      "artifactSHA256": "7cfc8ae95f224ce610f95c6bee4d49eccd3056e1fb7d0a9be4dba06acc8b8a45",
+      "apps": [
+        {
+          "bundleName": "Motty.app",
+          "bundleIdentifier": "dev.motty.app"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "cycliqplus": {
+      "caskVersion": "4.4.3",
+      "sourceURL": "https://downloads.cycliq.com/CycliqPlus-4.4.3-aarch64.dmg",
+      "artifactSHA256": "8029d99f372b6d9cba2983941b3f1d0c2ced6b86db598421f4ec9b3cab35a459",
+      "apps": [
+        {
+          "bundleName": "CycliqPlus.app",
+          "bundleIdentifier": "com.cycliq.CycliqPlus-macos"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "bibigpt": {
+      "caskVersion": "4.859.0",
+      "sourceURL": "https://bibigpt-apps.chatvid.ai/desktop-releases/BibiGPT-4.859.0-darwin-aarch64.dmg",
+      "artifactSHA256": "e9a7d8f2623a980ae0741c54a17aad559d109ac9b2b5ef665c8bcf3d09c91bb5",
+      "apps": [
+        {
+          "bundleName": "BibiGPT.app",
+          "bundleIdentifier": "co.bibigpt.desktop"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "floe": {
+      "caskVersion": "0.6.1",
+      "sourceURL": "https://github.com/thaw-app/floe-updates/releases/download/0.6.1/Floe_0.6.1.zip",
+      "artifactSHA256": "3b188cedc30f57e1603ad60e660850d4ddef336ddf5577f7fc30cd1902e3c5a0",
+      "apps": [
+        {
+          "bundleName": "Floe.app",
+          "bundleIdentifier": "org.thaw.floe"
         }
       ],
       "extractionVersion": 5,
