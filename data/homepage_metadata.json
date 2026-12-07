@@ -4590,6 +4590,13 @@
     "og_desc": ""
   },
   {
+    "token": "casement-home",
+    "homepage": "https://casement.win/",
+    "title": "Casement - デスクトップアプリを持ち歩こう",
+    "meta_desc": "デスクトップアプリのウインドウを、そのままスマートフォン・iPad・XRヘッドセット・Macのウインドウとして持ち歩けます",
+    "og_desc": "デスクトップアプリのウインドウを、そのままスマートフォン・iPad・XRヘッドセット・Macのウインドウとして持ち歩けます"
+  },
+  {
     "token": "cashnotify",
     "homepage": "https://cashnotify.com/",
     "title": "CashNotify - Payment notifications app for Stripe and PayPal",
@@ -6740,6 +6747,13 @@
     "title": "What is Max? | Cycling '74",
     "meta_desc": "Max is an infinitely flexible space to create your own interactive software",
     "og_desc": "Max is an infinitely flexible space to create your own interactive software"
+  },
+  {
+    "token": "cycliqplus",
+    "homepage": "https://cycliq.com/pages/cycliqplus-desktop",
+    "title": "CycliqPlus Cycling Safety Software - Cycliq - Bike Camera and Safety Lights",
+    "meta_desc": "CycliqPlus's Sharing app allows you to quickly edit your video, overlay Strava metrics and share your footage to YouTube or Facebook.",
+    "og_desc": "CycliqPlus's Sharing app allows you to quickly edit your video, overlay Strava metrics and share your footage to YouTube or Facebook."
   },
   {
     "token": "cyd",
@@ -10376,6 +10390,13 @@
     "title": "Team Messenger & Online Collaboration Platform - Flock",
     "meta_desc": "Flock, the best team communication app and online collaboration platform, comes with team messaging, project management and other great features that improve productivity and boost speed of execution.",
     "og_desc": "Flock, the best team communication app and online collaboration platform, comes with team messaging, project management and other great features that improve productivity and boost speed of execution."
+  },
+  {
+    "token": "floe",
+    "homepage": "https://www.getthaw.app/floe",
+    "title": "Floe | Thaw",
+    "meta_desc": "Floe is the open source launcher for macOS: one hotkey opens a search over your apps, commands and settings, and it runs Raycast extensions unmodified.",
+    "og_desc": "Floe is the open source launcher for macOS: one hotkey opens a search over your apps, commands and settings, and it runs Raycast extensions unmodified."
   },
   {
     "token": "floodtide",
@@ -28410,6 +28431,13 @@
     "og_desc": ""
   },
   {
+    "token": "foqos",
+    "homepage": "https://www.foqos.app/mac.html",
+    "title": "Foqos for Mac - Sync Website Blocking from Your iPhone",
+    "meta_desc": "Foqos for Mac is the free companion to Foqos for iPhone. Open the iPhone app to sync your profiles so their websites can be blocked on your Mac when a session starts.",
+    "og_desc": "Open Foqos on your iPhone to sync your profiles, then block their websites during focused sessions on your Mac."
+  },
+  {
     "token": "fore-studio-vitals",
     "homepage": "https://vitalsmac.com/",
     "title": "Vitals: Activity Monitor Alternative and Process Inspector for Mac",
@@ -32243,6 +32271,13 @@
     "title": "JDK Builds from Oracle",
     "meta_desc": "",
     "og_desc": ""
+  },
+  {
+    "token": "jayjay",
+    "homepage": "https://jayjay.hewig.dev/",
+    "title": "JayJay - Native GUI for Jujutsu (jj) on macOS and Linux",
+    "meta_desc": "JayJay is a native GUI for Jujutsu (jj) on macOS and Linux: fast, keyboard-driven version control with a DAG graph, side-by-side diffs, diff edit, and conflict resolution.",
+    "og_desc": "A native jj GUI for macOS and Linux. DAG graph, side-by-side diffs, interdiff, diff edit, evolog, conflict resolution. Built in Rust, with SwiftUI on macOS and GPUI on Linux."
   },
   {
     "token": "jazz2-resurrection",
@@ -39797,6 +39832,13 @@
     "title": "OpenWork - Open source Claude Cowork alternative for teams",
     "meta_desc": "Bring your own model and provider, wire in your tools and context, and ship reusable agent setups across your org - with guardrails built in.",
     "og_desc": "Bring your own model and provider, wire in your tools and context, and ship reusable agent setups across your org - with guardrails built in."
+  },
+  {
+    "token": "openworker",
+    "homepage": "https://openworker.com/",
+    "title": "OpenWorker - Put AI to work.",
+    "meta_desc": "Get work done with OpenWorker Desktop. Build your own agent-powered apps with OpenWorker harness SDK.",
+    "og_desc": "Get work done with OpenWorker Desktop, or build your own agentic apps with OpenWorker harness SDK."
   },
   {
     "token": "openzfs",
@@ -53712,6 +53754,13 @@
     "title": "Bare Bones Software | Yojimbo",
     "meta_desc": "",
     "og_desc": ""
+  },
+  {
+    "token": "yosei",
+    "homepage": "https://yosei.app/",
+    "title": "Yosei · Your Mac on your iPhone and iPad",
+    "meta_desc": "Yosei puts your Mac on your iPhone, iPad or any display, shaped to fit each screen with no black bars. Touch, keys, sound both ways, from the next room or another country. On the App Store for iPhone and iPad.",
+    "og_desc": "Yosei puts your Mac on your iPhone, iPad or any display, shaped to fit each screen. From the next room, or another country."
   },
   {
     "token": "youdaodict",

@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedDate": "2026-12-05",
-  "totalCasks": 5058,
+  "generatedDate": "2026-12-07",
+  "totalCasks": 5065,
   "categories": {
     "developerTools": {
       "displayName": "Developer Tools",
@@ -2938,6 +2938,10 @@
       "primary": "designGraphics",
       "secondary": []
     },
+    "casement-home": {
+      "primary": "utilities",
+      "secondary": []
+    },
     "cashnotify": {
       "primary": "financeCrypto",
       "secondary": []
@@ -4346,6 +4350,12 @@
       "primary": "audioMusic",
       "secondary": [
         "developerTools"
+      ]
+    },
+    "cycliqplus": {
+      "primary": "videoMedia",
+      "secondary": [
+        "utilities"
       ]
     },
     "cyd": {
@@ -6574,6 +6584,12 @@
       "primary": "communication",
       "secondary": []
     },
+    "floe": {
+      "primary": "productivity",
+      "secondary": [
+        "utilities"
+      ]
+    },
     "floodtide": {
       "primary": "utilities",
       "secondary": []
@@ -6803,6 +6819,12 @@
     "foobar2000": {
       "primary": "audioMusic",
       "secondary": []
+    },
+    "foqos": {
+      "primary": "productivity",
+      "secondary": [
+        "utilities"
+      ]
     },
     "fore-studio-vitals": {
       "primary": "utilities",
@@ -9243,6 +9265,10 @@
       "secondary": [
         "productivity"
       ]
+    },
+    "jayjay": {
+      "primary": "developerTools",
+      "secondary": []
     },
     "jazz2-resurrection": {
       "primary": "games",
@@ -14103,6 +14129,13 @@
       "primary": "developerTools",
       "secondary": [
         "ai"
+      ]
+    },
+    "openworker": {
+      "primary": "productivity",
+      "secondary": [
+        "ai",
+        "developerTools"
       ]
     },
     "openzfs": {
@@ -22976,6 +23009,12 @@
     "yojimbo": {
       "primary": "productivity",
       "secondary": []
+    },
+    "yosei": {
+      "primary": "utilities",
+      "secondary": [
+        "videoMedia"
+      ]
     },
     "youdaodict": {
       "primary": "productivity",
