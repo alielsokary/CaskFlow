@@ -798,6 +798,10 @@
     "status": "no_icon",
     "reason": "no app/suite/pkg artifact"
   },
+  "chakachakakhan/tap/claude-desktop-linux": {
+    "status": "no_icon",
+    "reason": "no app/suite/pkg artifact"
+  },
   "chakachakakhan/tap/emacs-pgtk-linux": {
     "status": "no_icon",
     "reason": "no app/suite/pkg artifact"
@@ -807,6 +811,10 @@
     "reason": "no app/suite/pkg artifact"
   },
   "chakachakakhan/tap/opencodex": {
+    "status": "no_icon",
+    "reason": "no app/suite/pkg artifact"
+  },
+  "chakachakakhan/tap/opencodex-cli": {
     "status": "no_icon",
     "reason": "no app/suite/pkg artifact"
   },
@@ -907,6 +915,10 @@
     "reason": "no app/suite/pkg artifact"
   },
   "circleci-public/circleci/circleci-runner@3.1.14": {
+    "status": "no_icon",
+    "reason": "no app/suite/pkg artifact"
+  },
+  "circleci-public/circleci/circleci-runner@3.1.15": {
     "status": "no_icon",
     "reason": "no app/suite/pkg artifact"
   },
@@ -1190,6 +1202,14 @@
     "status": "no_icon",
     "reason": "no app/suite/pkg artifact"
   },
+  "docker/tap/sbx@0.54.1": {
+    "status": "no_icon",
+    "reason": "no app/suite/pkg artifact"
+  },
+  "docker/tap/sbx@0.55.0": {
+    "status": "no_icon",
+    "reason": "no app/suite/pkg artifact"
+  },
   "docker/tap/sbx@nightly": {
     "status": "no_icon",
     "reason": "no app/suite/pkg artifact"
@@ -1389,6 +1409,10 @@
     "reason": "no app/suite/pkg artifact"
   },
   "go-task/tap/go-task@3.54": {
+    "status": "no_icon",
+    "reason": "no app/suite/pkg artifact"
+  },
+  "go-task/tap/go-task@3.55": {
     "status": "no_icon",
     "reason": "no app/suite/pkg artifact"
   },
@@ -2153,6 +2177,18 @@
     "status": "no_icon",
     "reason": "no app/suite/pkg artifact"
   },
+  "loops-so/tap/loops@0.15.0": {
+    "status": "no_icon",
+    "reason": "no app/suite/pkg artifact"
+  },
+  "loops-so/tap/loops@0.16.0": {
+    "status": "no_icon",
+    "reason": "no app/suite/pkg artifact"
+  },
+  "loops-so/tap/loops@0.16.1": {
+    "status": "no_icon",
+    "reason": "no app/suite/pkg artifact"
+  },
   "loops-so/tap/loops@0.2.0": {
     "status": "no_icon",
     "reason": "no app/suite/pkg artifact"
@@ -2591,9 +2627,17 @@
     "status": "no_icon",
     "reason": "no app/suite/pkg artifact"
   },
+  "open-tap/casks/openforis-collect": {
+    "status": "no_icon",
+    "reason": "no app/suite/pkg artifact"
+  },
   "open-tap/casks/pivy-app": {
     "status": "no_icon",
     "reason": "no .app found in expanded artifact"
+  },
+  "open-tap/casks/rnnoise": {
+    "status": "no_icon",
+    "reason": "no app/suite/pkg artifact"
   },
   "open-tap/casks/salesforce-cli": {
     "status": "no_icon",
@@ -5184,6 +5228,10 @@
     "reason": "no app/suite/pkg artifact"
   },
   "zqxwce/tap/vphone-cli": {
+    "status": "no_icon",
+    "reason": "no app/suite/pkg artifact"
+  },
+  "zqxwce/tap/vphone-core-bundle": {
     "status": "no_icon",
     "reason": "no app/suite/pkg artifact"
   },
