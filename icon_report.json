@@ -635,6 +635,12 @@
     "attempts": 0,
     "updated": "2026-07-08"
   },
+  "electrum-ltc": {
+    "status": "failed",
+    "reason": "download failed: curl: (56) The requested URL returned error: 404",
+    "attempts": 1,
+    "updated": "2026-12-07"
+  },
   "enclave": {
     "status": "no_icon",
     "reason": "no .app found in expanded artifact",
@@ -898,6 +904,12 @@
     "reason": "CLI-only cask -- app renders a CLI tile by design",
     "attempts": 0,
     "updated": "2026-07-08"
+  },
+  "glaze-app": {
+    "status": "failed",
+    "reason": "download failed:   0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0curl: (6) Could not resolve host: mirror.cs.uchicago.edu",
+    "attempts": 1,
+    "updated": "2026-12-07"
   },
   "gltfquicklook": {
     "status": "no_icon",
@@ -2038,6 +2050,12 @@
     "reason": "no .app found in expanded artifact",
     "attempts": 0,
     "updated": "2026-07-08"
+  },
+  "sanctum": {
+    "status": "failed",
+    "reason": "download failed:   0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0curl: (6) Could not resolve host: sanctum.ai",
+    "attempts": 1,
+    "updated": "2026-12-07"
   },
   "saoimageds9": {
     "status": "failed",

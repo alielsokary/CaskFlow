@@ -18172,14 +18172,14 @@
       "caskVersion": "3.10.1",
       "sourceURL": "https://download.catlight.io/rel/mac/release/CatLightSetup-3.10.1.dmg",
       "artifactSHA256": "823a434d10c2360b82340a44c4a2cb53aa0d8794715acbd6bbce1ca5e088b40e",
-      "apps": [],
-      "extractionVersion": 2,
-      "diagnostics": [
+      "apps": [
         {
-          "artifact": "Catlight.app",
-          "reason": "unsupported CFBundleIdentifier: 'Catlight'"
+          "bundleName": "Catlight.app",
+          "bundleIdentifier": "Catlight"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "chia": {
       "caskVersion": "2.7.4",
@@ -19988,14 +19988,14 @@
       "caskVersion": "4.0.12",
       "sourceURL": "https://github.com/dixahq/dixa-desktop-app-release/releases/download/v4.0.12/dixa-4.0.12.dmg",
       "artifactSHA256": "a4e1a30d074e724ba24e9e2674a72bc4050f00161fb7dc23295a2c189ecda5bb",
-      "apps": [],
-      "extractionVersion": 2,
-      "diagnostics": [
+      "apps": [
         {
-          "artifact": "Dixa.app",
-          "reason": "unsupported CFBundleIdentifier: 'dixa'"
+          "bundleName": "Dixa.app",
+          "bundleIdentifier": "dixa"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "drata-agent": {
       "caskVersion": "3.9.0",
@@ -20783,14 +20783,14 @@
       "caskVersion": "4.5.4",
       "sourceURL": "https://github.com/groestlcoin/electrum-grs/releases/download/v4.5.4/electrum-grs-4.5.4.dmg",
       "artifactSHA256": "87fd71fe9cf8e2f185664778fd0106056c34a5c545d40b50322b91c705702cd1",
-      "apps": [],
-      "extractionVersion": 2,
-      "diagnostics": [
+      "apps": [
         {
-          "artifact": "Electrum-GRS.app",
-          "reason": "unsupported CFBundleIdentifier: 'Electrum-GRS'"
+          "bundleName": "Electrum-GRS.app",
+          "bundleIdentifier": "Electrum-GRS"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "emmetapp": {
       "caskVersion": "1.5.1",
@@ -21526,14 +21526,14 @@
       "caskVersion": "2.9.3",
       "sourceURL": "https://fixkey.download/fixkey%202.9.3.dmg",
       "artifactSHA256": "571e6cc6fe1d6f95e41bc68d5aaad5d6b1ecc943ec8efd43062646d7314ff520",
-      "apps": [],
-      "extractionVersion": 2,
-      "diagnostics": [
+      "apps": [
         {
-          "artifact": "fixkey.app",
-          "reason": "unsupported CFBundleIdentifier: 'fixkey'"
+          "bundleName": "fixkey.app",
+          "bundleIdentifier": "fixkey"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "flyenv": {
       "caskVersion": "4.18.3",
@@ -26933,17 +26933,17 @@
       "diagnostics": []
     },
     "mozregression-gui": {
-      "caskVersion": "7.3.0",
-      "sourceURL": "https://github.com/mozilla/mozregression/releases/download/7.3.0/mozregression-gui.dmg",
-      "artifactSHA256": "9270673f7e78540f482ff04ba66bfb392bd6095d5a693f32023129188625e157",
-      "apps": [],
-      "extractionVersion": 2,
-      "diagnostics": [
+      "caskVersion": "7.8.0",
+      "sourceURL": "https://github.com/mozilla/mozregression/releases/download/7.8.0/mozregression-gui.dmg",
+      "artifactSHA256": "511f59b95437d50905499330dab5fb133523c0b62d070f3b73f3c855655fc54b",
+      "apps": [
         {
-          "artifact": "mozregression GUI.app",
-          "reason": "unsupported CFBundleIdentifier: 'mozregression GUI'"
+          "bundleName": "mozregression GUI.app",
+          "bundleIdentifier": "mozregression GUI"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "motionik": {
       "caskVersion": "2.4.0",
@@ -33106,14 +33106,14 @@
       "caskVersion": "1.5.4",
       "sourceURL": "https://dm5.movescount.com/SuuntoDM5.dmg",
       "artifactSHA256": "955e9a3c3f4f1b8f71ca8fd4009270d40d2b2f3aad03ff293ec851ba8b805b71",
-      "apps": [],
-      "extractionVersion": 2,
-      "diagnostics": [
+      "apps": [
         {
-          "artifact": "SuuntoDM5.app",
-          "reason": "unsupported CFBundleIdentifier: 'SuuntoDM5'"
+          "bundleName": "SuuntoDM5.app",
+          "bundleIdentifier": "SuuntoDM5"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "superkey": {
       "caskVersion": "1.66",
@@ -34011,14 +34011,14 @@
       "caskVersion": "1.2.50",
       "sourceURL": "https://releases.threema.ch/web-electron/v1/release/Threema-Work-Latest.dmg",
       "artifactSHA256": "2033484988e09524cfa909e750bf6d429ecf40a4731c9e479843f1bcc7e59422",
-      "apps": [],
-      "extractionVersion": 2,
-      "diagnostics": [
+      "apps": [
         {
-          "artifact": "Threema Work.app",
-          "reason": "unsupported CFBundleIdentifier: 'threema-work-web'"
+          "bundleName": "Threema Work.app",
+          "bundleIdentifier": "threema-work-web"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "thumbhost3mf": {
       "caskVersion": "1.7.1",
@@ -35730,14 +35730,14 @@
       "caskVersion": "9.3.65",
       "sourceURL": "https://github.com/RPGLogs/Uploaders-warcraftlogs/releases/download/v9.3.65/warcraftlogs-v9.3.65.dmg",
       "artifactSHA256": "b59a93101cf3e8bf99e651520da0da96659a007260f6756652a6ede3e7eb9ad6",
-      "apps": [],
-      "extractionVersion": 2,
-      "diagnostics": [
+      "apps": [
         {
-          "artifact": "Warcraft Logs Uploader.app",
-          "reason": "unsupported CFBundleIdentifier: 'warcraftlogs'"
+          "bundleName": "Warcraft Logs Uploader.app",
+          "bundleIdentifier": "warcraftlogs"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "webkinz": {
       "caskVersion": "1.7.9",
@@ -36235,14 +36235,14 @@
       "caskVersion": "2.1.1",
       "sourceURL": "https://updater.wrkspace.co/download/version/2.1.1/darwin-arm64",
       "artifactSHA256": "8c8646bc61c855adc27dbdfe6a94223954be904bee961cdc3545000a6c4053ff",
-      "apps": [],
-      "extractionVersion": 2,
-      "diagnostics": [
+      "apps": [
         {
-          "artifact": "Wrkspace.app",
-          "reason": "unsupported CFBundleIdentifier: 'D7ZSWZ7KMM'"
+          "bundleName": "Wrkspace.app",
+          "bundleIdentifier": "D7ZSWZ7KMM"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "xca": {
       "caskVersion": "2.9.0",
@@ -42894,14 +42894,14 @@
       "caskVersion": "2.2.0",
       "sourceURL": "https://github.com/luejerry/html-mangareader/releases/download/v2.2.0/mangareader-macos_x86-2.2.0.dmg",
       "artifactSHA256": "83ed6b7e5d05e1fedf79628de0f0323df7f37956a86f00921ca900554a3a5ddb",
-      "apps": [],
-      "extractionVersion": 5,
-      "diagnostics": [
+      "apps": [
         {
-          "artifact": "HTML Mangareader.app",
-          "reason": "unsupported CFBundleIdentifier: 'HTML Mangareader'"
+          "bundleName": "HTML Mangareader.app",
+          "bundleIdentifier": "HTML Mangareader"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "displaycal": {
       "caskVersion": "3.8.9.3",
@@ -44078,14 +44078,14 @@
       "caskVersion": "1.7.2",
       "sourceURL": "https://github.com/JimmyLiang-lzm/biliDownloader_GUI/releases/download/V1.7.2/BiliDownloader_for_MacOS_X.dmg",
       "artifactSHA256": "aacc58eb79d64437b15882502190be17e68656999af6efcc81fa831973115bfa",
-      "apps": [],
-      "extractionVersion": 5,
-      "diagnostics": [
+      "apps": [
         {
-          "artifact": "biliDownloader_GUI.app",
-          "reason": "unsupported CFBundleIdentifier: 'biliDownloader_GUI'"
+          "bundleName": "biliDownloader_GUI.app",
+          "bundleIdentifier": "biliDownloader_GUI"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "betelguese": {
       "caskVersion": "1.1",
@@ -47758,14 +47758,14 @@
       "caskVersion": "28.2",
       "sourceURL": "https://github.com/nanocurrency/nano-node/releases/download/V28.2/nano-node-V28.2-Darwin.dmg",
       "artifactSHA256": "b57b17d8f21836b376edfd30420573067240d6ed5b4c5fce73a9772e50f535c5",
-      "apps": [],
-      "extractionVersion": 5,
-      "diagnostics": [
+      "apps": [
         {
-          "artifact": "Nano.app",
-          "reason": "unsupported CFBundleIdentifier: 'org.nano.nano_wallet'"
+          "bundleName": "Nano.app",
+          "bundleIdentifier": "org.nano.nano_wallet"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "nanoem": {
       "caskVersion": "34.10.0",
@@ -47901,14 +47901,14 @@
       "caskVersion": "3.1",
       "sourceURL": "https://www.opendns.com/download/mac/",
       "artifactSHA256": "3e5def08fd366a0d4d651a8bd7cf0a1274f8dd67f8c7a55842b3c4126492a15b",
-      "apps": [],
-      "extractionVersion": 5,
-      "diagnostics": [
+      "apps": [
         {
-          "artifact": "OpenDNSUpdater.app",
-          "reason": "unsupported CFBundleIdentifier: 'com.opendns.OpenDNS_Updater'"
+          "bundleName": "OpenDNSUpdater.app",
+          "bundleIdentifier": "com.opendns.OpenDNS_Updater"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "nwjs": {
       "caskVersion": "0.115.0",
@@ -48177,14 +48177,14 @@
       "caskVersion": "6.0.0,beta.1",
       "sourceURL": "https://github.com/OpenBCI/OpenBCI_GUI/releases/download/v6.0.0-beta.1/openbcigui_v6.0.0-beta.1_macosx.dmg",
       "artifactSHA256": "4170c88adef9c5aba80e7b43155716729b871db0058f8f22374f828b2a7ddfde",
-      "apps": [],
-      "extractionVersion": 5,
-      "diagnostics": [
+      "apps": [
         {
-          "artifact": "OpenBCI_GUI.app",
-          "reason": "unsupported CFBundleIdentifier: 'OpenBCI_GUI'"
+          "bundleName": "OpenBCI_GUI.app",
+          "bundleIdentifier": "OpenBCI_GUI"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "obs-advanced-scene-switcher": {
       "caskVersion": "1.36.1",
@@ -48525,14 +48525,14 @@
       "caskVersion": "5.2.0",
       "sourceURL": "https://github.com/persepolisdm/persepolis/releases/download/5.2.0/persepolis_5.2.0_macos.dmg",
       "artifactSHA256": "548b4b07904f8ec57d7f5d746459bf32a1bd0e0ae710e58108a37e3f17043895",
-      "apps": [],
-      "extractionVersion": 5,
-      "diagnostics": [
+      "apps": [
         {
-          "artifact": "Persepolis Download Manager.app",
-          "reason": "unsupported CFBundleIdentifier: 'Persepolis Download Manager'"
+          "bundleName": "Persepolis Download Manager.app",
+          "bundleIdentifier": "Persepolis Download Manager"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "osxfuse": {
       "caskVersion": "3.11.2",
@@ -49113,14 +49113,14 @@
       "caskVersion": "0.0.97.1",
       "sourceURL": "https://github.com/quotient-im/Quaternion/releases/download/0.0.97.1/quaternion-0.0.97.1.dmg",
       "artifactSHA256": "17b695d7f3c6e2850638d2789497b9d193919ca10e11cbe381839016c933d940",
-      "apps": [],
-      "extractionVersion": 5,
-      "diagnostics": [
+      "apps": [
         {
-          "artifact": "quaternion.app",
-          "reason": "unsupported CFBundleIdentifier: 'io.github.quotient_im.Quaternion'"
+          "bundleName": "quaternion.app",
+          "bundleIdentifier": "io.github.quotient_im.Quaternion"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "psi-plus": {
       "caskVersion": "1.5.1639",
@@ -50034,14 +50034,14 @@
       "caskVersion": "0.98a-RC8",
       "sourceURL": "https://f005.backblazeb2.com/file/fractalsoftworks/release/starsector_mac-0.98a-RC8.zip",
       "artifactSHA256": "3bc6df1e31188155594b4f4314b7dfa4154781c5848b7a9b494cc915ac935c1a",
-      "apps": [],
-      "extractionVersion": 5,
-      "diagnostics": [
+      "apps": [
         {
-          "artifact": "Starsector.app",
-          "reason": "unsupported CFBundleIdentifier: 'com.Fractal Softworks LLC.Starsector.Starsector'"
+          "bundleName": "Starsector.app",
+          "bundleIdentifier": "com.Fractal Softworks LLC.Starsector.Starsector"
         }
-      ]
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     },
     "startupizer": {
       "caskVersion": "2,2060,1527510167",
@@ -53638,6 +53638,71 @@
         {
           "bundleName": "Floe.app",
           "bundleIdentifier": "org.thaw.floe"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "netxms-console": {
+      "caskVersion": "6.2.3",
+      "sourceURL": "https://netxms.com/download/releases/6.2/nxmc-6.2.3.dmg",
+      "artifactSHA256": "629d243376146cdc9dbf414201833b1adc399cd3ae6b4a3f56d672aa6aa0dc85",
+      "apps": [
+        {
+          "bundleName": "NetXMS 6.2.app",
+          "bundleIdentifier": "org.netxms.console"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "openworker": {
+      "caskVersion": "0.3.1",
+      "sourceURL": "https://github.com/andrewyng/openworker/releases/download/v0.3.1/OpenWorker_0.3.1_aarch64.dmg",
+      "artifactSHA256": "3fb2f1731e4cdb87c8b9c30ee1158841f93e1a71c551c2c16395e6b92b1982dc",
+      "apps": [
+        {
+          "bundleName": "OpenWorker.app",
+          "bundleIdentifier": "com.openworker.desktop"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "casement-home": {
+      "caskVersion": "1.0.11,2126",
+      "sourceURL": "https://download.casement.win/CasementHome-1.0.11-2126.dmg",
+      "artifactSHA256": "9f5831594cf7f2aeed55e78370113a08f27008f22577111ef5def1ee6ceb127f",
+      "apps": [
+        {
+          "bundleName": "Casement Home.app",
+          "bundleIdentifier": "win.casement.home"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "chatgpt-atlas": {
+      "caskVersion": "1.2026.189.1,20260724200710000",
+      "sourceURL": "https://persistent.oaistatic.com/atlas/public/ChatGPT_Atlas_Desktop_public_1.2026.189.1_20260724200710000.dmg",
+      "artifactSHA256": "894b60a1276c65dd220984db647963e6245e06e2211fb3c61b944f6e1a013435",
+      "apps": [
+        {
+          "bundleName": "ChatGPT Atlas.app",
+          "bundleIdentifier": "com.openai.atlas"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "jayjay": {
+      "caskVersion": "0.3.25",
+      "sourceURL": "https://github.com/hewigovens/jayjay/releases/download/v0.3.25/JayJay-0.3.25.zip",
+      "artifactSHA256": "ceced715e43bfc9b8031bf7911993f32dcb49f9243ef4ed02226d2b2e837d33d",
+      "apps": [
+        {
+          "bundleName": "JayJay.app",
+          "bundleIdentifier": "dev.hewig.jayjay"
         }
       ],
       "extractionVersion": 5,
