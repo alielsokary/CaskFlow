@@ -1,10 +1,10 @@
 # Daily classification update
 
-Generated 2026-12-05
+Generated 2026-12-07
 
 ## Summary
 
-- 5 new casks classified
+- 7 new casks classified
 - 0 classifications require manual review (confidence below 0.75)
 - 0 new casks **skipped** (LLM/validation failures, will retry tomorrow)
 - 0 casks renamed in Homebrew (classification migrated, no LLM call)
@@ -13,8 +13,10 @@ Generated 2026-12-05
 
 | token | primary | secondary | confidence | reason |
 |---|---|---|---|---|
-| `cloudroom` | developerTools | ai | 0.75 | Cloud sandboxes for coding agents target developers building/running AI coding agents. |
-| `cra` | browsers | - | 0.97 | Cra is a Chromium-based web browser positioned as an Arc replacement. |
-| `kiri` | developerTools | - | 0.97 | Kiri is a container runtime/Docker alternative, a developer tooling product. |
-| `netbird-app` | securityPrivacy | utilities | 0.85 | NetBird is a WireGuard-based VPN/Zero Trust networking client focused on secure connectivity. |
-| `winc` | developerTools | - | 0.97 | Winc is a native code editor with Git and terminal integration, fitting developer tools. |
+| `casement-home` | utilities | - | 0.75 | Remote desktop server that streams app windows to other devices, fitting the utilities remote desktop category. |
+| `cycliqplus` | videoMedia | utilities | 0.75 | App manages, edits, and exports video footage from bike cameras. |
+| `floe` | productivity | utilities | 0.85 | Floe is an app launcher and command palette similar to Raycast/Alfred, fitting productivity tools with utility overlap. |
+| `foqos` | productivity | utilities | 0.75 | Foqos is a website blocker for focus sessions, which fits productivity tools with a utility-like system function. |
+| `jayjay` | developerTools | - | 0.97 | A native GUI client for the Jujutsu version control system, a developer tool. |
+| `openworker` | productivity | ai, developerTools | 0.75 | AI assistant for research, writing, and code review fits productivity with strong AI trait and developer-focused SDK aspect. |
+| `yosei` | utilities | videoMedia | 0.85 | Yosei is a remote desktop server that streams your Mac screen to other devices, fitting the utilities category for remote desktop tools. |
