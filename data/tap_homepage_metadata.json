@@ -2387,6 +2387,13 @@
     "meta_desc": "A macOS native comic reader and image viewer [CBR CBZ RAR ZIP PDF] now updated and built for Intel and Apple Silicon Macs running 10.14 (Intel) or 11.4 (Apple Silicon) or later. - chuchusoft/Sequential",
     "og_desc": "A macOS native comic reader and image viewer [CBR CBZ RAR ZIP PDF] now updated and built for Intel and Apple Silicon Macs running 10.14 (Intel) or 11.4 (Apple Silicon) or later. - chuchusoft/Sequen..."
   },
+  "brewforge/extras/shinkai": {
+    "token": "brewforge/extras/shinkai",
+    "homepage": "https://www.shinkai.com/",
+    "title": "Shinkai - AI on Your Terms",
+    "meta_desc": "Shinkai connects you to multiple AI networks while keeping your identity, privacy, and payments decentralized. Build agents that are truly yours.",
+    "og_desc": ""
+  },
   "brewforge/extras/svstudio2-pro": {
     "token": "brewforge/extras/svstudio2-pro",
     "homepage": "https://dreamtonics.com/synthesizerv/",
@@ -2999,6 +3006,11 @@
   },
   "circleci-public/circleci/circleci-runner@3.1.14": {
     "token": "circleci-public/circleci/circleci-runner@3.1.14",
+    "homepage": "https://circleci.com/docs/2.0/runner-overview/",
+    "error": "HTTP 404"
+  },
+  "circleci-public/circleci/circleci-runner@3.1.15": {
+    "token": "circleci-public/circleci/circleci-runner@3.1.15",
     "homepage": "https://circleci.com/docs/2.0/runner-overview/",
     "error": "HTTP 404"
   },
@@ -3770,6 +3782,13 @@
   },
   "docker/tap/sbx@0.54.1": {
     "token": "docker/tap/sbx@0.54.1",
+    "homepage": "https://github.com/docker/sbx-releases",
+    "title": "GitHub - docker/sbx-releases: Docker Sandboxes run AI coding agents in isolated environments on your machine or on Docker-managed cloud infrastructure · GitHub",
+    "meta_desc": "Docker Sandboxes run AI coding agents in isolated environments on your machine or on Docker-managed cloud infrastructure - docker/sbx-releases",
+    "og_desc": "Docker Sandboxes run AI coding agents in isolated environments on your machine or on Docker-managed cloud infrastructure - docker/sbx-releases"
+  },
+  "docker/tap/sbx@0.55.0": {
+    "token": "docker/tap/sbx@0.55.0",
     "homepage": "https://github.com/docker/sbx-releases",
     "title": "GitHub - docker/sbx-releases: Docker Sandboxes run AI coding agents in isolated environments on your machine or on Docker-managed cloud infrastructure · GitHub",
     "meta_desc": "Docker Sandboxes run AI coding agents in isolated environments on your machine or on Docker-managed cloud infrastructure - docker/sbx-releases",
@@ -4684,6 +4703,13 @@
     "meta_desc": "Task is a fast, cross-platform task runner and build tool that uses a simple YAML Taskfile.",
     "og_desc": "Task is a fast, cross-platform task runner and build tool that uses a simple YAML Taskfile."
   },
+  "go-task/tap/go-task@3.55": {
+    "token": "go-task/tap/go-task@3.55",
+    "homepage": "https://taskfile.dev",
+    "title": "Task: The Modern Task Runner",
+    "meta_desc": "Task is a fast, cross-platform task runner and build tool that uses a simple YAML Taskfile.",
+    "og_desc": "Task is a fast, cross-platform task runner and build tool that uses a simple YAML Taskfile."
+  },
   "goreleaser/tap/chglog": {
     "token": "goreleaser/tap/chglog",
     "homepage": "https://github.com/goreleaser/chglog",
@@ -5005,6 +5031,13 @@
     "title": "GitHub - hewigovens/app-detective: Detect macOS apps' GUI tech stack · GitHub",
     "meta_desc": "Detect macOS apps' GUI tech stack. Contribute to hewigovens/app-detective development by creating an account on GitHub.",
     "og_desc": "Detect macOS apps' GUI tech stack. Contribute to hewigovens/app-detective development by creating an account on GitHub."
+  },
+  "hewigovens/tap/control-room-app": {
+    "token": "hewigovens/tap/control-room-app",
+    "homepage": "https://github.com/hewigovens/homebrew-tap#control-room",
+    "title": "GitHub - hewigovens/homebrew-tap · GitHub",
+    "meta_desc": "Contribute to hewigovens/homebrew-tap development by creating an account on GitHub.",
+    "og_desc": "Contribute to hewigovens/homebrew-tap development by creating an account on GitHub."
   },
   "hewigovens/tap/font-hanori": {
     "token": "hewigovens/tap/font-hanori",
@@ -6718,6 +6751,13 @@
     "meta_desc": "Loops is the email platform for SaaS teams and their agents. Send marketing, product, and transactional email from one contact record. Start for free.",
     "og_desc": "Loops is the email platform for SaaS teams and their agents. Send marketing, product, and transactional email from one contact record. Start for free."
   },
+  "loops-so/tap/loops@0.16.1": {
+    "token": "loops-so/tap/loops@0.16.1",
+    "homepage": "https://loops.so",
+    "title": "Loops | Email Platform for SaaS: Marketing & Transactional",
+    "meta_desc": "Loops is the email platform for SaaS teams and their agents. Send marketing, product, and transactional email from one contact record. Start for free.",
+    "og_desc": "Loops is the email platform for SaaS teams and their agents. Send marketing, product, and transactional email from one contact record. Start for free."
+  },
   "loops-so/tap/loops@0.2.0": {
     "token": "loops-so/tap/loops@0.2.0",
     "homepage": "https://loops.so",
@@ -8313,6 +8353,13 @@
     "meta_desc": "A native macOS inference server built on MLX. Paged SSD KV caching drops agent TTFT from 30-90s to under 5s. OpenAI & Anthropic compatible API for Apple Silicon.",
     "og_desc": "Native macOS inference server built on MLX. Paged SSD KV caching, continuous batching, and drop-in API for Claude Code, OpenClaw, and Cursor."
   },
+  "open-tap/casks/openforis-collect": {
+    "token": "open-tap/casks/openforis-collect",
+    "homepage": "https://openforis.org/solutions/collect/",
+    "title": "Collect - Open Foris",
+    "meta_desc": "Open Foris unites communities and practitioners with open-source tools, making forest and land monitoring accessible, transparent, and collaborative for people and the planet",
+    "og_desc": ""
+  },
   "open-tap/casks/piliplus": {
     "token": "open-tap/casks/piliplus",
     "homepage": "https://github.com/bggRGjQaUbCoE/PiliPlus",
@@ -8326,6 +8373,13 @@
     "title": "GitHub - arekinath/pivy: Tools for using PIV tokens (like Yubikeys) as an SSH agent, for encrypting data at rest, and more · GitHub",
     "meta_desc": "Tools for using PIV tokens (like Yubikeys) as an SSH agent, for encrypting data at rest, and more - arekinath/pivy",
     "og_desc": "Tools for using PIV tokens (like Yubikeys) as an SSH agent, for encrypting data at rest, and more - arekinath/pivy"
+  },
+  "open-tap/casks/rnnoise": {
+    "token": "open-tap/casks/rnnoise",
+    "homepage": "https://github.com/werman/noise-suppression-for-voice",
+    "title": "GitHub - werman/noise-suppression-for-voice: Noise suppression plugin based on Xiph's RNNoise · GitHub",
+    "meta_desc": "Noise suppression plugin based on Xiph's RNNoise. Contribute to werman/noise-suppression-for-voice development by creating an account on GitHub.",
+    "og_desc": "Noise suppression plugin based on Xiph's RNNoise. Contribute to werman/noise-suppression-for-voice development by creating an account on GitHub."
   },
   "open-tap/casks/salesforce-cli": {
     "token": "open-tap/casks/salesforce-cli",
@@ -12058,6 +12112,13 @@
     "meta_desc": " Concurrently chat with ChatGPT, Bing Chat, Bard, Alpaca, Vicuna, Claude, ChatGLM, MOSS, 讯飞星火, 文心一言 and more, discover the best answers - ai-shifu/ChatALL",
     "og_desc": " Concurrently chat with ChatGPT, Bing Chat, Bard, Alpaca, Vicuna, Claude, ChatGLM, MOSS, 讯飞星火, 文心一言 and more, discover the best answers - ai-shifu/ChatALL"
   },
+  "romankurnovskii/awesome-brew/cockpit": {
+    "token": "romankurnovskii/awesome-brew/cockpit",
+    "homepage": "https://yorben.me/cockpit/",
+    "title": "Cockpit - Unified macOS & Windows Productivity Heads-Up Display",
+    "meta_desc": "Cockpit consolidates your calendar, tasks, music, and triage signals into a unified native productivity HUD for macOS and Windows with a 24-hour day dial.",
+    "og_desc": "Cockpit consolidates your calendar, tasks, music, and triage signals into a unified native productivity HUD for macOS and Windows with a 24-hour day dial."
+  },
   "romankurnovskii/awesome-brew/collab-public": {
     "token": "romankurnovskii/awesome-brew/collab-public",
     "homepage": "https://github.com/collaborator-ai/collab-public",
@@ -12163,6 +12224,13 @@
     "meta_desc": "a cross-platform image super-resolution tool. Contribute to EutropicAI/Final2x development by creating an account on GitHub.",
     "og_desc": "a cross-platform image super-resolution tool. Contribute to EutropicAI/Final2x development by creating an account on GitHub."
   },
+  "romankurnovskii/awesome-brew/frostline": {
+    "token": "romankurnovskii/awesome-brew/frostline",
+    "homepage": "https://yorben.me/frostline/",
+    "title": "Frostline - Free Snow App for Your Mac & Windows Desktop",
+    "meta_desc": "Frostline is a free, open-source snow app for Mac and Windows. Snow falls on your desktop, piles up on your windows, and a little red snowplow clears it.",
+    "og_desc": "Frostline is a free, open-source snow app for Mac and Windows. Snow falls on your desktop, piles up on your windows, and a little red snowplow clears it."
+  },
   "romankurnovskii/awesome-brew/hyprnote": {
     "token": "romankurnovskii/awesome-brew/hyprnote",
     "homepage": "https://github.com/fastrepl/char",
@@ -12223,6 +12291,13 @@
     "title": "mead: a native Homebrew GUI for macOS",
     "meta_desc": "mead is a native macOS app for Homebrew. Browse and search packages, manage updates, scan for known vulnerabilities, and keep your install healthy.",
     "og_desc": "Browse and search packages, manage updates, scan for known vulnerabilities, and keep your Homebrew install healthy."
+  },
+  "romankurnovskii/awesome-brew/needle": {
+    "token": "romankurnovskii/awesome-brew/needle",
+    "homepage": "https://yorben.me/needle/",
+    "title": "Needle - Album Art & Now Playing Beside The Dock for macOS",
+    "meta_desc": "Needle displays the current album cover in the corner beside the macOS Dock with a soft reactive ambient shadow matching the track colors.",
+    "og_desc": "Needle displays the current album cover in the corner beside the macOS Dock with a soft reactive ambient shadow matching the track colors."
   },
   "romankurnovskii/awesome-brew/netpad-arm": {
     "token": "romankurnovskii/awesome-brew/netpad-arm",
@@ -12369,6 +12444,13 @@
     "meta_desc": ":electron: 帮助你远程访问 Eagle 的素材库。. Contribute to meetqy/rao-pics development by creating an account on GitHub.",
     "og_desc": ":electron: 帮助你远程访问 Eagle 的素材库。. Contribute to meetqy/rao-pics development by creating an account on GitHub."
   },
+  "romankurnovskii/awesome-brew/rime": {
+    "token": "romankurnovskii/awesome-brew/rime",
+    "homepage": "https://yorben.me/rime/",
+    "title": "Rime - Distraction-Free Frosted Ice PDF Reader for macOS",
+    "meta_desc": "Rime freezes everything outside the page into frosted ice for distraction-free reading, markup, and deep focus on macOS.",
+    "og_desc": "Rime freezes everything outside the page into frosted ice for distraction-free reading, markup, and deep focus on macOS."
+  },
   "romankurnovskii/awesome-brew/shadowsocks-electron-arm": {
     "token": "romankurnovskii/awesome-brew/shadowsocks-electron-arm",
     "homepage": "https://github.com/nojsja/shadowsocks-electron",
@@ -12418,6 +12500,13 @@
     "meta_desc": "Super Productivity is an advanced todo list app with integrated Timeboxing and time tracking capabilities. It also comes with integrations for Jira, GitLab, GitHub and Open Project. - super-productivity/super-productivity",
     "og_desc": "Super Productivity is an advanced todo list app with integrated Timeboxing and time tracking capabilities. It also comes with integrations for Jira, GitLab, GitHub and Open Project. - super-product..."
   },
+  "romankurnovskii/awesome-brew/tape": {
+    "token": "romankurnovskii/awesome-brew/tape",
+    "homepage": "https://yorben.me/tape/",
+    "title": "Tape - Minimalist macOS Stock Ticker Beside The Dock",
+    "meta_desc": "Tape measures the Dock and sits in the empty corner space it leaves behind, showing real-time stock and crypto tickers column by column in their brand colors.",
+    "og_desc": "Tape measures the Dock and sits in the empty corner space it leaves behind, showing real-time stock and crypto tickers column by column in their brand colors."
+  },
   "romankurnovskii/awesome-brew/trilium": {
     "token": "romankurnovskii/awesome-brew/trilium",
     "homepage": "https://github.com/zadam/trilium",
@@ -12431,6 +12520,13 @@
     "title": "GitHub - tonylu110/uyou-todo-electron: This is a todo list with electron · GitHub",
     "meta_desc": "This is a todo list with electron. Contribute to tonylu110/uyou-todo-electron development by creating an account on GitHub.",
     "og_desc": "This is a todo list with electron. Contribute to tonylu110/uyou-todo-electron development by creating an account on GitHub."
+  },
+  "romankurnovskii/awesome-brew/veil": {
+    "token": "romankurnovskii/awesome-brew/veil",
+    "homepage": "https://yorben.me/veil/",
+    "title": "Veil - Focus App for macOS That Freezes Everything but Two Apps",
+    "meta_desc": "Press ⌥ Space and your whole Mac screen freezes over, except the one or two apps you're working in. Free, open source and native, with no permissions needed.",
+    "og_desc": "Press ⌥ Space and your whole Mac screen freezes over, except the one or two apps you're working in. Free, open source and native, with no permissions needed."
   },
   "romankurnovskii/awesome-brew/weakauras-companion": {
     "token": "romankurnovskii/awesome-brew/weakauras-companion",
@@ -14198,6 +14294,13 @@
     "meta_desc": "Free, open-source NTFS read-write for macOS, built on Apple FSKit. No kernel extension, no macFUSE, no admin password. Also on the Mac App Store. - ntfstool/ntfstool",
     "og_desc": "Free, open-source NTFS read-write for macOS, built on Apple FSKit. No kernel extension, no macFUSE, no admin password. Also on the Mac App Store. - ntfstool/ntfstool"
   },
+  "thedavidweng/unsigned-tap/nx2apple": {
+    "token": "thedavidweng/unsigned-tap/nx2apple",
+    "homepage": "https://lnpandy.github.io/NX2Apple/",
+    "title": "NX2Apple Profile Compatibility Index",
+    "meta_desc": "Technical compatibility matrix for static binary translation and Metal shader pipelines across 261 indexed profiles on Apple silicon.",
+    "og_desc": "Technical compatibility matrix for static binary translation and Metal shader pipelines across 261 indexed profiles on Apple silicon."
+  },
   "thedavidweng/unsigned-tap/openforis-collect": {
     "token": "thedavidweng/unsigned-tap/openforis-collect",
     "homepage": "https://openforis.org/solutions/collect/",
@@ -14924,6 +15027,13 @@
     "meta_desc": "The official CLI for the X API. Contribute to xdevplatform/xurl development by creating an account on GitHub.",
     "og_desc": "The official CLI for the X API. Contribute to xdevplatform/xurl development by creating an account on GitHub."
   },
+  "xiaolai/tap/amirror": {
+    "token": "xiaolai/tap/amirror",
+    "homepage": "https://github.com/xiaolai/amirror",
+    "title": "GitHub - xiaolai/amirror: Mirror and control Android devices from macOS over USB or Wi-Fi · GitHub",
+    "meta_desc": "Mirror and control Android devices from macOS over USB or Wi-Fi - xiaolai/amirror",
+    "og_desc": "Mirror and control Android devices from macOS over USB or Wi-Fi - xiaolai/amirror"
+  },
   "xiaolai/tap/checkmate": {
     "token": "xiaolai/tap/checkmate",
     "homepage": "https://github.com/xiaolai/checkmate",
@@ -14958,6 +15068,13 @@
     "title": "GitHub - xiaolai/mochi: A small companion who lives on your desktop and talks back. Real-time voice, drawn and animated from one geometry source. · GitHub",
     "meta_desc": "A small companion who lives on your desktop and talks back. Real-time voice, drawn and animated from one geometry source. - xiaolai/mochi",
     "og_desc": "A small companion who lives on your desktop and talks back. Real-time voice, drawn and animated from one geometry source. - xiaolai/mochi"
+  },
+  "xiaolai/tap/mochie": {
+    "token": "xiaolai/tap/mochie",
+    "homepage": "https://mochie.cn/",
+    "title": "Mochie - 下载即用，无需账号 · Local-First Bilingual Companion",
+    "meta_desc": "Mochie - 100% Local AI & Offline Dictionary. Download and use immediately with zero account required. Cloud sync optional.",
+    "og_desc": ""
   },
   "xiaolai/tap/sonovo": {
     "token": "xiaolai/tap/sonovo",
@@ -15172,6 +15289,13 @@
     "meta_desc": "Keyboard-first tiling window manager for macOS, inspired by Hyprland - zacharytgray/HyprMac",
     "og_desc": "Keyboard-first tiling window manager for macOS, inspired by Hyprland - zacharytgray/HyprMac"
   },
+  "zacharytgray/hyprmac/hyprmac@beta": {
+    "token": "zacharytgray/hyprmac/hyprmac@beta",
+    "homepage": "https://hyprmac.app",
+    "title": "HyprMac: keyboard-driven tiling window manager for macOS",
+    "meta_desc": "HyprMac is a free, open-source, keyboard-driven tiling window manager for macOS, inspired by Hyprland. Windows tile themselves in a dwindle (BSP) layout, and you focus, swap, resize, and switch ten workspaces without leaving the keyboard. macOS 13 or later, SIP stays on.",
+    "og_desc": "HyprMac is a free, open-source, keyboard-driven tiling window manager for macOS, inspired by Hyprland. Windows tile themselves in a dwindle (BSP) layout, and you focus, swap, resize, and switch ten workspaces without leaving the keyboard. macOS 13 or later, SIP stays on."
+  },
   "zennotes/tap/zennotes": {
     "token": "zennotes/tap/zennotes",
     "homepage": "https://github.com/ZenNotes/zennotes",
@@ -15256,6 +15380,13 @@
   },
   "zqxwce/tap/vphone-cli-legacy": {
     "token": "zqxwce/tap/vphone-cli-legacy",
+    "homepage": "https://github.com/Lakr233/vphone-cli",
+    "title": "GitHub - Lakr233/vphone-cli: Run a virtual iPhone on an Apple Silicon Mac. · GitHub",
+    "meta_desc": "Run a virtual iPhone on an Apple Silicon Mac. Contribute to Lakr233/vphone-cli development by creating an account on GitHub.",
+    "og_desc": "Run a virtual iPhone on an Apple Silicon Mac. Contribute to Lakr233/vphone-cli development by creating an account on GitHub."
+  },
+  "zqxwce/tap/vphone-core-bundle": {
+    "token": "zqxwce/tap/vphone-core-bundle",
     "homepage": "https://github.com/Lakr233/vphone-cli",
     "title": "GitHub - Lakr233/vphone-cli: Run a virtual iPhone on an Apple Silicon Mac. · GitHub",
     "meta_desc": "Run a virtual iPhone on an Apple Silicon Mac. Contribute to Lakr233/vphone-cli development by creating an account on GitHub.",
