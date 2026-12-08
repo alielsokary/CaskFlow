@@ -53707,6 +53707,19 @@
       ],
       "extractionVersion": 5,
       "diagnostics": []
+    },
+    "yosei": {
+      "caskVersion": "0.9.29",
+      "sourceURL": "https://yosei.app/mac/updates/Yosei-0.9.29.dmg",
+      "artifactSHA256": "575cb9a1232a771df01984bd98ef89605dd17578382ec97d6597355791586587",
+      "apps": [
+        {
+          "bundleName": "Yosei.app",
+          "bundleIdentifier": "app.yosei.mac"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     }
   }
 }
