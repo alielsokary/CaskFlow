@@ -33170,6 +33170,13 @@
     "og_desc": "Display keyboard shortcuts, keystrokes, mouse clicks, and scrolling in real time for macOS demos, recordings, and livestreams."
   },
   {
+    "token": "khua",
+    "homepage": "https://khua.app/",
+    "title": "Khua Player - A media player built for speed",
+    "meta_desc": "Khua Player is a fast, open-source media player for Apple silicon Macs. It plays almost any file, even damaged or half-downloaded ones, with Motion+, Brightness+ and on-device subtitles.",
+    "og_desc": "Plays what you already have, instantly. Open source. Light by design. Private by default."
+  },
+  {
     "token": "kicad",
     "homepage": "https://kicad.org/",
     "title": "KiCad - Schematic Capture & PCB Design Software",
@@ -35472,6 +35479,13 @@
     "title": "MailTrackerBlocker for Mail on macOS",
     "meta_desc": "Email tracker, read receipt and spy pixel blocker extension/plugin for macOS Apple Mail",
     "og_desc": ""
+  },
+  {
+    "token": "mailx",
+    "homepage": "https://mailxapp.com/",
+    "title": "MailX: a local-first, AI-native email client",
+    "meta_desc": "A local-first, AI-native email client: fast, light, and every mailbox in one place. For macOS, Windows and Linux, free and open source.",
+    "og_desc": "A local-first, AI-native email client: fast, light, and every mailbox in one place. For macOS, Windows and Linux, free and open source."
   },
   {
     "token": "maintenance",
@@ -40500,6 +40514,13 @@
     "og_desc": "Paper is a modern and powerful design tool that helps you create, share, and ship your best work."
   },
   {
+    "token": "paperback",
+    "homepage": "https://paperback.dev/",
+    "title": "Home - Paperback",
+    "meta_desc": "Paperback opens ebooks, documents, and audiobooks, and can read any book out loud. Free for Windows, Mac, and Linux, and on iPhone, iPad, and Android. Works fully with screen readers.",
+    "og_desc": "Paperback opens ebooks, documents, and audiobooks, and can read any book out loud. Free for Windows, Mac, and Linux, and on iPhone, iPad, and Android. Works fully with screen readers."
+  },
+  {
     "token": "papercut-mobility-print-client",
     "homepage": "https://www.papercut.com/products/free-software/mobility-print/",
     "title": "Mobility Print | PaperCut",
@@ -42924,6 +42945,13 @@
     "title": "Qoder - AI Coding Assistant | Autonomous Development IDE",
     "meta_desc": "Qoder is a next-generation AI programming platform that offers intelligent code completion, AI conversational programming, and automatic code generation. It supports mainstream IDEs like VS Code and JetBrains. Download for free.",
     "og_desc": "Qoder is a next-generation AI programming platform that offers intelligent code completion, AI conversational programming, and automatic code generation. It supports mainstream IDEs like VS Code and JetBrains. Download for free."
+  },
+  {
+    "token": "qoder-cn",
+    "homepage": "https://qoder.cn/",
+    "title": "研发编程助手",
+    "meta_desc": "Qoder CN 是新一代 AI 编程平台，提供智能代码补全、AI 对话编程、自动代码生成等功能，支持 VS Code、JetBrains 等主流 IDE。免费下载体验。",
+    "og_desc": "Qoder CN 是新一代 AI 编程平台，提供智能代码补全、AI 对话编程、自动代码生成等功能，支持 VS Code、JetBrains 等主流 IDE。免费下载体验。"
   },
   {
     "token": "qownnotes",

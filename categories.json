@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedDate": "2026-12-07",
-  "totalCasks": 5065,
+  "generatedDate": "2026-12-09",
+  "totalCasks": 5069,
   "categories": {
     "developerTools": {
       "displayName": "Developer Tools",
@@ -9811,6 +9811,10 @@
         "videoMedia"
       ]
     },
+    "khua": {
+      "primary": "videoMedia",
+      "secondary": []
+    },
     "kicad": {
       "primary": "developerTools",
       "secondary": []
@@ -11318,6 +11322,12 @@
       "primary": "securityPrivacy",
       "secondary": [
         "communication"
+      ]
+    },
+    "mailx": {
+      "primary": "communication",
+      "secondary": [
+        "ai"
       ]
     },
     "maintenance": {
@@ -14539,6 +14549,12 @@
       "primary": "designGraphics",
       "secondary": []
     },
+    "paperback": {
+      "primary": "productivity",
+      "secondary": [
+        "scienceEducation"
+      ]
+    },
     "papercut-mobility-print-client": {
       "primary": "utilities",
       "secondary": []
@@ -15632,6 +15648,12 @@
       "primary": "financeCrypto",
       "secondary": []
     },
+    "programmabletooltip": {
+      "primary": "utilities",
+      "secondary": [
+        "developerTools"
+      ]
+    },
     "programmer-dvorak": {
       "primary": "utilities",
       "secondary": []
@@ -16071,6 +16093,12 @@
       "secondary": []
     },
     "qoder": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
+    "qoder-cn": {
       "primary": "developerTools",
       "secondary": [
         "ai"
@@ -20412,12 +20440,6 @@
       "primary": "designGraphics",
       "secondary": [
         "utilities"
-      ]
-    },
-    "tip": {
-      "primary": "utilities",
-      "secondary": [
-        "developerTools"
       ]
     },
     "tiptoi-manager": {
