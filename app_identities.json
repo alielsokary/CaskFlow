@@ -53720,6 +53720,58 @@
       ],
       "extractionVersion": 5,
       "diagnostics": []
+    },
+    "paperback": {
+      "caskVersion": "1.1.0",
+      "sourceURL": "https://github.com/trypsynth/paperback/releases/download/1.1.0/paperback.dmg",
+      "artifactSHA256": "912bd0966b23325762171a6092b15cfb7708d9dccd0a2e3f261e0e2ea794c8b8",
+      "apps": [
+        {
+          "bundleName": "Paperback.app",
+          "bundleIdentifier": "com.trypsynth.paperback"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "mailx": {
+      "caskVersion": "0.7.1",
+      "sourceURL": "https://github.com/GuqierMcl/MailX/releases/download/v0.7.1/MailX_0.7.1_macos-arm64.dmg",
+      "artifactSHA256": "b41084425570dca6b90d14b65b0e462deb818b357c618b93fa94da53444571a9",
+      "apps": [
+        {
+          "bundleName": "MailX.app",
+          "bundleIdentifier": "com.mailxapp.desktop"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "programmabletooltip": {
+      "caskVersion": "4.1.0",
+      "sourceURL": "https://github.com/tanin47/programmable-tooltip/releases/download/v4.1.0/ProgrammableTooltip-4.1.0-arm64.dmg",
+      "artifactSHA256": "3856bae6e99344860a9f8e60a75e8bbe0cd8a0ac1a5a18d0debc655754265521",
+      "apps": [
+        {
+          "bundleName": "ProgrammableTooltip.app",
+          "bundleIdentifier": "tanin.tip"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "khua": {
+      "caskVersion": "0.9.0",
+      "sourceURL": "https://github.com/nake13/khuaplayer/releases/download/v0.9.0/Khua-0.9.0.dmg",
+      "artifactSHA256": "05672c65ffbfc81e24dec3d495bd1e7bcf1fd7c5b8adb68de1a3914c908c5a7d",
+      "apps": [
+        {
+          "bundleName": "Khua.app",
+          "bundleIdentifier": "app.khuaplayer.KhuaPlayer"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     }
   }
 }
