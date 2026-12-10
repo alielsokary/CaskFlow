@@ -4534,6 +4534,13 @@
     "og_desc": "With Capto, you can capture and record your screen, and edit videos and images with ease to enhance the content, and share with the world."
   },
   {
+    "token": "capy",
+    "homepage": "https://capy.ai/",
+    "title": "Gemini",
+    "meta_desc": "Orchestrate thousands of agents on any model, across the cloud and your machines.",
+    "og_desc": "Orchestrate thousands of agents on any model, across the cloud and your machines."
+  },
+  {
     "token": "carbide-create",
     "homepage": "https://carbide3d.com/carbidecreate/",
     "title": "Carbide Create CAD/CAM Software for CNC Routers | Carbide 3D",
@@ -5692,6 +5699,13 @@
     "title": "GitHub - iMasanari/cmd-eikana: Application of macOS which switches Alphabet / Kana by pressing left and right command key alone. Other key remapping is also possible. · GitHub",
     "meta_desc": "Application of macOS which switches Alphabet / Kana by pressing left and right command key alone. Other key remapping is also possible. - iMasanari/cmd-eikana",
     "og_desc": "Application of macOS which switches Alphabet / Kana by pressing left and right command key alone. Other key remapping is also possible. - iMasanari/cmd-eikana"
+  },
+  {
+    "token": "cmdr",
+    "homepage": "https://getcmdr.com/",
+    "title": "Cmdr - Finally, a file manager from 2026!",
+    "meta_desc": "The fastest two-pane file manager for macOS. Indexes your whole drive in minutes, shows folder sizes everywhere, instant search, keyboard-driven everything. Built in Rust, free for personal use.",
+    "og_desc": "The fastest two-pane file manager for macOS. Indexes your whole drive in minutes, shows folder sizes everywhere, instant search, keyboard-driven everything. Built in Rust, free for personal use."
   },
   {
     "token": "cmpxat",
@@ -39045,6 +39059,13 @@
     "og_desc": "A better way to collect, search and organize your design files in a logical way and all in one place."
   },
   {
+    "token": "ohmyshot",
+    "homepage": "https://www.ohmyshot.org/",
+    "title": "OhMyShot - free, open-source screenshots, recordings, and OCR for Mac",
+    "meta_desc": "OhMyShot is a free, open-source capture app for macOS: screenshots, screen recordings, annotation, pins, and on-device text recognition, built to cost nothing while it waits in the menu bar.",
+    "og_desc": "OhMyShot is a free, open-source capture app for macOS: screenshots, screen recordings, annotation, pins, and on-device text recognition, built to cost nothing while it waits in the menu bar."
+  },
+  {
     "token": "ok-json",
     "homepage": "https://okjson.app/",
     "title": "Scriptable JSON Formatter for macOS - OK JSON",
@@ -40096,6 +40117,13 @@
     "title": "OsiriX DICOM Viewer | The world famous medical imaging viewer",
     "meta_desc": "",
     "og_desc": ""
+  },
+  {
+    "token": "osmates",
+    "homepage": "https://osmates.com/",
+    "title": "OSMates: Windows 11, Linux, macOS virtual machines for Mac",
+    "meta_desc": "Windows 11, Linux, and macOS virtual machines on your Mac, which your AI agent works in over MCP. Open source under the MIT License.",
+    "og_desc": "Virtual machines your AI agent can drive. Open source, in public beta for macOS 26.4 or later on Apple silicon."
   },
   {
     "token": "osmc",
@@ -46507,6 +46535,13 @@
     "title": "Snowflake AI Data Cloud",
     "meta_desc": "Snowflake powers AI, data engineering, applications, and analytics on a trusted, scalable AI Data Cloud - eliminating silos and accelerating innovation.",
     "og_desc": "Snowflake enables organizations to collaborate, build AI-powered data apps, and unlock data insights - all within a secure and scalable AI Data Cloud."
+  },
+  {
+    "token": "snowhush",
+    "homepage": "https://snowhush.app/",
+    "title": "Snowhush · It's snowing on your desktop",
+    "meta_desc": "Snowhush is a tiny app for macOS, Windows and Linux. Soft snow falls over your desktop, settles on your windows and drifts at the bottom of the screen. Sweep it aside with your cursor.",
+    "og_desc": "It's snowing on your desktop. Snow settles on your windows, slides off when you drag them and parts under your cursor."
   },
   {
     "token": "soapui",
@@ -53763,6 +53798,13 @@
     "og_desc": "macOS open source clipboard manager. Contribute to mattDavo/Yippy development by creating an account on GitHub."
   },
   {
+    "token": "yogurt",
+    "homepage": "https://yogurt.so/",
+    "title": "GitHub star history",
+    "meta_desc": "Yogurt takes meeting notes with AI that runs locally on Mac, Windows and Linux. No bot joins the call. Free and open source.",
+    "og_desc": "Yogurt takes meeting notes with AI that runs locally on Mac, Windows and Linux. No bot joins the call. Free and open source."
+  },
+  {
     "token": "yoink",
     "homepage": "https://eternalstorms.at/yoink/mac/",
     "title": "Yoink for Mac - Simplify and Improve Drag and Drop",
@@ -53887,6 +53929,13 @@
     "title": "语雀，为每一个人提供优秀的文档和知识库工具 · Yuque",
     "meta_desc": "十万阿里人都在用的笔记与文档知识库，面向企业、组织或个人，提供全新的体系化知识管理，打造轻松流畅的工作协同。金融级数据安全、丰富的应用场景、强大的知识创作与管理，助力企业、个人轻松拥有云端知识库",
     "og_desc": "十万阿里人都在用的笔记与文档知识库，面向企业、组织或个人，提供全新的体系化知识管理，打造轻松流畅的工作协同。金融级数据安全、丰富的应用场景、强大的知识创作与管理，助力企业、个人轻松拥有云端知识库"
+  },
+  {
+    "token": "yuzeguitarist-deck",
+    "homepage": "https://deckclip.app/",
+    "title": "Deck - The clipboard manager for Mac power users",
+    "meta_desc": "Native, privacy-first clipboard manager for macOS. Fast, local-first, and built for the AI era.",
+    "og_desc": "Native, privacy-first clipboard manager for macOS. Fast, local-first, and built for the AI era."
   },
   {
     "token": "zalo",
