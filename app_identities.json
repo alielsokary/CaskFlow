@@ -53772,6 +53772,110 @@
       ],
       "extractionVersion": 5,
       "diagnostics": []
+    },
+    "snowhush": {
+      "caskVersion": "0.15.0",
+      "sourceURL": "https://github.com/mbezruchko/Snowhush/releases/download/v0.15.0/Snowhush.dmg",
+      "artifactSHA256": "5bbdfd43fa1ac75d52091922b0e4616f86f67cc125859485c7eb6419a48a1062",
+      "apps": [
+        {
+          "bundleName": "Snowhush.app",
+          "bundleIdentifier": "com.mbezruchko.Snowhush"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "yuzeguitarist-deck": {
+      "caskVersion": "1.4.7",
+      "sourceURL": "https://github.com/yuzeguitarist/Deck/releases/download/v1.4.7/Deck.dmg",
+      "artifactSHA256": "a86ed9c1177fa246ba8d6e29cb982f3144b770501904efc78bb97ac1c730625b",
+      "apps": [
+        {
+          "bundleName": "Deck.app",
+          "bundleIdentifier": "com.yuzeguitar.Deck"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "osmates": {
+      "caskVersion": "0.4.0",
+      "sourceURL": "https://github.com/osmates/osmates/releases/download/v0.4.0-beta.1/OSMates-0.4.0.dmg",
+      "artifactSHA256": "784b9557459794905c262ffae1752b17f6351178a0835d8e57949f3e7fa706c0",
+      "apps": [
+        {
+          "bundleName": "OSMates.app",
+          "bundleIdentifier": "com.osmates.OSMates"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "ohmyshot": {
+      "caskVersion": "0.9.0",
+      "sourceURL": "https://github.com/MMFoundation/OhMyShot/releases/download/v0.9.0/OhMyShot-0.9.0.dmg",
+      "artifactSHA256": "63a39ae4797ebc120e2f63ede33258c380ad530a4ef055fdbb123bf172d6b8d9",
+      "apps": [
+        {
+          "bundleName": "OhMyShot.app",
+          "bundleIdentifier": "io.github.fzlzjerry.ohmyshot"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "etcher": {
+      "caskVersion": "2.1.12",
+      "sourceURL": "https://github.com/balena-io/etcher/releases/download/v2.1.12/Etcher-2.1.12-arm64.dmg",
+      "artifactSHA256": "93e01f2fc970e8f6d6fd3a5eded7c3e3bf102a31514476868a9dd72113691ebf",
+      "apps": [
+        {
+          "bundleName": "Etcher.app",
+          "bundleIdentifier": "io.balena.etcher"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "cmdr": {
+      "caskVersion": "0.63.0",
+      "sourceURL": "https://license.getcmdr.com/download/0.63.0/aarch64",
+      "artifactSHA256": "94b96beacbc4ad01cb00e508ccab27b50bbff23efe8d6e28f3f428d057ce7b55",
+      "apps": [
+        {
+          "bundleName": "Cmdr.app",
+          "bundleIdentifier": "com.veszelovszki.cmdr"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "yogurt": {
+      "caskVersion": "0.3.115",
+      "sourceURL": "https://github.com/FrigadeHQ/yogurt/releases/download/v0.3.115/Yogurt-mac-arm64.dmg",
+      "artifactSHA256": "da258d8a02f5a310af599afcac75ee569fb10b80741635d7abb8ceb39115ba45",
+      "apps": [
+        {
+          "bundleName": "Yogurt.app",
+          "bundleIdentifier": "so.yogurt.app"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "capy": {
+      "caskVersion": "0.11.1",
+      "sourceURL": "https://downloads.capy.ai/stable/Capy-0.11.1-arm64.dmg",
+      "artifactSHA256": "30d755c663e1e413d1f1a14cf916ac64305353981d8bd15671fa1ec6b42a9dea",
+      "apps": [
+        {
+          "bundleName": "Capy.app",
+          "bundleIdentifier": "ai.capy.desktop"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     }
   }
 }
