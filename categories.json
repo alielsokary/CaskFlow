@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedDate": "2026-12-09",
-  "totalCasks": 5069,
+  "generatedDate": "2026-12-10",
+  "totalCasks": 5076,
   "categories": {
     "developerTools": {
       "displayName": "Developer Tools",
@@ -1683,10 +1683,6 @@
       "primary": "utilities",
       "secondary": []
     },
-    "balenaetcher": {
-      "primary": "utilities",
-      "secondary": []
-    },
     "ball": {
       "primary": "utilities",
       "secondary": []
@@ -2910,6 +2906,12 @@
       "primary": "videoMedia",
       "secondary": []
     },
+    "capy": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
     "carbide-create": {
       "primary": "designGraphics",
       "secondary": []
@@ -3663,6 +3665,10 @@
       "secondary": [
         "menuBar"
       ]
+    },
+    "cmdr": {
+      "primary": "utilities",
+      "secondary": []
     },
     "cmpxat": {
       "primary": "developerTools",
@@ -5956,6 +5962,10 @@
     },
     "espresso": {
       "primary": "developerTools",
+      "secondary": []
+    },
+    "etcher": {
+      "primary": "utilities",
       "secondary": []
     },
     "ethui": {
@@ -13599,6 +13609,13 @@
         "productivity"
       ]
     },
+    "ohmyshot": {
+      "primary": "utilities",
+      "secondary": [
+        "videoMedia",
+        "menuBar"
+      ]
+    },
     "ok-json": {
       "primary": "developerTools",
       "secondary": []
@@ -14276,6 +14293,13 @@
     "osirix-quicklook": {
       "primary": "scienceEducation",
       "secondary": [
+        "utilities"
+      ]
+    },
+    "osmates": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai",
         "utilities"
       ]
     },
@@ -18354,6 +18378,12 @@
     "snowflake-snowsql": {
       "primary": "developerTools",
       "secondary": []
+    },
+    "snowhush": {
+      "primary": "screensaverWallpaper",
+      "secondary": [
+        "utilities"
+      ]
     },
     "soapui": {
       "primary": "developerTools",
@@ -23017,6 +23047,13 @@
         "utilities"
       ]
     },
+    "yogurt": {
+      "primary": "productivity",
+      "secondary": [
+        "ai",
+        "videoMedia"
+      ]
+    },
     "yoink": {
       "primary": "utilities",
       "secondary": []
@@ -23101,6 +23138,12 @@
     "yuque": {
       "primary": "productivity",
       "secondary": []
+    },
+    "yuzeguitarist-deck": {
+      "primary": "productivity",
+      "secondary": [
+        "utilities"
+      ]
     },
     "zalo": {
       "primary": "communication",
