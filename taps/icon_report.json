@@ -998,6 +998,11 @@
     "status": "no_icon",
     "reason": "no app/suite/pkg artifact"
   },
+  "cyberdeliaai/apps/scene-director": {
+    "status": "failed",
+    "reason": "download failed: curl: (56) The requested URL returned error: 404",
+    "attempts": 1
+  },
   "dagger/tap/container-use": {
     "status": "no_icon",
     "reason": "no app/suite/pkg artifact"
