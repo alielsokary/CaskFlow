@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedDate": "2026-12-07",
+  "generatedDate": "2026-12-10",
   "casks": {
     "0xjemm/youtube-music-macos/youtube-music-macos": {
       "primary": "audioMusic",
@@ -2505,6 +2505,44 @@
       "secondary": [
         "scienceEducation"
       ]
+    },
+    "cyberdeliaai/apps/cardwright": {
+      "primary": "productivity",
+      "secondary": [
+        "ai",
+        "designGraphics"
+      ]
+    },
+    "cyberdeliaai/apps/ibfetch": {
+      "primary": "audioMusic",
+      "secondary": [
+        "utilities"
+      ]
+    },
+    "cyberdeliaai/apps/kladje": {
+      "primary": "productivity",
+      "secondary": []
+    },
+    "cyberdeliaai/apps/rockbox-library-manager": {
+      "primary": "audioMusic",
+      "secondary": [
+        "utilities"
+      ]
+    },
+    "cyberdeliaai/apps/scene-director": {
+      "primary": "designGraphics",
+      "secondary": [
+        "ai",
+        "developerTools"
+      ]
+    },
+    "cyberdeliaai/apps/tagcast": {
+      "primary": "audioMusic",
+      "secondary": []
+    },
+    "cyberdeliaai/apps/tagcast-lite": {
+      "primary": "audioMusic",
+      "secondary": []
     },
     "cyberlesterr/antify/antify": {
       "primary": "utilities",

@@ -3248,6 +3248,51 @@
     "meta_desc": "An efficient open-source automatic theorem prover for satisfiability modulo theories (SMT) problems.",
     "og_desc": "An efficient open-source automatic theorem prover for satisfiability modulo theories (SMT) problems."
   },
+  "cyberdeliaai/apps/cardwright": {
+    "token": "cyberdeliaai/apps/cardwright",
+    "homepage": "https://github.com/cyberdeliaAI/Cardwright",
+    "title": "GitHub - cyberdeliaAI/Cardwright: Standalone Character Card V2 editor with LM Studio AI editing, lorebook support, audit tools, and PNG export. · GitHub",
+    "meta_desc": "Standalone Character Card V2 editor with LM Studio AI editing, lorebook support, audit tools, and PNG export. - cyberdeliaAI/Cardwright",
+    "og_desc": "Standalone Character Card V2 editor with LM Studio AI editing, lorebook support, audit tools, and PNG export. - cyberdeliaAI/Cardwright"
+  },
+  "cyberdeliaai/apps/ibfetch": {
+    "token": "cyberdeliaai/apps/ibfetch",
+    "homepage": "https://github.com/cyberdeliaAI/ibfetch",
+    "title": "GitHub - cyberdeliaAI/ibfetch: Selectively download your iBroadcast library with a native Rust desktop app for macOS, Windows and Linux, a local browser interface, or the CLI. · GitHub",
+    "meta_desc": "Selectively download your iBroadcast library with a native Rust desktop app for macOS, Windows and Linux, a local browser interface, or the CLI. - cyberdeliaAI/ibfetch",
+    "og_desc": "Selectively download your iBroadcast library with a native Rust desktop app for macOS, Windows and Linux, a local browser interface, or the CLI. - cyberdeliaAI/ibfetch"
+  },
+  "cyberdeliaai/apps/kladje": {
+    "token": "cyberdeliaai/apps/kladje",
+    "homepage": "https://kladje.app/",
+    "error": "Remote end closed connection without response"
+  },
+  "cyberdeliaai/apps/rockbox-library-manager": {
+    "token": "cyberdeliaai/apps/rockbox-library-manager",
+    "homepage": "https://github.com/cyberdeliaAI/rockbox-library-manager",
+    "title": "GitHub - cyberdeliaAI/rockbox-library-manager: Desktop companion tool for PodBox, based on Anthony Fletcher's artwork fetcher. Manage artwork, browse your library and edit tags. GNU GPL v2. · GitHub",
+    "meta_desc": "Desktop companion tool for PodBox, based on Anthony Fletcher's artwork fetcher. Manage artwork, browse your library and edit tags. GNU GPL v2. - cyberdeliaAI/rockbox-library-manager",
+    "og_desc": "Desktop companion tool for PodBox, based on Anthony Fletcher's artwork fetcher. Manage artwork, browse your library and edit tags. GNU GPL v2. - cyberdeliaAI/rockbox-library-manager"
+  },
+  "cyberdeliaai/apps/scene-director": {
+    "token": "cyberdeliaai/apps/scene-director",
+    "homepage": "https://github.com/cyberdeliaAI/Scene-Director",
+    "error": "HTTP 404"
+  },
+  "cyberdeliaai/apps/tagcast": {
+    "token": "cyberdeliaai/apps/tagcast",
+    "homepage": "https://github.com/cyberdeliaAI/tagcast",
+    "title": "GitHub - cyberdeliaAI/tagcast: Metadata editor and music player for iBroadcast. Desktop apps for macOS, Windows and Linux, plus Python/browser use. Browse, tag and clean up your library, with reviewed metadata changes and artwork. · GitHub",
+    "meta_desc": "Metadata editor and music player for iBroadcast. Desktop apps for macOS, Windows and Linux, plus Python/browser use. Browse, tag and clean up your library, with reviewed metadata changes and artwork. - cyberdeliaAI/tagcast",
+    "og_desc": "Metadata editor and music player for iBroadcast. Desktop apps for macOS, Windows and Linux, plus Python/browser use. Browse, tag and clean up your library, with reviewed metadata changes and artwor..."
+  },
+  "cyberdeliaai/apps/tagcast-lite": {
+    "token": "cyberdeliaai/apps/tagcast-lite",
+    "homepage": "https://github.com/cyberdeliaAI/tagcast-lite",
+    "title": "GitHub - cyberdeliaAI/tagcast-lite: A lightweight, read-only iBroadcast desktop player · GitHub",
+    "meta_desc": "A lightweight, read-only iBroadcast desktop player - cyberdeliaAI/tagcast-lite",
+    "og_desc": "A lightweight, read-only iBroadcast desktop player - cyberdeliaAI/tagcast-lite"
+  },
   "cyberlesterr/antify/antify": {
     "token": "cyberlesterr/antify/antify",
     "homepage": "https://antifyapp.com",
