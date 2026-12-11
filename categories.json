@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedDate": "2026-12-10",
-  "totalCasks": 5076,
+  "generatedDate": "2026-12-11",
+  "totalCasks": 5079,
   "categories": {
     "developerTools": {
       "displayName": "Developer Tools",
@@ -5768,6 +5768,10 @@
       "primary": "audioMusic",
       "secondary": []
     },
+    "ellipsus": {
+      "primary": "productivity",
+      "secondary": []
+    },
     "elmedia-player": {
       "primary": "videoMedia",
       "secondary": []
@@ -8078,6 +8082,12 @@
       "primary": "utilities",
       "secondary": [
         "menuBar"
+      ]
+    },
+    "hark": {
+      "primary": "productivity",
+      "secondary": [
+        "ai"
       ]
     },
     "haroopad": {
@@ -15869,6 +15879,12 @@
     "pulse-sms": {
       "primary": "communication",
       "secondary": []
+    },
+    "punkto": {
+      "primary": "menuBar",
+      "secondary": [
+        "utilities"
+      ]
     },
     "puppetry": {
       "primary": "developerTools",
