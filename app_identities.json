@@ -53876,6 +53876,45 @@
       ],
       "extractionVersion": 5,
       "diagnostics": []
+    },
+    "hark": {
+      "caskVersion": "0.1.27",
+      "sourceURL": "https://assets.hark.com/desktop/stable/0.1.27/Hark_0.1.27_universal.dmg",
+      "artifactSHA256": "a0a39d007a4fb6f10e3d5677ea3ca8bbe83addc1390ecf8c5f7ca57c3c5b6b59",
+      "apps": [
+        {
+          "bundleName": "Hark.app",
+          "bundleIdentifier": "com.harklabs.hark.mac"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "ellipsus": {
+      "caskVersion": "0.1.16",
+      "sourceURL": "https://desktop-releases.ellipsus.com/production/darwin/arm64/squirrel/Ellipsus-0.1.16-arm64.dmg",
+      "artifactSHA256": "0968b62a1c9c7628ddd5d18c0a13f088f86bfde880f5033862ae47922b0be2a4",
+      "apps": [
+        {
+          "bundleName": "Ellipsus.app",
+          "bundleIdentifier": "com.ellipsus.app"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "punkto": {
+      "caskVersion": "0.1.1",
+      "sourceURL": "https://github.com/thaw-app/Thaw/releases/download/punkto-0.1.1/Punkto.dmg",
+      "artifactSHA256": "ae205be572aaf0d08f4650dbfeede4e10d6bee4802b623c94ddfb7281dd7f041",
+      "apps": [
+        {
+          "bundleName": "Punkto.app",
+          "bundleIdentifier": "org.thaw.punkto"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     }
   }
 }
