@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedDate": "2026-12-11",
-  "totalCasks": 5079,
+  "generatedDate": "2026-12-12",
+  "totalCasks": 5082,
   "categories": {
     "developerTools": {
       "displayName": "Developer Tools",
@@ -3413,6 +3413,12 @@
     },
     "claude-devtools": {
       "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
+    "claude-duet": {
+      "primary": "productivity",
       "secondary": [
         "ai"
       ]
@@ -14987,6 +14993,12 @@
       "primary": "designGraphics",
       "secondary": []
     },
+    "pickle-app": {
+      "primary": "productivity",
+      "secondary": [
+        "ai"
+      ]
+    },
     "piclist": {
       "primary": "cloudStorage",
       "secondary": []
@@ -22262,6 +22274,12 @@
     "website-watchman": {
       "primary": "utilities",
       "secondary": []
+    },
+    "webspace": {
+      "primary": "browsers",
+      "secondary": [
+        "utilities"
+      ]
     },
     "webstorm": {
       "primary": "developerTools",

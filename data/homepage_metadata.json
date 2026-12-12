@@ -5299,6 +5299,13 @@
     "og_desc": "The missing DevTools for Claude Code - inspect session logs, tool calls, token usage, subagents, and context window in a visual UI. Free, open source. - matt1398/claude-devtools"
   },
   {
+    "token": "claude-duet",
+    "homepage": "https://claude.com/product/claude-duet",
+    "title": "Claude Duet | Proactive AI agent for work",
+    "meta_desc": "Claude Duet is a proactive AI agent for professionals. It comes to you first, picks up tasks before you ask, and keeps work moving while you're away.",
+    "og_desc": "Claude Duet is a proactive AI agent for professionals. It comes to you first, picks up tasks before you ask, and keeps work moving while you're away."
+  },
+  {
     "token": "claude-status-bar",
     "homepage": "https://github.com/m1ckc3s/claude-status-bar",
     "title": "GitHub - m1ckc3s/claude-status-bar: Menu bar status indicator for Claude Code · GitHub",
@@ -41203,6 +41210,13 @@
     "og_desc": ""
   },
   {
+    "token": "pickle-app",
+    "homepage": "https://pickle.com/",
+    "title": "피클: 나만의 AI 에이전트",
+    "meta_desc": "피클을 만나보세요. 대신 작업을 수행하는 AI 에이전트입니다.",
+    "og_desc": "피클을 만나보세요. 대신 작업을 수행하는 AI 에이전트입니다."
+  },
+  {
     "token": "piclist",
     "homepage": "https://piclist.cn/",
     "title": "PicList",
@@ -52541,6 +52555,13 @@
     "title": "Website archiving and change monitor for Mac : Website Watchman",
     "meta_desc": "Time Machine for your website. Scheduled archiving and change monitor for Mac. Crawl web page, part of a website or an entire website",
     "og_desc": ""
+  },
+  {
+    "token": "webspace",
+    "homepage": "https://github.com/theoden8/webspace_app",
+    "title": "GitHub - theoden8/webspace_app: Your favorite web apps, now on your phone. · GitHub",
+    "meta_desc": "Your favorite web apps, now on your phone. Contribute to theoden8/webspace_app development by creating an account on GitHub.",
+    "og_desc": "Your favorite web apps, now on your phone. Contribute to theoden8/webspace_app development by creating an account on GitHub."
   },
   {
     "token": "webstorm",
