@@ -1,11 +1,11 @@
 # Daily classification update
 
-Generated 2026-12-11
+Generated 2026-12-12
 
 ## Summary
 
 - 3 new casks classified
-- 1 classifications require manual review (confidence below 0.75)
+- 2 classifications require manual review (confidence below 0.75)
 - 0 new casks **skipped** (LLM/validation failures, will retry tomorrow)
 - 0 casks renamed in Homebrew (classification migrated, no LLM call)
 
@@ -13,12 +13,13 @@ Generated 2026-12-11
 
 | token | primary | secondary | confidence | reason |
 |---|---|---|---|---|
-| `hark` | productivity | ai | 0.60 | Described as an AI assistant app, best fitting productivity with AI as a trait. |
+| `pickle-app` | productivity | ai | 0.70 | Pickle is a personal AI agent that performs tasks, fitting productivity with AI trait. |
+| `webspace` | browsers | utilities | 0.60 | Site-specific browser wrapper for web apps functions similarly to a browser tool for creating app-like web shortcuts. |
 
 ## New classifications
 
 | token | primary | secondary | confidence | reason |
 |---|---|---|---|---|
-| `ellipsus` | productivity | - | 0.85 | Collaborative writing/document editing tool similar to Google Docs, fitting productivity category. |
-| `hark` | productivity | ai | 0.60 | Described as an AI assistant app, best fitting productivity with AI as a trait. |
-| `punkto` | menuBar | utilities | 0.90 | Punkto is explicitly a single menu bar item used to hide other menu bar apps. |
+| `claude-duet` | productivity | ai | 0.85 | Claude Duet is a proactive AI agent assistant app for professionals, fitting productivity with AI trait. |
+| `pickle-app` | productivity | ai | 0.70 | Pickle is a personal AI agent that performs tasks, fitting productivity with AI trait. |
+| `webspace` | browsers | utilities | 0.60 | Site-specific browser wrapper for web apps functions similarly to a browser tool for creating app-like web shortcuts. |
