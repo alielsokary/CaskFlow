@@ -53915,6 +53915,45 @@
       ],
       "extractionVersion": 5,
       "diagnostics": []
+    },
+    "claude-duet": {
+      "caskVersion": "1.261211,48853914224",
+      "sourceURL": "https://downloads.claude.ai/claude-duet/mac/builds/48853914224/AiboMac-1.261211.zip",
+      "artifactSHA256": "686b8e61e99115cb37b8add48e450c3bc051c1ce2fce2a627e354370b1ff6ddf",
+      "apps": [
+        {
+          "bundleName": "Claude Duet.app",
+          "bundleIdentifier": "com.anthropic.aibo.macOS"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "webspace": {
+      "caskVersion": "0.5.1",
+      "sourceURL": "https://github.com/theoden8/webspace_app/releases/download/v0.5.1/webspace.dmg",
+      "artifactSHA256": "a7e5f0b8bcb0599ce36c3eaefa0ae9e0a248de1719c8a5a74532f895316079e3",
+      "apps": [
+        {
+          "bundleName": "Webspace.app",
+          "bundleIdentifier": "org.codeberg.theoden8.webspace"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "pickle-app": {
+      "caskVersion": "1.1.0,202612100416",
+      "sourceURL": "https://downloads.pickle.com/prod/macos/arm64/202612100416/Pickle-1.1.0-Installer.dmg",
+      "artifactSHA256": "7b7bd678c539bace082f079a7a6e7a3a3ab1577ef95267c9745fc08548056a7e",
+      "apps": [
+        {
+          "bundleName": "Pickle.app",
+          "bundleIdentifier": "com.pickle.desktop"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     }
   }
 }
