@@ -53954,6 +53954,19 @@
       ],
       "extractionVersion": 5,
       "diagnostics": []
+    },
+    "interviewman": {
+      "caskVersion": "2.7.16",
+      "sourceURL": "https://releases.interviewman.com/macos-stealth/InterviewMan-2.7.16.dmg",
+      "artifactSHA256": "a7d07a1246470b17bcc4d133567141eac40d3c232062a8727505cb3d78a9ae59",
+      "apps": [
+        {
+          "bundleName": "InterviewMan Launcher.app",
+          "bundleIdentifier": "com.interviewman.launcher"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     }
   }
 }
