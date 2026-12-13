@@ -53967,6 +53967,45 @@
       ],
       "extractionVersion": 5,
       "diagnostics": []
+    },
+    "kubetail-app": {
+      "caskVersion": "0.1.1",
+      "sourceURL": "https://github.com/kubetail-org/kubetail/releases/download/desktop%2Fv0.1.1/kubetail-desktop-0.1.1-darwin-universal.dmg",
+      "artifactSHA256": "d3b7bd6491029b9fb8cff6afc74aa4358ec72fce8763e1e87f7a5e04d8e487d1",
+      "apps": [
+        {
+          "bundleName": "Kubetail.app",
+          "bundleIdentifier": "com.kubetail.desktop"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "loomfy": {
+      "caskVersion": "2.0.1",
+      "sourceURL": "https://dl.loomfy.ai/releases/v2.0.1/Loomfy-2.0.1-arm64.dmg",
+      "artifactSHA256": "dec84a1b42ca208ef7dadc3709b3b3e65bdd961a4a2533e9e0a8142724bdf2bb",
+      "apps": [
+        {
+          "bundleName": "Loomfy.app",
+          "bundleIdentifier": "ai.loomfy.app"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "runcat-neo": {
+      "caskVersion": "1.2.0",
+      "sourceURL": "https://github.com/runcat-dev/RunCatNeo/releases/download/1.2.0/RunCatNeo_1.2.0.dmg",
+      "artifactSHA256": "973e83da94d37772e44a43876cd1e1f3e7f86d14e3c2e479ad589d3ffdce4b89",
+      "apps": [
+        {
+          "bundleName": "RunCat Neo.app",
+          "bundleIdentifier": "com.kyome.Neo.RunCat"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     }
   }
 }
