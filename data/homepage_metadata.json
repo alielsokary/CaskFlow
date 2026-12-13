@@ -33614,6 +33614,13 @@
     "og_desc": "Kubernetic is a brand new Desktop Client for Kubernetes that lets developers and ops manage their Kubernetes cluster(s) through a UI interface in a very simple way."
   },
   {
+    "token": "kubetail-app",
+    "homepage": "https://www.kubetail.com/",
+    "title": "YouTube",
+    "meta_desc": "",
+    "og_desc": ""
+  },
+  {
     "token": "kubeterm",
     "homepage": "https://www.kubeterm.com/",
     "title": "Kubeterm - Graphical Kubernetes Management Tool",
@@ -34699,6 +34706,13 @@
     "og_desc": "Best free online screen recording tool with advanced video editing and video storage trusted by over 22 million people and easy sharing from Loom.com."
   },
   {
+    "token": "loomfy",
+    "homepage": "https://loomfy.ai/",
+    "title": "Loomfy: AI transcription for meetings, interviews and podcasts",
+    "meta_desc": "Record, transcribe and summarize with AI - locally on your machine, with your own AI (BYOK) or Loomfy AI. Real-time keyword alerts, participant identification and smart exports.",
+    "og_desc": "Record, transcribe and summarize with AI - locally on your machine, with your own AI (BYOK) or Loomfy AI. Real-time keyword alerts, participant identification and smart exports."
+  },
+  {
     "token": "loop",
     "homepage": "https://github.com/MrKai77/Loop",
     "title": "GitHub - MrKai77/Loop: Window management made elegant. · GitHub",
@@ -34894,6 +34908,13 @@
     "title": "Lunii | Conteuses audio pour 3-14 ans | Livres audio interactifs",
     "meta_desc": "Avec Ma Fabrique à Histoires et FLAM, Lunii réveille l'imaginaire et développe la créativité des enfants de 3 à 14 ans. Découvrez un catalogue de plus de 500 livres audio créés par la Maison d'Édition Lunii.",
     "og_desc": "Avec Ma Fabrique à Histoires et FLAM, Lunii réveille l'imaginaire et développe la créativité des enfants de 3 à 14 ans. Découvrez un catalogue de plus de 500 livres audio créés par la Maison d'Édition Lunii."
+  },
+  {
+    "token": "lutris",
+    "homepage": "https://lutris.net/",
+    "title": "Lutris - Open Gaming Platform",
+    "meta_desc": "Play all your games on Linux. Lutris is an Open Source gaming platform for Linux. It installs and launches games so you can start playing without the hassle of setting up your game. Get your games from GOG, Steam, Battle.net, Origin, Uplay and many other sources running on any Linux powered gaming machine.",
+    "og_desc": ""
   },
   {
     "token": "luxury-yacht",
@@ -44692,6 +44713,13 @@
     "title": "Ruffle - Flash Emulator",
     "meta_desc": "Ruffle is a Flash Player emulator written in Rust. Ruffle targets both desktop and the web using WebAssembly.",
     "og_desc": ""
+  },
+  {
+    "token": "runcat-neo",
+    "homepage": "https://runcat-dev.github.io/RunCatNeo/",
+    "title": "RunCat Neo",
+    "meta_desc": "Cat living in the menubar.",
+    "og_desc": "Cat living in the menubar."
   },
   {
     "token": "runelite",
