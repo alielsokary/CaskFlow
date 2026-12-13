@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedDate": "2026-12-11",
-  "totalCasks": 5079,
+  "generatedDate": "2026-12-13",
+  "totalCasks": 5084,
   "categories": {
     "developerTools": {
       "displayName": "Developer Tools",
@@ -3413,6 +3413,12 @@
     },
     "claude-devtools": {
       "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
+    "claude-duet": {
+      "primary": "productivity",
       "secondary": [
         "ai"
       ]
@@ -7976,6 +7982,12 @@
       "primary": "utilities",
       "secondary": []
     },
+    "gwscli": {
+      "primary": "developerTools",
+      "secondary": [
+        "productivity"
+      ]
+    },
     "gyazmail": {
       "primary": "communication",
       "secondary": []
@@ -8950,6 +8962,13 @@
     "internxt-drive": {
       "primary": "cloudStorage",
       "secondary": []
+    },
+    "interviewman": {
+      "primary": "productivity",
+      "secondary": [
+        "ai",
+        "communication"
+      ]
     },
     "intiface-central": {
       "primary": "utilities",
@@ -14986,6 +15005,12 @@
     "pichon": {
       "primary": "designGraphics",
       "secondary": []
+    },
+    "pickle-app": {
+      "primary": "productivity",
+      "secondary": [
+        "ai"
+      ]
     },
     "piclist": {
       "primary": "cloudStorage",
@@ -22262,6 +22287,12 @@
     "website-watchman": {
       "primary": "utilities",
       "secondary": []
+    },
+    "webspace": {
+      "primary": "browsers",
+      "secondary": [
+        "utilities"
+      ]
     },
     "webstorm": {
       "primary": "developerTools",
