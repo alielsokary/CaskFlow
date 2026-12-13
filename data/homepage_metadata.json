@@ -9063,6 +9063,13 @@
     "og_desc": "Download the latest softwares for the Elgato products you love."
   },
   {
+    "token": "ellipsus",
+    "homepage": "https://ellipsus.com/",
+    "title": "Ellipsus | Collaborative writing software",
+    "meta_desc": "Write, edit, and collaborate on any device. Ellipsus is a principled alternative to Google Docs-built for writers, by writers. Sign up for free. ",
+    "og_desc": "Write, edit, and collaborate on any device. Ellipsus is a principled alternative to Google Docs-built for writers, by writers. Sign up for free. "
+  },
+  {
     "token": "elmedia-player",
     "homepage": "https://www.electronic.us/products/elmedia/",
     "title": "Best Video Player for Mac with Apple Silicon Support",
@@ -30477,6 +30484,13 @@
     "og_desc": "A simple utility application to trigger haptic feedback when tapping Touch Bar. - niw/HapticKey"
   },
   {
+    "token": "hark",
+    "homepage": "https://hark.com/mac",
+    "title": "Hark for Mac",
+    "meta_desc": "Download Hark for the premiere experience on macOS.",
+    "og_desc": "Download Hark for the premiere experience on macOS."
+  },
+  {
     "token": "haroopad",
     "homepage": "http://pad.haroopress.com/",
     "title": "가비아 - 대한민국 도메인등록 점유율 1위",
@@ -42599,6 +42613,13 @@
     "title": "Pulse SMS",
     "meta_desc": "Pulse SMS is the ultimate text messenger. For Android, Web, Chrome, and many more!",
     "og_desc": "Pulse SMS is the easiest and best way to manage your SMS and MMS across an array of different platforms. For Android, Web, Chrome, and many more!"
+  },
+  {
+    "token": "punkto",
+    "homepage": "https://www.getthaw.app/punkto",
+    "title": "Punkto",
+    "meta_desc": "Punkto is Thaw at its smallest: one menu bar item that hides the apps you choose. It's feature complete, so updates only fix things.",
+    "og_desc": "Punkto is Thaw at its smallest: one menu bar item that hides the apps you choose. It's feature complete, so updates only fix things."
   },
   {
     "token": "puppetry",
