@@ -1,7 +1,7 @@
 {
   "version": 2,
   "generatedDate": "2026-12-13",
-  "totalCasks": 5084,
+  "totalCasks": 5088,
   "categories": {
     "developerTools": {
       "displayName": "Developer Tools",
@@ -10111,6 +10111,12 @@
       "primary": "developerTools",
       "secondary": []
     },
+    "kubetail-app": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
     "kubeterm": {
       "primary": "developerTools",
       "secondary": []
@@ -10831,6 +10837,13 @@
       "primary": "utilities",
       "secondary": []
     },
+    "loomfy": {
+      "primary": "productivity",
+      "secondary": [
+        "ai",
+        "communication"
+      ]
+    },
     "loop": {
       "primary": "utilities",
       "secondary": []
@@ -10964,6 +10977,12 @@
     "luniistore": {
       "primary": "utilities",
       "secondary": []
+    },
+    "lutris": {
+      "primary": "games",
+      "secondary": [
+        "utilities"
+      ]
     },
     "luxury-yacht": {
       "primary": "developerTools",
@@ -17233,6 +17252,12 @@
     },
     "ruffle": {
       "primary": "videoMedia",
+      "secondary": [
+        "utilities"
+      ]
+    },
+    "runcat-neo": {
+      "primary": "menuBar",
       "secondary": [
         "utilities"
       ]
