@@ -8815,6 +8815,13 @@
     "og_desc": "22,000+ businesses trust Egnyte's secure content cloud to boost productivity, gain AI insights, and govern enterprise mission-critical content."
   },
   {
+    "token": "ego-lite",
+    "homepage": "https://lite.ego.app/",
+    "title": "Fastest browser for AI agents to run web automation | ego(lite)",
+    "meta_desc": "Always free, no set up. Claude Code or Codex runs 100+ browser automation tasks at the same time. The fastest agent browser in our open Real-World Bench.",
+    "og_desc": "Always free, no set up. Claude Code or Codex runs 100+ browser automation tasks at the same time. The fastest agent browser in our open Real-World Bench."
+  },
+  {
     "token": "egovframedev",
     "homepage": "https://www.egovframe.go.kr/",
     "title": "표준프레임워크 포털 eGovFrame",
@@ -42484,6 +42491,13 @@
     "og_desc": "Store, share and sync passwords, passkeys, email aliases, and more, on any device, with our open-source, free password manager. No trials, just free forever."
   },
   {
+    "token": "protonplus",
+    "homepage": "https://protonplus.vysp3r.com/",
+    "title": "ProtonPlus - Compatibility Tools Manager for Linux",
+    "meta_desc": "Install and update Proton, Wine, DXVK, and VKD3D for Linux game launchers. Browse and launch games, and fine-tune Steam launch options.",
+    "og_desc": "Install and update Proton, Wine, DXVK, and VKD3D for Linux game launchers. Browse and launch games, and fine-tune Steam launch options."
+  },
+  {
     "token": "protonvpn",
     "homepage": "https://protonvpn.com/",
     "title": "The best VPN for speed and security",
@@ -44680,6 +44694,13 @@
     "og_desc": "Record Query - A tool for doing record analysis and transformation - dflemstr/rq"
   },
   {
+    "token": "rscode",
+    "homepage": "https://rscode.app/",
+    "title": "RSCode: Visual Studio Code, rebuilt in Rust",
+    "meta_desc": "VS Code rebuilt as a native app in Rust on GPUI. Same look, keyboard, settings and extensions, measured against VS Code and Zed.",
+    "og_desc": ""
+  },
+  {
     "token": "rstudio",
     "homepage": "https://posit.co/products/open-source/rstudio/",
     "title": "Download RStudio | The Popular Open-Source IDE from Posit",
@@ -46619,6 +46640,13 @@
     "title": "Snowhush · It's snowing on your desktop",
     "meta_desc": "Snowhush is a tiny app for macOS, Windows and Linux. Soft snow falls over your desktop, settles on your windows and drifts at the bottom of the screen. Sweep it aside with your cursor.",
     "og_desc": "It's snowing on your desktop. Snow settles on your windows, slides off when you drag them and parts under your cursor."
+  },
+  {
+    "token": "snug",
+    "homepage": "https://github.com/zephyr4123/snug",
+    "title": "GitHub - zephyr4123/snug: 让远程 Mac 在任意设备上获得原生级体验。支持 UU远程、CrossDesk、连连控、RustDesk（自建服务器）、ToDesk 与向日葵（官方适配版）：每台设备专属屏幕，画面铺满无黑边；触摸、桌面两种模式；原生触屏手势，App 资源库。Make your remote Mac native on any device. Works with UU Remote, CrossDesk, AskLink, RustDesk (self-hosted), ToDesk and Sunlogin (official port): a scree",
+    "meta_desc": "让远程 Mac 在任意设备上获得原生级体验。支持 UU远程、CrossDesk、连连控、RustDesk（自建服务器）、ToDesk 与向日葵（官方适配版）：每台设备专属屏幕，画面铺满无黑边；触摸、桌面两种模式；原生触屏手势，App 资源库。Make your remote Mac native on any device. Works with UU Remote, CrossDesk, AskLink, RustDesk (self-hosted), ToDesk and Sunlogin (official port): a screen per device, touch and desktop modes, native gestures and an App Library. - zephyr4123/snug",
+    "og_desc": "让远程 Mac 在任意设备上获得原生级体验。支持 UU远程、CrossDesk、连连控、RustDesk（自建服务器）、ToDesk 与向日葵（官方适配版）：每台设备专属屏幕，画面铺满无黑边；触摸、桌面两种模式；原生触屏手势，App 资源库。Make your remote Mac native on any device. Works with UU Remote, CrossDesk, ..."
   },
   {
     "token": "soapui",
