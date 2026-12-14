@@ -208,5 +208,14 @@
     "shouldBe": "developerTools",
     "confidence": "high",
     "reason": "Command-line tools for programming Nordic nRF chips - embedded development"
+  },
+  {
+    "token": "bettermouse",
+    "action": "addSecondary",
+    "secondary": [
+      "menuBar"
+    ],
+    "confidence": "high",
+    "reason": "Menu bar app: LSUIElement hides the Dock icon and the app runs from a status item (BetterMouse 1.7 bundle)"
   }
 ]

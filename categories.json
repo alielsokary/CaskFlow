@@ -1955,7 +1955,9 @@
     },
     "bettermouse": {
       "primary": "utilities",
-      "secondary": []
+      "secondary": [
+        "menuBar"
+      ]
     },
     "bettershot": {
       "primary": "utilities",
