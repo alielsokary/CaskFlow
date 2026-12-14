@@ -546,7 +546,9 @@
     },
     "airscroll": {
       "primary": "utilities",
-      "secondary": []
+      "secondary": [
+        "menuBar"
+      ]
     },
     "airserver": {
       "primary": "utilities",
@@ -1917,7 +1919,9 @@
     },
     "betterandbetter": {
       "primary": "utilities",
-      "secondary": []
+      "secondary": [
+        "menuBar"
+      ]
     },
     "betteraudio": {
       "primary": "audioMusic",
@@ -1955,7 +1959,9 @@
     },
     "bettermouse": {
       "primary": "utilities",
-      "secondary": []
+      "secondary": [
+        "menuBar"
+      ]
     },
     "bettershot": {
       "primary": "utilities",
@@ -4340,7 +4346,9 @@
     },
     "cursr": {
       "primary": "utilities",
-      "secondary": []
+      "secondary": [
+        "menuBar"
+      ]
     },
     "customshortcuts": {
       "primary": "utilities",
@@ -5659,7 +5667,9 @@
     },
     "elecom-mouse-util": {
       "primary": "utilities",
-      "secondary": []
+      "secondary": [
+        "menuBar"
+      ]
     },
     "electerm": {
       "primary": "developerTools",
@@ -10551,7 +10561,9 @@
     },
     "linearmouse": {
       "primary": "utilities",
-      "secondary": []
+      "secondary": [
+        "menuBar"
+      ]
     },
     "lingon-pro": {
       "primary": "utilities",
@@ -11145,7 +11157,9 @@
     },
     "macgesture": {
       "primary": "utilities",
-      "secondary": []
+      "secondary": [
+        "menuBar"
+      ]
     },
     "machoview": {
       "primary": "developerTools",
@@ -12033,15 +12047,21 @@
     },
     "middle": {
       "primary": "utilities",
-      "secondary": []
+      "secondary": [
+        "menuBar"
+      ]
     },
     "middleclick": {
       "primary": "utilities",
-      "secondary": []
+      "secondary": [
+        "menuBar"
+      ]
     },
     "middledrag": {
       "primary": "utilities",
-      "secondary": []
+      "secondary": [
+        "menuBar"
+      ]
     },
     "midi-monitor": {
       "primary": "audioMusic",
@@ -12720,7 +12740,9 @@
     },
     "multitouch": {
       "primary": "utilities",
-      "secondary": []
+      "secondary": [
+        "menuBar"
+      ]
     },
     "multiviewer": {
       "primary": "videoMedia",
@@ -17423,8 +17445,10 @@
       ]
     },
     "sanesidebuttons": {
-      "primary": "menuBar",
-      "secondary": []
+      "primary": "utilities",
+      "secondary": [
+        "menuBar"
+      ]
     },
     "santa": {
       "primary": "developerTools",
@@ -17624,7 +17648,9 @@
     },
     "scroll-reverser": {
       "primary": "utilities",
-      "secondary": []
+      "secondary": [
+        "menuBar"
+      ]
     },
     "scrolla": {
       "primary": "utilities",
@@ -17774,7 +17800,9 @@
     },
     "sensiblesidebuttons": {
       "primary": "utilities",
-      "secondary": []
+      "secondary": [
+        "menuBar"
+      ]
     },
     "sentinel": {
       "primary": "developerTools",
@@ -18388,7 +18416,9 @@
     },
     "smoothscroll": {
       "primary": "utilities",
-      "secondary": []
+      "secondary": [
+        "menuBar"
+      ]
     },
     "smooze-pro": {
       "primary": "utilities",
@@ -21406,7 +21436,9 @@
     },
     "unnaturalscrollwheels": {
       "primary": "utilities",
-      "secondary": []
+      "secondary": [
+        "menuBar"
+      ]
     },
     "unpkg": {
       "primary": "utilities",
