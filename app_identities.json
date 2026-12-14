@@ -54006,6 +54006,45 @@
       ],
       "extractionVersion": 5,
       "diagnostics": []
+    },
+    "ego-lite": {
+      "caskVersion": "0.6.5.30",
+      "sourceURL": "https://cdn.ego.app/setup/macos/arm64/egolite.dmg",
+      "artifactSHA256": "1c807f4f72482551fd2a61f5efaf9f525170b9927f6f7f096b331d2aa0f5d035",
+      "apps": [
+        {
+          "bundleName": "ego lite.app",
+          "bundleIdentifier": "com.citrolabs.ego.lite"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "snug": {
+      "caskVersion": "2.16.3",
+      "sourceURL": "https://github.com/zephyr4123/snug/releases/download/v2.16.3/Snug-2.16.3.dmg",
+      "artifactSHA256": "9ff63283ee76c1692c51a5e128912e7b2e271d2f7e9e9bcb4746646635b037c7",
+      "apps": [
+        {
+          "bundleName": "Snug.app",
+          "bundleIdentifier": "com.zephyr4123.snug"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "rscode": {
+      "caskVersion": "1.150.0.1",
+      "sourceURL": "https://github.com/rokartur/rscode/releases/download/v1.150.0.1/RSCode-1.150.0.1-darwin-arm64.zip",
+      "artifactSHA256": "8239391aaea77ecfb0cc253ccd0550dd01cda748597ade7a27f38e7aa01b618b",
+      "apps": [
+        {
+          "bundleName": "RSCode.app",
+          "bundleIdentifier": "com.rokartur.rscode"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     }
   }
 }
