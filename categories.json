@@ -17445,8 +17445,10 @@
       ]
     },
     "sanesidebuttons": {
-      "primary": "menuBar",
-      "secondary": []
+      "primary": "utilities",
+      "secondary": [
+        "menuBar"
+      ]
     },
     "santa": {
       "primary": "developerTools",

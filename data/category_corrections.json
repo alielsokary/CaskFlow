@@ -343,5 +343,21 @@
     ],
     "confidence": "high",
     "reason": "Menu bar app: LSUIElement hides the Dock icon and the app runs from a status item (ELECOM Mouse Assistant 6.4.2 bundle)"
+  },
+  {
+    "token": "sanesidebuttons",
+    "was": "menuBar",
+    "shouldBe": "utilities",
+    "confidence": "high",
+    "reason": "Mouse side-button utility, a fork of SensibleSideButtons; primary matches its siblings, menu bar kept as secondary"
+  },
+  {
+    "token": "sanesidebuttons",
+    "action": "addSecondary",
+    "secondary": [
+      "menuBar"
+    ],
+    "confidence": "high",
+    "reason": "Menu bar app: LSUIElement hides the Dock icon and the app runs from a status item (SaneSideButtons 1.4.1 bundle)"
   }
 ]
