@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedDate": "2026-12-13",
-  "totalCasks": 5088,
+  "generatedDate": "2026-12-14",
+  "totalCasks": 5092,
   "categories": {
     "developerTools": {
       "displayName": "Developer Tools",
@@ -5627,6 +5627,13 @@
     "egnyte": {
       "primary": "cloudStorage",
       "secondary": []
+    },
+    "ego-lite": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai",
+        "browsers"
+      ]
     },
     "egovframedev": {
       "primary": "developerTools",
@@ -15806,6 +15813,12 @@
       "primary": "utilities",
       "secondary": []
     },
+    "protonplus": {
+      "primary": "games",
+      "secondary": [
+        "utilities"
+      ]
+    },
     "protonvpn": {
       "primary": "securityPrivacy",
       "secondary": []
@@ -17238,6 +17251,10 @@
         "utilities"
       ]
     },
+    "rscode": {
+      "primary": "developerTools",
+      "secondary": []
+    },
     "rstudio": {
       "primary": "scienceEducation",
       "secondary": []
@@ -18449,6 +18466,12 @@
       "primary": "screensaverWallpaper",
       "secondary": [
         "utilities"
+      ]
+    },
+    "snug": {
+      "primary": "utilities",
+      "secondary": [
+        "productivity"
       ]
     },
     "soapui": {
