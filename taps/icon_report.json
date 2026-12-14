@@ -806,18 +806,6 @@
     "status": "no_icon",
     "reason": "no app/suite/pkg artifact"
   },
-  "chakachakakhan/tap/omp-desktop": {
-    "status": "no_icon",
-    "reason": "no app/suite/pkg artifact"
-  },
-  "chakachakakhan/tap/opencodex": {
-    "status": "no_icon",
-    "reason": "no app/suite/pkg artifact"
-  },
-  "chakachakakhan/tap/opencodex-cli": {
-    "status": "no_icon",
-    "reason": "no app/suite/pkg artifact"
-  },
   "chakachakakhan/tap/paseo-linux": {
     "status": "no_icon",
     "reason": "no app/suite/pkg artifact"
@@ -4990,10 +4978,6 @@
     "reason": "no app/suite/pkg artifact"
   },
   "ublue-os/experimental-tap/localwp-linux": {
-    "status": "no_icon",
-    "reason": "no app/suite/pkg artifact"
-  },
-  "ublue-os/experimental-tap/lumo-linux": {
     "status": "no_icon",
     "reason": "no app/suite/pkg artifact"
   },
