@@ -22,7 +22,7 @@ There are 17 primary categories and one secondary-only trait:
 - **financeCrypto**: Trading, banking, crypto wallets, accounting, invoicing, tax tools, budgeting, financial planning
 - **cloudStorage**: Cloud storage/sync services (Dropbox, Google Drive, iCloud, OneDrive), NAS clients, WebDAV, cloud backup - NOT remote desktop, NOT SSH, NOT download managers
 - **scienceEducation**: Scientific tools, calculators, education platforms, language learning, research tools, reference managers, astronomy, chemistry, math, GIS
-- **menuBar**: Apps whose PRIMARY purpose is providing a menu bar widget
+- **menuBar**: Apps whose PRIMARY purpose is providing a menu bar widget; also a secondary for apps that live in the menu bar (see the boundary rules)
 - **officeTools**: Full office suites and their components, including Microsoft Office, LibreOffice, OnlyOffice, WPS Office, and FreeOffice
 - **screensaverWallpaper**: macOS screensavers, dynamic wallpaper, and wallpaper-management applications
 - **other**: A last resort for applications without a defensible fit elsewhere
@@ -57,6 +57,7 @@ When deciding a category, weigh evidence in this order:
 - Screen recorders → **videoMedia** (not utilities, unless purely screenshot)
 - Calculator apps → **scienceEducation** (not utilities)
 - App wrappers and browser-based dev testing tools are NOT **browsers**.
+- Apps that live in the menu bar but do something else (no Dock icon, interface opens from a menu bar icon) → primary by function, **menuBar** as secondary. Mouse and scroll utilities such as mos and bettermouse are **utilities** + **menuBar**. An optional menu bar icon next to a Dock icon, a main window, or a System Settings pane does not count.
 
 ## Fixing a Misclassification
 

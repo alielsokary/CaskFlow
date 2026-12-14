@@ -76,7 +76,12 @@ SCOPE_RULES: dict[str, str] = {
     "menuBar": (
         "Apps whose PRIMARY purpose is providing a menu-bar widget. "
         "If the app has a real window/UI and the menu bar is incidental, classify "
-        "by what the app actually does."
+        "by what the app actually does. "
+        "ALSO: add secondary=menuBar when an app with another primary lives in the "
+        "menu bar: no Dock icon, and its interface opens from a menu bar icon "
+        "(mouse and scroll utilities such as Mos, BetterMouse, LinearMouse). "
+        "NOT: an optional menu bar icon next to a Dock icon, a main window, or a "
+        "System Settings pane."
     ),
     "officeTools": (
         "Full office suites and their components - Microsoft Office (Word, Excel, "
