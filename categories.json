@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedDate": "2026-12-14",
-  "totalCasks": 5092,
+  "generatedDate": "2026-12-15",
+  "totalCasks": 5096,
   "categories": {
     "developerTools": {
       "displayName": "Developer Tools",
@@ -4414,6 +4414,12 @@
       "primary": "audioMusic",
       "secondary": []
     },
+    "dante-virtual-soundcard": {
+      "primary": "audioMusic",
+      "secondary": [
+        "utilities"
+      ]
+    },
     "darkmodebuddy": {
       "primary": "utilities",
       "secondary": []
@@ -4504,6 +4510,10 @@
       "secondary": [
         "utilities"
       ]
+    },
+    "dawn": {
+      "primary": "games",
+      "secondary": []
     },
     "dayflow": {
       "primary": "productivity",
@@ -5920,6 +5930,12 @@
     "entry": {
       "primary": "scienceEducation",
       "secondary": []
+    },
+    "enviouswispr": {
+      "primary": "productivity",
+      "secondary": [
+        "ai"
+      ]
     },
     "envkey": {
       "primary": "securityPrivacy",
@@ -11893,7 +11909,7 @@
       "primary": "audioMusic",
       "secondary": []
     },
-    "meta-quest-remote-desktop": {
+    "meta-quest-virtual-display": {
       "primary": "utilities",
       "secondary": []
     },
@@ -19920,6 +19936,12 @@
       "primary": "productivity",
       "secondary": [
         "ai"
+      ]
+    },
+    "tavotto": {
+      "primary": "scienceEducation",
+      "secondary": [
+        "designGraphics"
       ]
     },
     "tcp-viewer": {
