@@ -54045,6 +54045,106 @@
       ],
       "extractionVersion": 5,
       "diagnostics": []
+    },
+    "dawn": {
+      "caskVersion": "0.2.0.556",
+      "sourceURL": "https://cdn.dawn.gg/launcher/builds/0.2.0.556/site/dawn-launcher-0.2.0.556-mac-aarch64.dmg",
+      "artifactSHA256": "ff3e1edff5368e30a67568d6d02dacffa71fca7e4fde08ddb551b7e07efb33af",
+      "apps": [
+        {
+          "bundleName": "Dawn (Feather).app",
+          "bundleIdentifier": "gg.dawn.launcher"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "tavotto": {
+      "caskVersion": "1.0.0",
+      "sourceURL": "https://github.com/Tavotto/Tavotto/releases/download/v1.0.0/Tavotto-1.0.0-macOS.dmg",
+      "artifactSHA256": "7f66ed626303929835f54bffab280eac9ac4cb81b6d419cdf764fafd7b967cbe",
+      "apps": [
+        {
+          "bundleName": "Tavotto.app",
+          "bundleIdentifier": "com.tavotto.tavotto"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "ntfstool-pro": {
+      "caskVersion": "5.1.3.2",
+      "sourceURL": "https://store.ntfstool.com/NTFSToolPro_5.1.3.2.dmg",
+      "artifactSHA256": "fd0504fab75fc6c353ca1f3b0284f3be25e79e1afd04be9f76e09761fb1314f9",
+      "apps": [
+        {
+          "bundleName": "NTFSTool Pro.app",
+          "bundleIdentifier": "com.ntfstool.pro"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "dante-virtual-soundcard": {
+      "caskVersion": "4.5.2.3",
+      "sourceURL": "https://audinate-software-updates.sgp1.cdn.digitaloceanspaces.com/DanteVirtualSoundcard/4/4.5/macOS/DVS-4.5.2.3_macos.dmg",
+      "artifactSHA256": "8d23b26a1b8b6601f4c5dc370bfcfea7558ec18c297992306830d0205d571a1c",
+      "apps": [],
+      "extractionVersion": 5,
+      "diagnostics": [
+        {
+          "artifact": "Distribution",
+          "reason": "package selection requires installed receipt verification",
+          "element": "volume-check",
+          "attributes": {
+            "script": "volume_check()"
+          }
+        },
+        {
+          "artifact": "Distribution",
+          "reason": "package selection requires installed receipt verification",
+          "element": "script",
+          "attributes": {}
+        },
+        {
+          "artifact": "DanteVirtualSoundcard.pkg/PackageInfo",
+          "reason": "no application payload under /Applications"
+        }
+      ],
+      "packageCandidates": [
+        {
+          "bundleName": "Dante Virtual Soundcard.app",
+          "bundleIdentifier": "com.audinate.DanteVirtualSoundcard",
+          "packageIdentifier": "com.audinate.dante.pkg.dvs.ui",
+          "installedPath": "/Applications/Dante Virtual Soundcard.app"
+        }
+      ]
+    },
+    "meta-quest-virtual-display": {
+      "caskVersion": "119.0.0.2.108,29606997835629038",
+      "sourceURL": "https://securecdn.oculus.com/binaries/download/?id=29606997835629038",
+      "artifactSHA256": "05d927249047b52032952d8ac41b2acc0bb0328ad64e5798ac10b97ad3ed2fec",
+      "apps": [
+        {
+          "bundleName": "Meta Quest Virtual Display.app",
+          "bundleIdentifier": "com.meta.virtualdesktop"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "enviouswispr": {
+      "caskVersion": "2.6.3",
+      "sourceURL": "https://github.com/saurabhav88/EnviousWispr/releases/download/v2.6.3/EnviousWispr-2.6.3.dmg",
+      "artifactSHA256": "fc8f6b04f4639a4eb4be29c055ee0a655a8488be086461c57a86109679072787",
+      "apps": [
+        {
+          "bundleName": "EnviousWispr.app",
+          "bundleIdentifier": "com.enviouswispr.app"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     }
   }
 }
