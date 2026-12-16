@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedDate": "2026-12-14",
-  "totalCasks": 5092,
+  "generatedDate": "2026-12-16",
+  "totalCasks": 5103,
   "categories": {
     "developerTools": {
       "displayName": "Developer Tools",
@@ -1458,6 +1458,12 @@
         "developerTools"
       ]
     },
+    "auracle-x": {
+      "primary": "audioMusic",
+      "secondary": [
+        "utilities"
+      ]
+    },
     "aural": {
       "primary": "audioMusic",
       "secondary": []
@@ -1486,6 +1492,12 @@
       "primary": "audioMusic",
       "secondary": [
         "utilities"
+      ]
+    },
+    "autoclip": {
+      "primary": "videoMedia",
+      "secondary": [
+        "ai"
       ]
     },
     "autodesk-fusion": {
@@ -3129,6 +3141,12 @@
         "utilities"
       ]
     },
+    "chatterfly": {
+      "primary": "productivity",
+      "secondary": [
+        "ai"
+      ]
+    },
     "chatterino": {
       "primary": "communication",
       "secondary": []
@@ -4414,6 +4432,12 @@
       "primary": "audioMusic",
       "secondary": []
     },
+    "dante-virtual-soundcard": {
+      "primary": "audioMusic",
+      "secondary": [
+        "utilities"
+      ]
+    },
     "darkmodebuddy": {
       "primary": "utilities",
       "secondary": []
@@ -4504,6 +4528,10 @@
       "secondary": [
         "utilities"
       ]
+    },
+    "dawn": {
+      "primary": "games",
+      "secondary": []
     },
     "dayflow": {
       "primary": "productivity",
@@ -4640,6 +4668,12 @@
     "decentr": {
       "primary": "browsers",
       "secondary": []
+    },
+    "decimator-ucp": {
+      "primary": "videoMedia",
+      "secondary": [
+        "utilities"
+      ]
     },
     "deckcraft": {
       "primary": "officeTools",
@@ -5920,6 +5954,18 @@
     "entry": {
       "primary": "scienceEducation",
       "secondary": []
+    },
+    "enttec-emu": {
+      "primary": "utilities",
+      "secondary": [
+        "audioMusic"
+      ]
+    },
+    "enviouswispr": {
+      "primary": "productivity",
+      "secondary": [
+        "ai"
+      ]
     },
     "envkey": {
       "primary": "securityPrivacy",
@@ -9753,6 +9799,13 @@
         "ai"
       ]
     },
+    "kettu": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai",
+        "productivity"
+      ]
+    },
     "kext-updater": {
       "primary": "utilities",
       "secondary": []
@@ -11893,7 +11946,7 @@
       "primary": "audioMusic",
       "secondary": []
     },
-    "meta-quest-remote-desktop": {
+    "meta-quest-virtual-display": {
       "primary": "utilities",
       "secondary": []
     },
@@ -13500,7 +13553,7 @@
         "scienceEducation"
       ]
     },
-    "ntfstool": {
+    "ntfstool-pro": {
       "primary": "utilities",
       "secondary": []
     },
@@ -19821,6 +19874,12 @@
       "primary": "games",
       "secondary": []
     },
+    "tally-arbiter": {
+      "primary": "videoMedia",
+      "secondary": [
+        "utilities"
+      ]
+    },
     "talon": {
       "primary": "utilities",
       "secondary": []
@@ -19920,6 +19979,12 @@
       "primary": "productivity",
       "secondary": [
         "ai"
+      ]
+    },
+    "tavotto": {
+      "primary": "scienceEducation",
+      "secondary": [
+        "designGraphics"
       ]
     },
     "tcp-viewer": {

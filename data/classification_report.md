@@ -1,26 +1,33 @@
 # Daily classification update
 
-Generated 2026-12-14
+Generated 2026-12-16
 
 ## Summary
 
-- 4 new casks classified
+- 7 new casks classified
 - 2 classifications require manual review (confidence below 0.75)
 - 0 new casks **skipped** (LLM/validation failures, will retry tomorrow)
-- 0 casks renamed in Homebrew (classification migrated, no LLM call)
+- 1 casks renamed in Homebrew (classification migrated, no LLM call)
+
+## Renamed (classification migrated)
+
+- `ntfstool` → `ntfstool-pro`
 
 ## Manual review required
 
 | token | primary | secondary | confidence | reason |
 |---|---|---|---|---|
-| `ego-lite` | developerTools | ai, browsers | 0.70 | A specialized browser built for AI agent automation, primarily targeting developer workflows like Claude Code/Codex integration. |
-| `protonplus` | games | utilities | 0.70 | Manages compatibility tools (Proton/Wine) for Linux gaming launchers, closely tied to game play management. |
+| `decimator-ucp` | videoMedia | utilities | 0.70 | Control panel utility for Decimator video converter hardware devices. |
+| `enttec-emu` | utilities | audioMusic | 0.60 | Software for configuring DMX lighting hardware synced to music, closest to a device/system utility with audio ties. |
 
 ## New classifications
 
 | token | primary | secondary | confidence | reason |
 |---|---|---|---|---|
-| `ego-lite` | developerTools | ai, browsers | 0.70 | A specialized browser built for AI agent automation, primarily targeting developer workflows like Claude Code/Codex integration. |
-| `protonplus` | games | utilities | 0.70 | Manages compatibility tools (Proton/Wine) for Linux gaming launchers, closely tied to game play management. |
-| `rscode` | developerTools | - | 0.95 | RSCode is a native code editor built in Rust, functioning as an IDE/code editor. |
-| `snug` | utilities | productivity | 0.75 | A virtual display manager that improves remote desktop access to a Mac, which is a system-level utility akin to remote desktop tools. |
+| `auracle-x` | audioMusic | utilities | 0.85 | Control software for iConnectivity's audio interface hardware, placing it in audio/music tools. |
+| `autoclip` | videoMedia | ai | 0.90 | AutoClip is an AI-powered video editing tool that auto-generates highlight clips from long videos. |
+| `chatterfly` | productivity | ai | 0.75 | AI-powered voice input assistant for text composition, fitting productivity with an AI trait. |
+| `decimator-ucp` | videoMedia | utilities | 0.70 | Control panel utility for Decimator video converter hardware devices. |
+| `enttec-emu` | utilities | audioMusic | 0.60 | Software for configuring DMX lighting hardware synced to music, closest to a device/system utility with audio ties. |
+| `kettu` | developerTools | ai, productivity | 0.85 | A workspace for managing multiple AI coding agents side by side, primarily targeting developers. |
+| `tally-arbiter` | videoMedia | utilities | 0.75 | Tally Arbiter manages camera tally light signals for video production switchers, a video production utility. |
