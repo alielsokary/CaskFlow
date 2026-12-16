@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedDate": "2026-12-10",
+  "generatedDate": "2026-12-14",
   "casks": {
     "0xjemm/youtube-music-macos/youtube-music-macos": {
       "primary": "audioMusic",
@@ -515,6 +515,12 @@
         "securityPrivacy"
       ]
     },
+    "authzed/tap/spicedb@1.57.2": {
+      "primary": "developerTools",
+      "secondary": [
+        "securityPrivacy"
+      ]
+    },
     "automic-vault/isotopes/automic-vault": {
       "primary": "securityPrivacy",
       "secondary": [
@@ -981,6 +987,12 @@
       "primary": "developerTools",
       "secondary": []
     },
+    "benedictking/ccx/ccx-desktop": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
     "bengerthelorf/tap/claudit": {
       "primary": "menuBar",
       "secondary": [
@@ -1007,6 +1019,12 @@
       ]
     },
     "betterleaks/tap/betterleaks@1": {
+      "primary": "developerTools",
+      "secondary": [
+        "securityPrivacy"
+      ]
+    },
+    "betterleaks/tap/betterleaks@next": {
       "primary": "developerTools",
       "secondary": [
         "securityPrivacy"
@@ -1417,12 +1435,6 @@
       "primary": "productivity",
       "secondary": [
         "designGraphics"
-      ]
-    },
-    "brewforge/chinese/qoder-cn": {
-      "primary": "developerTools",
-      "secondary": [
-        "ai"
       ]
     },
     "brewforge/chinese/qoderwork-cn": {
@@ -1880,6 +1892,12 @@
         "ai"
       ]
     },
+    "buxuku/tap/orca-cursor-sdk": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
     "buxuku/tap/smartsub": {
       "primary": "videoMedia",
       "secondary": [
@@ -2149,24 +2167,6 @@
         "productivity"
       ]
     },
-    "chakachakakhan/tap/omp-desktop": {
-      "primary": "developerTools",
-      "secondary": [
-        "ai"
-      ]
-    },
-    "chakachakakhan/tap/opencodex": {
-      "primary": "developerTools",
-      "secondary": [
-        "ai"
-      ]
-    },
-    "chakachakakhan/tap/opencodex-cli": {
-      "primary": "developerTools",
-      "secondary": [
-        "ai"
-      ]
-    },
     "chakachakakhan/tap/paseo-linux": {
       "primary": "developerTools",
       "secondary": [
@@ -2313,6 +2313,10 @@
       "secondary": []
     },
     "circleci-public/circleci/circleci-runner@3.1.15": {
+      "primary": "developerTools",
+      "secondary": []
+    },
+    "circleci-public/circleci/circleci-runner@3.1.16": {
       "primary": "developerTools",
       "secondary": []
     },
@@ -2740,6 +2744,12 @@
         "ai"
       ]
     },
+    "docker/tap/offload": {
+      "primary": "developerTools",
+      "secondary": [
+        "cloudStorage"
+      ]
+    },
     "docker/tap/sbx": {
       "primary": "developerTools",
       "secondary": [
@@ -2987,6 +2997,18 @@
       ]
     },
     "docker/tap/sbx@0.55.0": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
+    "docker/tap/sbx@0.55.2": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
+    "docker/tap/sbx@0.56.0": {
       "primary": "developerTools",
       "secondary": [
         "ai"
@@ -3291,6 +3313,12 @@
     "espressif/eim/eim-gui": {
       "primary": "developerTools",
       "secondary": []
+    },
+    "everettjf/tap/carryseed": {
+      "primary": "utilities",
+      "secondary": [
+        "developerTools"
+      ]
     },
     "everettjf/tap/easyvm": {
       "primary": "developerTools",
@@ -4331,6 +4359,12 @@
       "primary": "cloudStorage",
       "secondary": [
         "utilities"
+      ]
+    },
+    "jakobhviid/tap/nextcloud-office-linux": {
+      "primary": "officeTools",
+      "secondary": [
+        "cloudStorage"
       ]
     },
     "jakobhviid/tap/orca-linux": {
@@ -6229,6 +6263,12 @@
         "productivity"
       ]
     },
+    "nikitabobko/tap/aerospace@0.21.3": {
+      "primary": "utilities",
+      "secondary": [
+        "productivity"
+      ]
+    },
     "nkzw-tech/tap/codiff": {
       "primary": "developerTools",
       "secondary": []
@@ -6530,6 +6570,10 @@
       "primary": "games",
       "secondary": []
     },
+    "open-tap/casks/mpv-app": {
+      "primary": "videoMedia",
+      "secondary": []
+    },
     "open-tap/casks/omlx": {
       "primary": "developerTools",
       "secondary": [
@@ -6630,6 +6674,12 @@
       "primary": "developerTools",
       "secondary": [
         "utilities"
+      ]
+    },
+    "owo-network/brew/agyx": {
+      "primary": "menuBar",
+      "secondary": [
+        "developerTools"
       ]
     },
     "owo-network/brew/herdrm": {
@@ -6974,6 +7024,12 @@
       "secondary": [
         "communication",
         "ai"
+      ]
+    },
+    "qzz0518/tap/koban": {
+      "primary": "financeCrypto",
+      "secondary": [
+        "menuBar"
       ]
     },
     "r-lib/rig/rig": {
@@ -8952,12 +9008,6 @@
         "ai"
       ]
     },
-    "romankurnovskii/awesome-brew/brewmate": {
-      "primary": "utilities",
-      "secondary": [
-        "developerTools"
-      ]
-    },
     "romankurnovskii/awesome-brew/char": {
       "primary": "productivity",
       "secondary": [
@@ -9066,6 +9116,13 @@
         "utilities"
       ]
     },
+    "romankurnovskii/awesome-brew/fader": {
+      "primary": "menuBar",
+      "secondary": [
+        "audioMusic",
+        "utilities"
+      ]
+    },
     "romankurnovskii/awesome-brew/final2x-arm": {
       "primary": "designGraphics",
       "secondary": [
@@ -9074,6 +9131,12 @@
     },
     "romankurnovskii/awesome-brew/frostline": {
       "primary": "screensaverWallpaper",
+      "secondary": [
+        "utilities"
+      ]
+    },
+    "romankurnovskii/awesome-brew/hup": {
+      "primary": "productivity",
       "secondary": [
         "utilities"
       ]
@@ -9113,12 +9176,6 @@
     "romankurnovskii/awesome-brew/lapki-client": {
       "primary": "developerTools",
       "secondary": []
-    },
-    "romankurnovskii/awesome-brew/lyricistant": {
-      "primary": "productivity",
-      "secondary": [
-        "audioMusic"
-      ]
     },
     "romankurnovskii/awesome-brew/mead": {
       "primary": "utilities",
@@ -9204,6 +9261,12 @@
         "cloudStorage"
       ]
     },
+    "romankurnovskii/awesome-brew/plainsay": {
+      "primary": "productivity",
+      "secondary": [
+        "ai"
+      ]
+    },
     "romankurnovskii/awesome-brew/pomodoro-arm": {
       "primary": "menuBar",
       "secondary": [
@@ -9265,6 +9328,13 @@
     "romankurnovskii/awesome-brew/stargate-intel": {
       "primary": "audioMusic",
       "secondary": []
+    },
+    "romankurnovskii/awesome-brew/stenografista": {
+      "primary": "productivity",
+      "secondary": [
+        "ai",
+        "audioMusic"
+      ]
     },
     "romankurnovskii/awesome-brew/studio": {
       "primary": "scienceEducation",
@@ -9654,6 +9724,14 @@
       "primary": "developerTools",
       "secondary": []
     },
+    "sap/sapmachine/sapmachine29-ea-jdk": {
+      "primary": "developerTools",
+      "secondary": []
+    },
+    "sap/sapmachine/sapmachine29-ea-jre": {
+      "primary": "developerTools",
+      "secondary": []
+    },
     "saragordic/tap/rooms": {
       "primary": "menuBar",
       "secondary": [
@@ -9701,6 +9779,12 @@
     },
     "sheprd-labs/tap/sheprd": {
       "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
+    "shobhit99/tap/coauthor": {
+      "primary": "productivity",
       "secondary": [
         "ai"
       ]
@@ -10798,7 +10882,7 @@
       "primary": "developerTools",
       "secondary": []
     },
-    "ublue-os/experimental-tap/lumo-linux": {
+    "ublue-os/experimental-tap/lumo-desktop-linux": {
       "primary": "productivity",
       "secondary": [
         "ai",
@@ -11127,10 +11211,22 @@
         "developerTools"
       ]
     },
+    "xiaolai/tap/claviger": {
+      "primary": "securityPrivacy",
+      "secondary": [
+        "utilities"
+      ]
+    },
     "xiaolai/tap/cubus": {
       "primary": "games",
       "secondary": [
         "scienceEducation"
+      ]
+    },
+    "xiaolai/tap/gravitas": {
+      "primary": "productivity",
+      "secondary": [
+        "ai"
       ]
     },
     "xiaolai/tap/mochi": {
@@ -11150,6 +11246,13 @@
       "secondary": [
         "ai",
         "productivity"
+      ]
+    },
+    "xiaolai/tap/perglasses": {
+      "primary": "productivity",
+      "secondary": [
+        "ai",
+        "utilities"
       ]
     },
     "xiaolai/tap/sonovo": {
@@ -11449,6 +11552,7 @@
     "azure/azure-cli/azure-cli": "azure-cli",
     "betterdiscord/tap/betterdiscord-installer": "betterdiscord-installer",
     "brewforge/chinese/landrop": "landrop",
+    "brewforge/chinese/qoder-cn": "qoder-cn",
     "brewforge/extras/buzz": "buzz",
     "dannystewart/apps/volumehud": "volumehud",
     "darrylmorley/whatcable/whatcable": "whatcable",
@@ -12651,6 +12755,7 @@
     "thedavidweng/unsigned-tap/time-to-leave": "time-to-leave",
     "thedavidweng/unsigned-tap/timelapze": "timelapze",
     "thedavidweng/unsigned-tap/tinypng4mac": "tinypng4mac",
+    "thedavidweng/unsigned-tap/tla+-toolbox": "tla+-toolbox",
     "thedavidweng/unsigned-tap/tlv": "tlv",
     "thedavidweng/unsigned-tap/todometer": "todometer",
     "thedavidweng/unsigned-tap/todour": "todour",

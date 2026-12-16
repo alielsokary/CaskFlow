@@ -625,6 +625,13 @@
     "meta_desc": "Open Source, Google Zanzibar-inspired database for scalably storing and querying fine-grained authorization data - authzed/spicedb",
     "og_desc": "Open Source, Google Zanzibar-inspired database for scalably storing and querying fine-grained authorization data - authzed/spicedb"
   },
+  "authzed/tap/spicedb@1.57.2": {
+    "token": "authzed/tap/spicedb@1.57.2",
+    "homepage": "https://github.com/authzed/spicedb",
+    "title": "GitHub - authzed/spicedb: Open Source, Google Zanzibar-inspired database for scalably storing and querying fine-grained authorization data · GitHub",
+    "meta_desc": "Open Source, Google Zanzibar-inspired database for scalably storing and querying fine-grained authorization data - authzed/spicedb",
+    "og_desc": "Open Source, Google Zanzibar-inspired database for scalably storing and querying fine-grained authorization data - authzed/spicedb"
+  },
   "automic-vault/isotopes/automic-vault": {
     "token": "automic-vault/isotopes/automic-vault",
     "homepage": "https://www.automicvault.com/",
@@ -1374,6 +1381,13 @@
     "meta_desc": "BellSoft is a major OpenJDK contributor providing Progressive Java Runtime and other tools for Java apps for modern architectures and cloud.",
     "og_desc": ""
   },
+  "benedictking/ccx/ccx-desktop": {
+    "token": "benedictking/ccx/ccx-desktop",
+    "homepage": "https://github.com/BenedictKing/ccx",
+    "title": "GitHub - BenedictKing/ccx: Claude / Codex / Gemini API Proxy - CCX · GitHub",
+    "meta_desc": "Claude / Codex / Gemini API Proxy - CCX. Contribute to BenedictKing/ccx development by creating an account on GitHub.",
+    "og_desc": "Claude / Codex / Gemini API Proxy - CCX. Contribute to BenedictKing/ccx development by creating an account on GitHub."
+  },
   "bengerthelorf/tap/claudit": {
     "token": "bengerthelorf/tap/claudit",
     "homepage": "https://github.com/Bengerthelorf/Claudit",
@@ -1404,6 +1418,13 @@
   },
   "betterleaks/tap/betterleaks@1": {
     "token": "betterleaks/tap/betterleaks@1",
+    "homepage": "https://github.com/betterleaks/betterleaks",
+    "title": "GitHub - betterleaks/betterleaks: Find leaked secrets everywhere. · GitHub",
+    "meta_desc": "Find leaked secrets everywhere. Contribute to betterleaks/betterleaks development by creating an account on GitHub.",
+    "og_desc": "Find leaked secrets everywhere. Contribute to betterleaks/betterleaks development by creating an account on GitHub."
+  },
+  "betterleaks/tap/betterleaks@next": {
+    "token": "betterleaks/tap/betterleaks@next",
     "homepage": "https://github.com/betterleaks/betterleaks",
     "title": "GitHub - betterleaks/betterleaks: Find leaked secrets everywhere. · GitHub",
     "meta_desc": "Find leaked secrets everywhere. Contribute to betterleaks/betterleaks development by creating an account on GitHub.",
@@ -2478,6 +2499,13 @@
     "meta_desc": "Official MCP Server for Buildkite. Contribute to buildkite/buildkite-mcp-server development by creating an account on GitHub.",
     "og_desc": "Official MCP Server for Buildkite. Contribute to buildkite/buildkite-mcp-server development by creating an account on GitHub."
   },
+  "buxuku/tap/orca-cursor-sdk": {
+    "token": "buxuku/tap/orca-cursor-sdk",
+    "homepage": "https://github.com/buxuku/orca-cursor-sdk",
+    "title": "GitHub - buxuku/orca-cursor-sdk: Orca with a Cursor SDK chat provider, rebuilt daily from upstream releases (Apple Silicon, Homebrew) · GitHub",
+    "meta_desc": "Orca with a Cursor SDK chat provider, rebuilt daily from upstream releases (Apple Silicon, Homebrew) - buxuku/orca-cursor-sdk",
+    "og_desc": "Orca with a Cursor SDK chat provider, rebuilt daily from upstream releases (Apple Silicon, Homebrew) - buxuku/orca-cursor-sdk"
+  },
   "buxuku/tap/smartsub": {
     "token": "buxuku/tap/smartsub",
     "homepage": "https://github.com/buxuku/SmartSub",
@@ -3014,6 +3042,11 @@
     "homepage": "https://circleci.com/docs/2.0/runner-overview/",
     "error": "HTTP 404"
   },
+  "circleci-public/circleci/circleci-runner@3.1.16": {
+    "token": "circleci-public/circleci/circleci-runner@3.1.16",
+    "homepage": "https://circleci.com/docs/2.0/runner-overview/",
+    "error": "HTTP 404"
+  },
   "circleci-public/circleci/circleci-runner@3.1.2": {
     "token": "circleci-public/circleci/circleci-runner@3.1.2",
     "homepage": "https://circleci.com/docs/2.0/runner-overview/",
@@ -3545,6 +3578,13 @@
     "meta_desc": "Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the phone. - DIYgod/pinky",
     "og_desc": "Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the phone. - DIYgod/pinky"
   },
+  "docker/tap/offload": {
+    "token": "docker/tap/offload",
+    "homepage": "https://docs.docker.com/offload/",
+    "title": "Docker Offload | Docker Docs",
+    "meta_desc": "Find documentation on Docker Offload to help you offload containers to the cloud.",
+    "og_desc": "Find documentation on Docker Offload to help you offload containers to the cloud."
+  },
   "docker/tap/sbx": {
     "token": "docker/tap/sbx",
     "homepage": "https://github.com/docker/sbx-releases",
@@ -3834,6 +3874,20 @@
   },
   "docker/tap/sbx@0.55.0": {
     "token": "docker/tap/sbx@0.55.0",
+    "homepage": "https://github.com/docker/sbx-releases",
+    "title": "GitHub - docker/sbx-releases: Docker Sandboxes run AI coding agents in isolated environments on your machine or on Docker-managed cloud infrastructure · GitHub",
+    "meta_desc": "Docker Sandboxes run AI coding agents in isolated environments on your machine or on Docker-managed cloud infrastructure - docker/sbx-releases",
+    "og_desc": "Docker Sandboxes run AI coding agents in isolated environments on your machine or on Docker-managed cloud infrastructure - docker/sbx-releases"
+  },
+  "docker/tap/sbx@0.55.2": {
+    "token": "docker/tap/sbx@0.55.2",
+    "homepage": "https://github.com/docker/sbx-releases",
+    "title": "GitHub - docker/sbx-releases: Docker Sandboxes run AI coding agents in isolated environments on your machine or on Docker-managed cloud infrastructure · GitHub",
+    "meta_desc": "Docker Sandboxes run AI coding agents in isolated environments on your machine or on Docker-managed cloud infrastructure - docker/sbx-releases",
+    "og_desc": "Docker Sandboxes run AI coding agents in isolated environments on your machine or on Docker-managed cloud infrastructure - docker/sbx-releases"
+  },
+  "docker/tap/sbx@0.56.0": {
+    "token": "docker/tap/sbx@0.56.0",
     "homepage": "https://github.com/docker/sbx-releases",
     "title": "GitHub - docker/sbx-releases: Docker Sandboxes run AI coding agents in isolated environments on your machine or on Docker-managed cloud infrastructure · GitHub",
     "meta_desc": "Docker Sandboxes run AI coding agents in isolated environments on your machine or on Docker-managed cloud infrastructure - docker/sbx-releases",
@@ -4205,6 +4259,13 @@
     "title": "GitHub - espressif/idf-im-ui: EIM GUI: Cross-Platform ESP-IDF Installation Manager · GitHub",
     "meta_desc": "EIM GUI: Cross-Platform ESP-IDF Installation Manager - espressif/idf-im-ui",
     "og_desc": "EIM GUI: Cross-Platform ESP-IDF Installation Manager - espressif/idf-im-ui"
+  },
+  "everettjf/tap/carryseed": {
+    "token": "everettjf/tap/carryseed",
+    "homepage": "https://carryseed.com/",
+    "title": "Carryseed",
+    "meta_desc": "Run unmodified iOS user space on an Apple Silicon Mac without CPU emulation.",
+    "og_desc": ""
   },
   "everettjf/tap/easyvm": {
     "token": "everettjf/tap/easyvm",
@@ -5611,6 +5672,13 @@
     "title": "Immich Mount: your Immich photos and videos as a drive",
     "meta_desc": "Immich Mount shows a self-hosted Immich library as a drive in Files, Dolphin and Finder and in every file dialog, with thumbnails from the server and originals downloaded only when opened. For Linux and macOS. Unofficial and independent.",
     "og_desc": ""
+  },
+  "jakobhviid/tap/nextcloud-office-linux": {
+    "token": "jakobhviid/tap/nextcloud-office-linux",
+    "homepage": "https://nextcloud.com/office/",
+    "title": "Nextcloud Office powered by Euro-Office",
+    "meta_desc": "Private and secure collaboration on documents, spreadsheets, presentations, and PDFs, right in your Nextcloud. Discover Nextcloud Office.",
+    "og_desc": "Private and secure collaboration on documents, spreadsheets, presentations, and PDFs, right in your Nextcloud. Discover Nextcloud Office."
   },
   "jakobhviid/tap/orca-linux": {
     "token": "jakobhviid/tap/orca-linux",
@@ -7994,6 +8062,13 @@
     "meta_desc": "AeroSpace is an i3-like tiling window manager for macOS - nikitabobko/AeroSpace",
     "og_desc": "AeroSpace is an i3-like tiling window manager for macOS - nikitabobko/AeroSpace"
   },
+  "nikitabobko/tap/aerospace@0.21.3": {
+    "token": "nikitabobko/tap/aerospace@0.21.3",
+    "homepage": "https://github.com/nikitabobko/AeroSpace",
+    "title": "GitHub - nikitabobko/AeroSpace: AeroSpace is an i3-like tiling window manager for macOS · GitHub",
+    "meta_desc": "AeroSpace is an i3-like tiling window manager for macOS - nikitabobko/AeroSpace",
+    "og_desc": "AeroSpace is an i3-like tiling window manager for macOS - nikitabobko/AeroSpace"
+  },
   "nkzw-tech/tap/codiff": {
     "token": "nkzw-tech/tap/codiff",
     "homepage": "https://github.com/nkzw-tech/codiff",
@@ -8391,6 +8466,13 @@
     "meta_desc": "Launcher for Arknight Enfield on all platform! Contribute to AugustLigh/LLauncher development by creating an account on GitHub.",
     "og_desc": "Launcher for Arknight Enfield on all platform! Contribute to AugustLigh/LLauncher development by creating an account on GitHub."
   },
+  "open-tap/casks/mpv-app": {
+    "token": "open-tap/casks/mpv-app",
+    "homepage": "https://mpv.io/",
+    "title": "mpv.io",
+    "meta_desc": "a free, open source, and cross-platform media player",
+    "og_desc": ""
+  },
   "open-tap/casks/omlx": {
     "token": "open-tap/casks/omlx",
     "homepage": "https://omlx.ai/",
@@ -8521,6 +8603,13 @@
     "title": "Upterm | Instant Terminal Sharing",
     "meta_desc": "Instant Terminal Sharing",
     "og_desc": "Instant Terminal Sharing"
+  },
+  "owo-network/brew/agyx": {
+    "token": "owo-network/brew/agyx",
+    "homepage": "https://github.com/missuo/agyx",
+    "title": "GitHub - missuo/agyx: Switch Google accounts for the Antigravity CLI (agy) and watch every account's quota from the menu bar · GitHub",
+    "meta_desc": "Switch Google accounts for the Antigravity CLI (agy) and watch every account's quota from the menu bar - missuo/agyx",
+    "og_desc": "Switch Google accounts for the Antigravity CLI (agy) and watch every account's quota from the menu bar - missuo/agyx"
   },
   "owo-network/brew/herdrm": {
     "token": "owo-network/brew/herdrm",
@@ -8940,6 +9029,13 @@
     "title": "GitHub - qzz0518/Dukou: 在微信的转发菜单里，直接把聊天记录送到任何 App；也能把群聊和朋友圈批量文本化备份，附离线 HTML 预览。WeChat chat-history hand-off, text backup and offline preview for macOS. · GitHub",
     "meta_desc": "在微信的转发菜单里，直接把聊天记录送到任何 App；也能把群聊和朋友圈批量文本化备份，附离线 HTML 预览。WeChat chat-history hand-off, text backup and offline preview for macOS. - qzz0518/Dukou",
     "og_desc": "在微信的转发菜单里，直接把聊天记录送到任何 App；也能把群聊和朋友圈批量文本化备份，附离线 HTML 预览。WeChat chat-history hand-off, text backup and offline preview for macOS. - qzz0518/Dukou"
+  },
+  "qzz0518/tap/koban": {
+    "token": "qzz0518/tap/koban",
+    "homepage": "https://github.com/qzz0518/Koban",
+    "title": "GitHub - qzz0518/Koban: 在 macOS 菜单栏看行情：股票、外汇、加密货币、指数和大宗商品，附多币种换算和走势图。A menu bar ticker for stocks, FX, crypto, indices and commodities on macOS, with a currency converter and charts. · GitHub",
+    "meta_desc": "在 macOS 菜单栏看行情：股票、外汇、加密货币、指数和大宗商品，附多币种换算和走势图。A menu bar ticker for stocks, FX, crypto, indices and commodities on macOS, with a currency converter and charts. - qzz0518/Koban",
+    "og_desc": "在 macOS 菜单栏看行情：股票、外汇、加密货币、指数和大宗商品，附多币种换算和走势图。A menu bar ticker for stocks, FX, crypto, indices and commodities on macOS, with a currency converter and charts. - qzz0518/Koban"
   },
   "r-lib/rig/rig": {
     "token": "r-lib/rig/rig",
@@ -12262,6 +12358,13 @@
     "meta_desc": "Download EZCast app for macOS devices. Supports macOS 10.10 and above. ",
     "og_desc": ""
   },
+  "romankurnovskii/awesome-brew/fader": {
+    "token": "romankurnovskii/awesome-brew/fader",
+    "homepage": "https://fader.pantafive.dev/",
+    "title": "Fader - per-app volume & audio output switcher for Mac",
+    "meta_desc": "Free, open-source macOS menu bar app: per-app volume faders, one-click output switching, audio on two devices at once. Zero telemetry. macOS 15+, Apple silicon.",
+    "og_desc": "Free, open-source macOS menu bar app: per-app volume faders, one-click output switching, audio on two devices at once. Zero telemetry. macOS 15+, Apple silicon."
+  },
   "romankurnovskii/awesome-brew/final2x-arm": {
     "token": "romankurnovskii/awesome-brew/final2x-arm",
     "homepage": "https://github.com/Tohrusky/Final2x",
@@ -12275,6 +12378,13 @@
     "title": "Frostline - Free Snow App for Your Mac & Windows Desktop",
     "meta_desc": "Frostline is a free, open-source snow app for Mac and Windows. Snow falls on your desktop, piles up on your windows, and a little red snowplow clears it.",
     "og_desc": "Frostline is a free, open-source snow app for Mac and Windows. Snow falls on your desktop, piles up on your windows, and a little red snowplow clears it."
+  },
+  "romankurnovskii/awesome-brew/hup": {
+    "token": "romankurnovskii/awesome-brew/hup",
+    "homepage": "https://yorben.me/hup/",
+    "title": "Hup - Free App That Closes TikTok When You Should Be Studying (Mac & Windows)",
+    "meta_desc": "Hup is a free study app for Mac and Windows. A little guy peeks over your browser when you open TikTok, Instagram or YouTube Shorts, tells you to get back to studying, and smashes the tab shut if you stay.",
+    "og_desc": "Hup is a free study app for Mac and Windows. A little guy peeks over your browser when you open TikTok, Instagram or YouTube Shorts, tells you to get back to studying, and smashes the tab shut if you stay."
   },
   "romankurnovskii/awesome-brew/hyprnote": {
     "token": "romankurnovskii/awesome-brew/hyprnote",
@@ -12447,6 +12557,13 @@
     "meta_desc": ":rocket: The Ultimate Image Uploader for Efficient Creators. Supports Obsidian, Typora, VS Code etc. and 60+ image hosting services  (S3, GitHub, Cloudflare R2, Imgur, Aliyun OSS...). Paste, upload, done. - Molunerfinn/PicGo",
     "og_desc": ":rocket: The Ultimate Image Uploader for Efficient Creators. Supports Obsidian, Typora, VS Code etc. and 60+ image hosting services  (S3, GitHub, Cloudflare R2, Imgur, Aliyun OSS...). Paste, upload..."
   },
+  "romankurnovskii/awesome-brew/plainsay": {
+    "token": "romankurnovskii/awesome-brew/plainsay",
+    "homepage": "https://plainsay.app/",
+    "title": "Plainsay - Free, open-source dictation for Mac",
+    "meta_desc": "Free, open-source (MIT) dictation for Mac. Run Parakeet Ultra, Cohere Transcribe 2.0, or Whisper locally on Apple silicon (macOS 14+) with no account or subscription. Cloud is optional.",
+    "og_desc": "Free, open-source (MIT) dictation for Mac. Run Parakeet Ultra, Cohere Transcribe 2.0, or Whisper locally on Apple silicon (macOS 14+) with no account or subscription. Cloud is optional."
+  },
   "romankurnovskii/awesome-brew/pomodoro-arm": {
     "token": "romankurnovskii/awesome-brew/pomodoro-arm",
     "homepage": "https://github.com/G07cha/pomodoro",
@@ -12530,6 +12647,13 @@
     "title": "GitHub - stargatedaw/stargate: Innovation-first digital audio workstation (DAW), instrument and effect plugins, wave editor · GitHub",
     "meta_desc": "Innovation-first digital audio workstation (DAW), instrument and effect plugins, wave editor - stargatedaw/stargate",
     "og_desc": "Innovation-first digital audio workstation (DAW), instrument and effect plugins, wave editor - stargatedaw/stargate"
+  },
+  "romankurnovskii/awesome-brew/stenografista": {
+    "token": "romankurnovskii/awesome-brew/stenografista",
+    "homepage": "https://stenografista.com/",
+    "title": "Stenografista - AI Meeting Summaries for macOS",
+    "meta_desc": "Record a call or import audio and video. Read the transcript by speaker, listen to a passage, or open the meeting summary.",
+    "og_desc": "Record a call or import audio and video. Read the transcript by speaker, listen to a passage, or open the meeting summary."
   },
   "romankurnovskii/awesome-brew/studio": {
     "token": "romankurnovskii/awesome-brew/studio",
@@ -13126,6 +13250,20 @@
     "meta_desc": "",
     "og_desc": ""
   },
+  "sap/sapmachine/sapmachine29-ea-jdk": {
+    "token": "sap/sapmachine/sapmachine29-ea-jdk",
+    "homepage": "https://sapmachine.io/",
+    "title": "SapMachine",
+    "meta_desc": "",
+    "og_desc": ""
+  },
+  "sap/sapmachine/sapmachine29-ea-jre": {
+    "token": "sap/sapmachine/sapmachine29-ea-jre",
+    "homepage": "https://sapmachine.io/",
+    "title": "SapMachine",
+    "meta_desc": "",
+    "og_desc": ""
+  },
   "saragordic/tap/rooms": {
     "token": "saragordic/tap/rooms",
     "homepage": "https://github.com/saragordic/rooms",
@@ -13184,6 +13322,13 @@
     "title": "One computer running Sheprd, connected to many machines and devices",
     "meta_desc": "Sheprd is an open-source desktop app for running a team of coding agents across your laptop, SSH machines, containers and cloud sandboxes.",
     "og_desc": "Every agent, worktree, machine and pull request in one native window. Open source, for macOS, Linux and Windows."
+  },
+  "shobhit99/tap/coauthor": {
+    "token": "shobhit99/tap/coauthor",
+    "homepage": "https://coauthor.so/",
+    "title": "Coauthor: autocomplete for everything you type on Mac",
+    "meta_desc": "Coauthor predicts your next words in any Mac app or website. Pick your model, set the suggestion length, and block or pause it wherever you like.",
+    "og_desc": "Coauthor predicts your next words in any Mac app or website. Pick your model, set the suggestion length, and block or pause it wherever you like."
   },
   "shobhit99/tap/holdmylid": {
     "token": "shobhit99/tap/holdmylid",
@@ -14661,6 +14806,13 @@
     "meta_desc": "",
     "og_desc": ""
   },
+  "ublue-os/experimental-tap/lumo-desktop-linux": {
+    "token": "ublue-os/experimental-tap/lumo-desktop-linux",
+    "homepage": "https://lumo.proton.me/",
+    "title": "Lumo: Privacy-first AI assistant where chats stay confidential",
+    "meta_desc": "Meet Lumo, the zero-access encrypted AI assistant by Proton that does not track or record your conversations. Ask me anything - it's confidential",
+    "og_desc": "Meet Lumo, the zero-access encrypted AI assistant by Proton that does not track or record your conversations. Ask me anything - it's confidential"
+  },
   "ublue-os/experimental-tap/lumo-linux": {
     "token": "ublue-os/experimental-tap/lumo-linux",
     "homepage": "https://lumo.proton.me/",
@@ -15093,12 +15245,26 @@
     "meta_desc": "Switch accounts. Watch what's running. Schedule prompts. Find old chats. Reclaim disk space.",
     "og_desc": "A daily reader for builders working with AI tools."
   },
+  "xiaolai/tap/claviger": {
+    "token": "xiaolai/tap/claviger",
+    "homepage": "https://claviger.pro/",
+    "title": "Claviger Zero-Knowledge Data Flow",
+    "meta_desc": "Open-source password, passkey, TOTP, and SSH key manager powered by Rust. Standalone AES-256-GCM .claviger files or self-hosted Vaultwarden across 8 platforms.",
+    "og_desc": "Open-source password, passkey, TOTP, and SSH key manager powered by Rust across 8 native platforms."
+  },
   "xiaolai/tap/cubus": {
     "token": "xiaolai/tap/cubus",
     "homepage": "https://github.com/xiaolai/cubus",
     "title": "GitHub - xiaolai/cubus · GitHub",
     "meta_desc": "Contribute to xiaolai/cubus development by creating an account on GitHub.",
     "og_desc": "Contribute to xiaolai/cubus development by creating an account on GitHub."
+  },
+  "xiaolai/tap/gravitas": {
+    "token": "xiaolai/tap/gravitas",
+    "homepage": "https://github.com/xiaolai/gravitas-releases",
+    "title": "GitHub - xiaolai/gravitas-releases: Official binary releases & Homebrew distribution for Gravitas · GitHub",
+    "meta_desc": "Official binary releases & Homebrew distribution for Gravitas - xiaolai/gravitas-releases",
+    "og_desc": "Official binary releases & Homebrew distribution for Gravitas - xiaolai/gravitas-releases"
   },
   "xiaolai/tap/mochi": {
     "token": "xiaolai/tap/mochi",
@@ -15120,6 +15286,11 @@
     "title": "Mochie - 下载即用，无需账号 · Local-First Bilingual Companion",
     "meta_desc": "Mochie - 100% Local AI & Offline Dictionary. Download and use immediately with zero account required. Cloud sync optional.",
     "og_desc": ""
+  },
+  "xiaolai/tap/perglasses": {
+    "token": "xiaolai/tap/perglasses",
+    "homepage": "https://perglasses.com/",
+    "error": "non_public_url"
   },
   "xiaolai/tap/sonovo": {
     "token": "xiaolai/tap/sonovo",
