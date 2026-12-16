@@ -96,6 +96,10 @@
     "status": "no_icon",
     "reason": "no app/suite/pkg artifact"
   },
+  "authzed/tap/spicedb@1.57.2": {
+    "status": "no_icon",
+    "reason": "no app/suite/pkg artifact"
+  },
   "aws/aws/amazon-ena-ethernet": {
     "status": "no_icon",
     "reason": "no .app found in expanded artifact"
@@ -512,6 +516,10 @@
     "status": "no_icon",
     "reason": "no app/suite/pkg artifact"
   },
+  "betterleaks/tap/betterleaks@next": {
+    "status": "no_icon",
+    "reason": "no app/suite/pkg artifact"
+  },
   "bigwig-club/brew/font-operator-mono-lig": {
     "status": "no_icon",
     "reason": "no app/suite/pkg artifact"
@@ -910,6 +918,10 @@
     "status": "no_icon",
     "reason": "no app/suite/pkg artifact"
   },
+  "circleci-public/circleci/circleci-runner@3.1.16": {
+    "status": "no_icon",
+    "reason": "no app/suite/pkg artifact"
+  },
   "circleci-public/circleci/circleci-runner@3.1.2": {
     "status": "no_icon",
     "reason": "no app/suite/pkg artifact"
@@ -989,7 +1001,7 @@
   "cyberdeliaai/apps/scene-director": {
     "status": "failed",
     "reason": "download failed: curl: (56) The requested URL returned error: 404",
-    "attempts": 2
+    "attempts": 3
   },
   "dagger/tap/container-use": {
     "status": "no_icon",
@@ -1032,6 +1044,10 @@
     "reason": "no app/suite/pkg artifact"
   },
   "devnullvoid/pvetui/pvetui": {
+    "status": "no_icon",
+    "reason": "no app/suite/pkg artifact"
+  },
+  "docker/tap/offload": {
     "status": "no_icon",
     "reason": "no app/suite/pkg artifact"
   },
@@ -1200,6 +1216,14 @@
     "reason": "no app/suite/pkg artifact"
   },
   "docker/tap/sbx@0.55.0": {
+    "status": "no_icon",
+    "reason": "no app/suite/pkg artifact"
+  },
+  "docker/tap/sbx@0.55.2": {
+    "status": "no_icon",
+    "reason": "no app/suite/pkg artifact"
+  },
+  "docker/tap/sbx@0.56.0": {
     "status": "no_icon",
     "reason": "no app/suite/pkg artifact"
   },
@@ -1752,6 +1776,10 @@
     "reason": "no .icns in Resources"
   },
   "jakobhviid/tap/claude-desktop-linux": {
+    "status": "no_icon",
+    "reason": "no app/suite/pkg artifact"
+  },
+  "jakobhviid/tap/nextcloud-office-linux": {
     "status": "no_icon",
     "reason": "no app/suite/pkg artifact"
   },
@@ -2619,6 +2647,10 @@
   "open-tap/casks/irpf2025": {
     "status": "no_icon",
     "reason": "no app/suite/pkg artifact"
+  },
+  "open-tap/casks/mpv-app": {
+    "status": "no_icon",
+    "reason": "no .app found in expanded artifact"
   },
   "open-tap/casks/openforis-collect": {
     "status": "no_icon",
@@ -4482,6 +4514,14 @@
     "status": "no_icon",
     "reason": "no app/suite/pkg artifact"
   },
+  "sap/sapmachine/sapmachine29-ea-jdk": {
+    "status": "no_icon",
+    "reason": "no app/suite/pkg artifact"
+  },
+  "sap/sapmachine/sapmachine29-ea-jre": {
+    "status": "no_icon",
+    "reason": "no app/suite/pkg artifact"
+  },
   "saragordic/tap/rooms": {
     "status": "no_icon",
     "reason": "no .icns in Resources"
@@ -4757,6 +4797,30 @@
     "reason": "sha256 mismatch (got dd5d28dec45e...)",
     "attempts": 3
   },
+  "thebusydev/linux/firefox-linux": {
+    "status": "no_icon",
+    "reason": "no app/suite/pkg artifact"
+  },
+  "thebusydev/linux/msedit-linux": {
+    "status": "no_icon",
+    "reason": "no app/suite/pkg artifact"
+  },
+  "thebusydev/linux/paraview-linux": {
+    "status": "no_icon",
+    "reason": "no app/suite/pkg artifact"
+  },
+  "thebusydev/linux/ventoy-linux": {
+    "status": "no_icon",
+    "reason": "no app/suite/pkg artifact"
+  },
+  "thebusydev/linux/vscode-linux": {
+    "status": "no_icon",
+    "reason": "no app/suite/pkg artifact"
+  },
+  "thebusydev/linux/vscodium-linux": {
+    "status": "no_icon",
+    "reason": "no app/suite/pkg artifact"
+  },
   "thedavidweng/tap/canvas": {
     "status": "no_icon",
     "reason": "no app/suite/pkg artifact"
@@ -4981,6 +5045,10 @@
     "status": "no_icon",
     "reason": "no app/suite/pkg artifact"
   },
+  "ublue-os/experimental-tap/lumo-desktop-linux": {
+    "status": "no_icon",
+    "reason": "no app/suite/pkg artifact"
+  },
   "ublue-os/experimental-tap/opencode-desktop-linux": {
     "status": "no_icon",
     "reason": "no app/suite/pkg artifact"
@@ -5164,6 +5232,11 @@
   "xdevplatform/tap/xurl": {
     "status": "no_icon",
     "reason": "no app/suite/pkg artifact"
+  },
+  "xiaolai/tap/perglasses": {
+    "status": "failed",
+    "reason": "download failed: curl: (56) The requested URL returned error: 404",
+    "attempts": 1
   },
   "xiaolai/tap/zed": {
     "status": "failed",
