@@ -54145,6 +54145,84 @@
       ],
       "extractionVersion": 5,
       "diagnostics": []
+    },
+    "tally-arbiter": {
+      "caskVersion": "3.5.0",
+      "sourceURL": "https://github.com/josephdadams/TallyArbiter/releases/download/v3.5.0/tallyarbiter-v3.5.0-mac-arm64.dmg",
+      "artifactSHA256": "6f3bf65d1eabf9722e758ff9eaa72f59bd694ae20bb6fccc0d5cc5090226f587",
+      "apps": [
+        {
+          "bundleName": "Tally Arbiter.app",
+          "bundleIdentifier": "dev.josephadams.tallyarbiter"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "enttec-emu": {
+      "caskVersion": "26.04.17.5",
+      "sourceURL": "https://s3-us-west-2.amazonaws.com/enttec-software-builds/emu/EMU-26.04.17.5.pkg",
+      "artifactSHA256": "a6a428b99c40f784fa4b9a875bd13281c6711dad5d5639a2142c0a3e31969d7b",
+      "apps": [],
+      "extractionVersion": 5,
+      "diagnostics": [
+        {
+          "artifact": "Distribution",
+          "reason": "not a package Distribution"
+        }
+      ]
+    },
+    "chatterfly": {
+      "caskVersion": "1.0.16.13666,2026121123",
+      "sourceURL": "https://chatterfly.gtimg.com/fe/pkg/2026121123/Chatterfly_V1.0.16.13666.zip",
+      "artifactSHA256": "1648d9dd5ab947a4f912683ba81ed0d4342d9524f1892257193f90038f02b804",
+      "apps": [],
+      "extractionVersion": 5,
+      "diagnostics": [
+        {
+          "artifact": "chatterfly",
+          "reason": "no supported application bundles in declared artifacts"
+        }
+      ]
+    },
+    "autoclip": {
+      "caskVersion": "1.7.6",
+      "sourceURL": "https://github.com/zhouxiaoka/autoclip/releases/download/v1.7.6/AutoClip.Desktop_1.7.6_aarch64.dmg",
+      "artifactSHA256": "9e8342386762132e06e792bc6b243fbd525cd99d72510af4818b5d50d469a18f",
+      "apps": [
+        {
+          "bundleName": "AutoClip Desktop.app",
+          "bundleIdentifier": "com.autoclip.desktop"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "decimator-ucp": {
+      "caskVersion": "3.0.6",
+      "sourceURL": "https://decimator.com/specs/UCP%203.0.6%20ARM.dmg",
+      "artifactSHA256": "b105b11ddb93e114505a54ec2f0ea9e1d44c013ae83e2a7cc6f3f24cc4ad5d18",
+      "apps": [
+        {
+          "bundleName": "UCP 3.0.6 ARM.app",
+          "bundleIdentifier": "ucp"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "kettu": {
+      "caskVersion": "0.1.72",
+      "sourceURL": "https://github.com/KettuAI/Kettu/releases/download/v0.1.72/Kettu-0.1.72-arm64.dmg",
+      "artifactSHA256": "b0fa1aa96211872d184c025aab380f6b8016ce73cae5e2f45ef2173481cca4e1",
+      "apps": [
+        {
+          "bundleName": "Kettu.app",
+          "bundleIdentifier": "sh.kettu.app"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     }
   }
 }
