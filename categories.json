@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedDate": "2026-12-15",
-  "totalCasks": 5096,
+  "generatedDate": "2026-12-16",
+  "totalCasks": 5103,
   "categories": {
     "developerTools": {
       "displayName": "Developer Tools",
@@ -1458,6 +1458,12 @@
         "developerTools"
       ]
     },
+    "auracle-x": {
+      "primary": "audioMusic",
+      "secondary": [
+        "utilities"
+      ]
+    },
     "aural": {
       "primary": "audioMusic",
       "secondary": []
@@ -1486,6 +1492,12 @@
       "primary": "audioMusic",
       "secondary": [
         "utilities"
+      ]
+    },
+    "autoclip": {
+      "primary": "videoMedia",
+      "secondary": [
+        "ai"
       ]
     },
     "autodesk-fusion": {
@@ -3129,6 +3141,12 @@
         "utilities"
       ]
     },
+    "chatterfly": {
+      "primary": "productivity",
+      "secondary": [
+        "ai"
+      ]
+    },
     "chatterino": {
       "primary": "communication",
       "secondary": []
@@ -4651,6 +4669,12 @@
       "primary": "browsers",
       "secondary": []
     },
+    "decimator-ucp": {
+      "primary": "videoMedia",
+      "secondary": [
+        "utilities"
+      ]
+    },
     "deckcraft": {
       "primary": "officeTools",
       "secondary": [
@@ -5930,6 +5954,12 @@
     "entry": {
       "primary": "scienceEducation",
       "secondary": []
+    },
+    "enttec-emu": {
+      "primary": "utilities",
+      "secondary": [
+        "audioMusic"
+      ]
     },
     "enviouswispr": {
       "primary": "productivity",
@@ -9769,6 +9799,13 @@
         "ai"
       ]
     },
+    "kettu": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai",
+        "productivity"
+      ]
+    },
     "kext-updater": {
       "primary": "utilities",
       "secondary": []
@@ -13516,7 +13553,7 @@
         "scienceEducation"
       ]
     },
-    "ntfstool": {
+    "ntfstool-pro": {
       "primary": "utilities",
       "secondary": []
     },
@@ -19836,6 +19873,12 @@
     "tales-of-majeyal": {
       "primary": "games",
       "secondary": []
+    },
+    "tally-arbiter": {
+      "primary": "videoMedia",
+      "secondary": [
+        "utilities"
+      ]
     },
     "talon": {
       "primary": "utilities",

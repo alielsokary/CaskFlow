@@ -2236,6 +2236,13 @@
     "og_desc": "Augur Desktop Electron Application. Contribute to AugurProject/augur-app development by creating an account on GitHub."
   },
   {
+    "token": "auracle-x",
+    "homepage": "https://www.iconnectivity.com/auracle-x-series",
+    "title": "Auracle X - iConnectivity",
+    "meta_desc": "",
+    "og_desc": ""
+  },
+  {
     "token": "aural",
     "homepage": "https://github.com/maculateConception/aural-player",
     "title": "GitHub - kartik-venugopal/aural-player: (Archived) An audio file player for macOS, inspired by Winamp. · GitHub",
@@ -2276,6 +2283,13 @@
     "title": "AutoTune: The Best Pitch Correction & Vocal Chain Plugins | AutoTune",
     "meta_desc": "Get professional vocals with AutoTune-the original pitch correction plugin and industry standard for vocal processing. Shop AutoTune Pro, EFX+, Vocal EQ, Vocal Reverb, Harmony Engine, Mic Mod and more.",
     "og_desc": "Get professional vocals with AutoTune-the original pitch correction plugin and industry standard for vocal processing. Shop AutoTune Pro, EFX+, Vocal EQ, Vocal Reverb, Harmony Engine, Mic Mod and more."
+  },
+  {
+    "token": "autoclip",
+    "homepage": "https://autoclip.tv/",
+    "title": "AutoClip | 开源 AI 视频剪辑与切片工具，长视频一键剪成短片",
+    "meta_desc": "把播客、访谈、课程或直播长视频剪成短视频，自动提取精彩片段，生成字幕、封面和发布文案。AutoClip 在本机剪辑和渲染，开源免费（MIT），支持 Windows 和 Apple 芯片 Mac。",
+    "og_desc": "把播客、访谈、课程或直播长视频剪成短视频，自动提取精彩片段，生成字幕、封面和发布文案。AutoClip 在本机剪辑和渲染，开源免费（MIT），支持 Windows 和 Apple 芯片 Mac。"
   },
   {
     "token": "autodesk-fusion",
@@ -4861,6 +4875,13 @@
     "og_desc": ""
   },
   {
+    "token": "chatterfly",
+    "homepage": "https://chatterfly.tencent.com/",
+    "title": "Chatterfly - 不必想好，开口就好",
+    "meta_desc": "Chatterfly由腾讯推出，支持语音键盘双模式输入，能智能识别不同场景和语意，还能调用Skills深度润色，让随意说出的话变成恰到好处的表达。",
+    "og_desc": "Chatterfly由腾讯推出，支持语音键盘双模式输入，能智能识别不同场景和语意，还能调用Skills深度润色，让随意说出的话变成恰到好处的表达。"
+  },
+  {
     "token": "chatterino",
     "homepage": "https://chatterino.com/",
     "title": "Chatterino",
@@ -7217,6 +7238,13 @@
     "og_desc": "Decentr.net delivers privacy‑focused apps that safeguard your digital identity, encrypt personal data, and give you full control over online footprints. Secure, decentralized identity protection for everyday users."
   },
   {
+    "token": "decimator-ucp",
+    "homepage": "https://decimator.com/",
+    "title": "Decimator Design",
+    "meta_desc": "",
+    "og_desc": ""
+  },
+  {
     "token": "deckcraft",
     "homepage": "https://github.com/storytold/deckcraft",
     "title": "GitHub - storytold/deckcraft: Presentations and slide shows: an open-source, clean-room reimplementation of Microsoft PowerPoint in pure Rust. Part of the ArtCraft Crafting Apps. · GitHub",
@@ -9320,6 +9348,13 @@
     "title": "엔트리 - 우리는 무엇이든 될 수 있어요",
     "meta_desc": "",
     "og_desc": "소프트웨어를 통해 미래를 꿈꾸고 함께 성장합니다."
+  },
+  {
+    "token": "enttec-emu",
+    "homepage": "https://www.enttec.com.au/product/dmx-lighting-control-software/emu-sound-to-light-controller/",
+    "title": "EMU: Free Lighting Software for Musicians and DJs | ENTTEC",
+    "meta_desc": "Easy lighting control, built for live performance. Design your show, sync it to your music, and play. EMU handles the lights so you can focus on your set.",
+    "og_desc": "Lighting software for musicians and DJs Easy lighting control, built for live performance. Design your show, sync it to your music, and play. EMU handles the lights so you can focus on your set."
   },
   {
     "token": "enviouswispr",
@@ -33067,6 +33102,13 @@
     "og_desc": "Kero is a terminal for coding agents. Sessions keep running when you quit, on your computer or a remote host, and the sidebar shows which ones need you."
   },
   {
+    "token": "kettu",
+    "homepage": "https://www.kettu.sh/",
+    "title": "Kettu · Beauty is productivity",
+    "meta_desc": "All your coding agents, side by side in one window that looks good and feels right. Claude Code, Codex, OpenCode, Pi and more, with your own accounts.",
+    "og_desc": "All your coding agents, side by side in one window that looks good and feels right. Claude Code, Codex, OpenCode, Pi and more, with your own accounts."
+  },
+  {
     "token": "kext-updater",
     "homepage": "https://kextupdater.de/",
     "error": "HTTP 403"
@@ -48734,6 +48776,13 @@
     "title": "Tales of Maj'Eyal and T-Engine4 | Topdown tactical RPG roguelike game and game engine",
     "meta_desc": "",
     "og_desc": ""
+  },
+  {
+    "token": "tally-arbiter",
+    "homepage": "https://www.tallyarbiter.com/",
+    "title": "How Tally Arbiter resolves tally states",
+    "meta_desc": "Tally Arbiter aggregates tally data from ATEM, Ross, vMix, OBS, Tricaster, TSL and more, then drives phones, ESP32 lights, blink(1), GPO and relays. Free, open source, MIT licensed.",
+    "og_desc": "Combine tally from every switcher you own into one truthful answer, then send it to phones, ESP32 lights, GPO and relays. Free and MIT licensed."
   },
   {
     "token": "talon",
