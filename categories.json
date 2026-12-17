@@ -1,7 +1,7 @@
 {
   "version": 2,
   "generatedDate": "2026-12-16",
-  "totalCasks": 5103,
+  "totalCasks": 5105,
   "categories": {
     "developerTools": {
       "displayName": "Developer Tools",
@@ -1657,6 +1657,12 @@
     "backdrop": {
       "primary": "screensaverWallpaper",
       "secondary": []
+    },
+    "backglow": {
+      "primary": "menuBar",
+      "secondary": [
+        "utilities"
+      ]
     },
     "background-music": {
       "primary": "audioMusic",
@@ -5643,6 +5649,12 @@
     "editaro": {
       "primary": "productivity",
       "secondary": []
+    },
+    "editroom": {
+      "primary": "videoMedia",
+      "secondary": [
+        "ai"
+      ]
     },
     "edrawmind": {
       "primary": "designGraphics",
