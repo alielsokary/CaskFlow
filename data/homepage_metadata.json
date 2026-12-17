@@ -2538,6 +2538,13 @@
     "og_desc": "Add stunning live wallpapers to your Mac desktop. Thousands of 4K scenes, smooth multi-display playback, low CPU use, and Lock Screen support."
   },
   {
+    "token": "backglow",
+    "homepage": "https://backglow.app/",
+    "title": "Backglow: control the glowing Apple logo on your MacBook Pro",
+    "meta_desc": "Backglow is a free app for the glowing logo on your MacBook Pro. Set its brightness, turn it off or make it breathe. Pro adds Music and a Claude Code light.",
+    "og_desc": "Set its brightness, turn it off, or make it breathe, move to your music and flash when Claude needs you. For the new MacBook Pro with PROLED XDR Display. Free, with a $9 Pro."
+  },
+  {
     "token": "background-music",
     "homepage": "https://github.com/kyleneideck/BackgroundMusic",
     "title": "GitHub - kyleneideck/BackgroundMusic: Background Music, a macOS audio utility: automatically pause your music, set individual apps' volumes and record system audio. · GitHub",
@@ -8820,6 +8827,13 @@
     "title": "Apple icon",
     "meta_desc": "",
     "og_desc": "メールやチャットへ投稿する前に、下書き専用テキストエディタ"
+  },
+  {
+    "token": "editroom",
+    "homepage": "https://robbietilton.com/editroom",
+    "title": "Editroom - Fast and powerful video editing for Mac",
+    "meta_desc": "Free, open source, and always yours. A fast video editor for Mac, with Claude, ChatGPT or a local model editing alongside you.",
+    "og_desc": "Free, open source, and always yours."
   },
   {
     "token": "edrawmind",
