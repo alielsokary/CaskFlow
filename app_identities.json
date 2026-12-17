@@ -54249,6 +54249,58 @@
       ],
       "extractionVersion": 5,
       "diagnostics": []
+    },
+    "suzuri": {
+      "caskVersion": "0.8.2",
+      "sourceURL": "https://github.com/harrywang/suzuri/releases/download/suzuri-v0.8.2/suzuri-aarch64.dmg",
+      "artifactSHA256": "6c8fa0e28bca840ad698afc43f87f23034fa898f26eb98e2edb4572dfabdab21",
+      "apps": [
+        {
+          "bundleName": "Suzuri.app",
+          "bundleIdentifier": "app.suzuri.Suzuri"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "omnigent": {
+      "caskVersion": "0.26.0",
+      "sourceURL": "https://omnigent.ai/download/mac/v0.26.0",
+      "artifactSHA256": "0bb78e8e27061843432b0932e016f8cb76338e9cee7533b0fa1ee923473d34fc",
+      "apps": [
+        {
+          "bundleName": "Omnigent.app",
+          "bundleIdentifier": "ai.omnigent.desktop"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "vmpal": {
+      "caskVersion": "0.137",
+      "sourceURL": "https://files.vmpal.com/macos/0.137/VMPal.dmg",
+      "artifactSHA256": "4068969152f94c79573ae6e9c4f14e7039a51ff1c580a162957f0229a14a71d6",
+      "apps": [
+        {
+          "bundleName": "VMPal.app",
+          "bundleIdentifier": "com.tableplus.VMPal"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "inputconfig": {
+      "caskVersion": "1.12,48",
+      "sourceURL": "https://github.com/ryleighnewman/InputConfig/releases/download/1.12-48/InputConfig-1.12.zip",
+      "artifactSHA256": "6b733953a94b5f70627ca25c912e06e98e6f7b683e838164d88c81f133666637",
+      "apps": [
+        {
+          "bundleName": "InputConfig.app",
+          "bundleIdentifier": "com.inputconfig.app"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     }
   }
 }
