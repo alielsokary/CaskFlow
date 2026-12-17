@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedDate": "2026-12-16",
-  "totalCasks": 5105,
+  "generatedDate": "2026-12-17",
+  "totalCasks": 5109,
   "categories": {
     "developerTools": {
       "displayName": "Developer Tools",
@@ -8960,6 +8960,12 @@
         "utilities"
       ]
     },
+    "inputconfig": {
+      "primary": "utilities",
+      "secondary": [
+        "games"
+      ]
+    },
     "inso": {
       "primary": "developerTools",
       "secondary": []
@@ -13825,6 +13831,12 @@
     "omnifocus": {
       "primary": "productivity",
       "secondary": []
+    },
+    "omnigent": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
     },
     "omnigraffle": {
       "primary": "productivity",
@@ -19524,6 +19536,13 @@
       "primary": "utilities",
       "secondary": []
     },
+    "suzuri": {
+      "primary": "developerTools",
+      "secondary": [
+        "productivity",
+        "ai"
+      ]
+    },
     "svp": {
       "primary": "videoMedia",
       "secondary": []
@@ -22061,6 +22080,12 @@
       "secondary": [
         "ai",
         "developerTools"
+      ]
+    },
+    "vmpal": {
+      "primary": "developerTools",
+      "secondary": [
+        "utilities"
       ]
     },
     "vmpk": {

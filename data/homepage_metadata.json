@@ -31723,6 +31723,13 @@
     "og_desc": "Speak your thoughts and let Input 0 do the rest. Native macOS integration meets high-fidelity AI transcription."
   },
   {
+    "token": "inputconfig",
+    "homepage": "https://inputconfig.com/",
+    "title": "InputConfig: Free Controller Mapper for Mac (Keys & Mouse)",
+    "meta_desc": "Free, open-source controller mapper for macOS. Map any PS5, Xbox or Switch controller to keyboard and mouse, use a controller as a mouse, send MIDI.",
+    "og_desc": "Free, open-source controller mapper for Mac. Map any PS5, Xbox or Switch pad to keyboard, mouse and MIDI. Built for accessibility first."
+  },
+  {
     "token": "inso",
     "homepage": "https://insomnia.rest/products/inso",
     "title": "API CLI for CI/CD Development - Insomnia",
@@ -39309,6 +39316,13 @@
     "title": "Forums",
     "meta_desc": "Task management software for busy professionals that helps them accomplish more every day.",
     "og_desc": "Task management software for busy professionals that helps them accomplish more every day."
+  },
+  {
+    "token": "omnigent",
+    "homepage": "https://omnigent.ai/",
+    "title": "Omnigent - a meta-harness for building and running AI agents",
+    "meta_desc": "Omnigent is an open-source meta-harness: a common layer for composing, governing, and collaborating on AI agents - coding and otherwise - on top of the harnesses you already use.",
+    "og_desc": "Omnigent is an open-source meta-harness: a common layer for composing, governing, and collaborating on AI agents - coding and otherwise - on top of the harnesses you already use."
   },
   {
     "token": "omnigraffle",
@@ -48238,6 +48252,13 @@
     "og_desc": "With Suunto DM5 you can easily create dive plans and analyze your dives. If you have Suunto EON Steel or EON Core, you can also customize and update your dive computer with Suunto DM5."
   },
   {
+    "token": "suzuri",
+    "homepage": "https://suzuri.ai/",
+    "title": "Suzuri - open source editor built on Zed. Write and code in one place.",
+    "meta_desc": "A writing environment built on Zed. You and your agents work on notes, papers, and code in one window, all on your own machine.",
+    "og_desc": "A writing environment built on Zed. You and your agents work on notes, papers, and code in one window, all on your own machine."
+  },
+  {
     "token": "svp",
     "homepage": "https://www.svp-team.com/",
     "title": "SVP - SmoothVideo Project - Real Time Video Frame Rate Conversion",
@@ -52137,6 +52158,13 @@
     "title": "MLX Studio - Chat, Code, Generate Images & More on Mac | On-Device AI with 20+ Tools",
     "meta_desc": "MLX Studio - create anything locally on your Mac. Chat, agentic coding, image generation & editing with Flux and Qwen, voice, vision, and reasoning. 5-layer caching, 20+ built-in tools, Anthropic + OpenAI APIs, built-in GGUF-to-MLX and JANG model converter. The most capable on-device AI app for Apple Silicon.",
     "og_desc": "Create anything locally on your Mac. Chat, agentic coding with 20+ tools, image generation with Flux, Anthropic + OpenAI APIs, built-in model converter. The most capable on-device AI app for Apple Silicon."
+  },
+  {
+    "token": "vmpal",
+    "homepage": "https://vmpal.com/",
+    "title": "VMPal | Virtual Machines for Apple Silicon and AI Agents",
+    "meta_desc": "Fast macOS, Windows and Linux virtual machines for Apple silicon. VMPal downloads and installs each system for you, in minutes, in the VM's own window.",
+    "og_desc": "macOS, Windows and Linux side by side on your Mac. Downloaded and installed for you, in minutes."
   },
   {
     "token": "vmpk",
