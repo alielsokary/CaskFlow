@@ -54301,6 +54301,32 @@
       ],
       "extractionVersion": 5,
       "diagnostics": []
+    },
+    "raycast-agents": {
+      "caskVersion": "0.12.1.0,55396878ca5",
+      "sourceURL": "https://agents-r2.raycast-releases.com/RaycastAgents_0.12.1.0_55396878ca5_arm64.dmg",
+      "artifactSHA256": "72f8e19f25a7a93cc437fd47b30fbaba1d9088e30f9fb4f47c149ac3ed334d42",
+      "apps": [
+        {
+          "bundleName": "Raycast Agents.app",
+          "bundleIdentifier": "com.raycast.agents"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "studiolink": {
+      "caskVersion": "26.11.0",
+      "sourceURL": "https://download.studio.link/releases/v26.11.0-stable/studio-link-standalone-v26.11.0-stable-macos_universal.zip",
+      "artifactSHA256": "a7a1d08b908587b837b1dc877c3ce47a0ddb02747fb92fc2da89bf1f597665bf",
+      "apps": [
+        {
+          "bundleName": "StudioLink.app",
+          "bundleIdentifier": "link.studio.standalone"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     }
   }
 }
