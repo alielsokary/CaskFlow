@@ -43689,6 +43689,13 @@
     "og_desc": "A collection of powerful productivity tools all within an extendable launcher."
   },
   {
+    "token": "raycast-agents",
+    "homepage": "https://www.raycast.com/agents",
+    "title": "Raycast Agents",
+    "meta_desc": "A Mac app to code and get work done with AI, on your own or with your team. Free with your Claude or ChatGPT subscription.",
+    "og_desc": "A Mac app to code and get work done with AI, on your own or with your team. Free with your Claude or ChatGPT subscription."
+  },
+  {
     "token": "raycast-glaze",
     "homepage": "https://www.glaze.app/",
     "title": "Glaze by Raycast. Desktop apps, reimagined by you.",

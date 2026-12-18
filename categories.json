@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedDate": "2026-12-17",
-  "totalCasks": 5109,
+  "generatedDate": "2026-12-18",
+  "totalCasks": 5110,
   "categories": {
     "developerTools": {
       "displayName": "Developer Tools",
@@ -16643,6 +16643,13 @@
         "ai"
       ]
     },
+    "raycast-agents": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai",
+        "productivity"
+      ]
+    },
     "raycast-glaze": {
       "primary": "developerTools",
       "secondary": [
@@ -19345,7 +19352,7 @@
       "primary": "developerTools",
       "secondary": []
     },
-    "studiolinkstandalone": {
+    "studiolink": {
       "primary": "audioMusic",
       "secondary": []
     },
