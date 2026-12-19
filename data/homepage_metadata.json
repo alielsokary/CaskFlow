@@ -47841,6 +47841,13 @@
     "og_desc": "Storyboarder makes it easy to visualize a story as fast you can draw stick figures. Quickly draw to test if a story idea works. Create and show animatics to others. Express your story idea without mak"
   },
   {
+    "token": "strata-files",
+    "homepage": "https://stratafiles.app/",
+    "title": "Strata Files: the fast Finder alternative for Mac",
+    "meta_desc": "Strata Files is a free, native file manager for macOS. Find any file in milliseconds, see live folder sizes and a disk usage map, and work in dual pane or from ⌘K.",
+    "og_desc": "Find anything in milliseconds, see where your space went, and fly through your files from the keyboard. Native, private, free."
+  },
+  {
     "token": "stratoshark",
     "homepage": "https://stratoshark.org/",
     "title": "Stratoshark",
