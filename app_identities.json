@@ -54327,6 +54327,45 @@
       ],
       "extractionVersion": 5,
       "diagnostics": []
+    },
+    "chatcut": {
+      "caskVersion": "0.12.23",
+      "sourceURL": "https://api.chatcut.io/desktop/update/global/ChatCut-0.12.23-arm64.dmg",
+      "artifactSHA256": "1250de846b4007ac65c459dcfe0c640591d3344bb77176c4f1e926608e37fd66",
+      "apps": [
+        {
+          "bundleName": "ChatCut.app",
+          "bundleIdentifier": "io.chatcut.desktop"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "strata-files": {
+      "caskVersion": "0.9.1",
+      "sourceURL": "https://github.com/cristipufu/strata-files/releases/download/v0.9.1/Strata.dmg",
+      "artifactSHA256": "8b1e952b4f943423528e90cd8833d08159640f5de4e6754ce559e7abbff1679a",
+      "apps": [
+        {
+          "bundleName": "Strata Files.app",
+          "bundleIdentifier": "dev.strata.app"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "msty-handy": {
+      "caskVersion": "1.0.7,137",
+      "sourceURL": "https://handy-assets.msty.ai/app/releases/1.0.7-137/MstyHandy-1.0.7.dmg",
+      "artifactSHA256": "4f4ae6045a9978903328cecb1a5f6b8bfea88ef05e9ba95ae8635a0ee2feeeed",
+      "apps": [
+        {
+          "bundleName": "Msty Handy.app",
+          "bundleIdentifier": "ai.msty.handy"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     }
   }
 }
