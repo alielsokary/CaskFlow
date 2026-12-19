@@ -1,7 +1,7 @@
 {
   "version": 2,
   "generatedDate": "2026-12-19",
-  "totalCasks": 5112,
+  "totalCasks": 5113,
   "categories": {
     "developerTools": {
       "displayName": "Developer Tools",
@@ -19297,6 +19297,10 @@
       "secondary": [
         "designGraphics"
       ]
+    },
+    "strata-files": {
+      "primary": "utilities",
+      "secondary": []
     },
     "stratoshark": {
       "primary": "developerTools",
