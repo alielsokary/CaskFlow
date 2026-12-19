@@ -4849,6 +4849,13 @@
     "og_desc": "Chatbox AI is an AI client application and smart assistant. Compatible with many cutting-edge AI models and APIs. Available on Windows, MacOS, Android, iOS, Web, and Linux."
   },
   {
+    "token": "chatcut",
+    "homepage": "https://chatcut.io/",
+    "title": "ChatCut · AI Video Editor | Edit Videos with Prompts",
+    "meta_desc": "ChatCut is an AI video editor and generator for desktop and browser. Edit existing footage, generate new media, and refine everything on a multi-track timeline.",
+    "og_desc": "ChatCut is an AI video editor and generator for desktop and browser. Edit existing footage, generate new media, and refine everything on a multi-track timeline."
+  },
+  {
     "token": "chatglm",
     "homepage": "https://chatglm.cn/",
     "title": "智谱清言",
@@ -37635,6 +37642,13 @@
     "title": "Msty - Private AI for real work",
     "meta_desc": "Private AI for individuals, teams, and organizations. Workspaces, agents, models, and knowledge-one connected system on your terms.",
     "og_desc": "Private AI for individuals, teams, and organizations. Workspaces, agents, models, and knowledge-one connected system on your terms."
+  },
+  {
+    "token": "msty-handy",
+    "homepage": "https://handy.msty.ai/",
+    "title": "Msty Handy - One Beautiful Offline App for Mac",
+    "meta_desc": "120+ native offline tools for Apple silicon Macs across PDFs, photos, audio & video, documents, spreadsheets, design, privacy, business, and dev - local-first with no product telemetry.",
+    "og_desc": "120+ native offline tools for Apple silicon Macs across PDFs, photos, audio & video, documents, spreadsheets, design, privacy, business, and dev - local-first with no product telemetry."
   },
   {
     "token": "mstystudio",

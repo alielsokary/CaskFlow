@@ -1,20 +1,23 @@
 # Daily classification update
 
-Generated 2026-12-18
+Generated 2026-12-19
 
 ## Summary
 
-- 1 new casks classified
-- 0 classifications require manual review (confidence below 0.75)
+- 2 new casks classified
+- 1 classifications require manual review (confidence below 0.75)
 - 0 new casks **skipped** (LLM/validation failures, will retry tomorrow)
-- 1 casks renamed in Homebrew (classification migrated, no LLM call)
+- 0 casks renamed in Homebrew (classification migrated, no LLM call)
 
-## Renamed (classification migrated)
+## Manual review required
 
-- `studiolinkstandalone` → `studiolink`
+| token | primary | secondary | confidence | reason |
+|---|---|---|---|---|
+| `msty-handy` | utilities | productivity | 0.60 | A broad collection of offline native tools spanning PDFs, photos, audio/video and more fits the general utilities bucket. |
 
 ## New classifications
 
 | token | primary | secondary | confidence | reason |
 |---|---|---|---|---|
-| `raycast-agents` | developerTools | ai, productivity | 0.80 | A client app for AI coding agents, primarily aimed at developers using AI to code. |
+| `chatcut` | videoMedia | ai | 0.90 | ChatCut is an AI-powered video editor controlled via chat prompts, primarily a video editing tool. |
+| `msty-handy` | utilities | productivity | 0.60 | A broad collection of offline native tools spanning PDFs, photos, audio/video and more fits the general utilities bucket. |

@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedDate": "2026-12-18",
-  "totalCasks": 5110,
+  "generatedDate": "2026-12-19",
+  "totalCasks": 5112,
   "categories": {
     "developerTools": {
       "displayName": "Developer Tools",
@@ -3113,6 +3113,12 @@
     },
     "chatbox": {
       "primary": "productivity",
+      "secondary": [
+        "ai"
+      ]
+    },
+    "chatcut": {
+      "primary": "videoMedia",
       "secondary": [
         "ai"
       ]
@@ -12734,6 +12740,12 @@
       "primary": "productivity",
       "secondary": [
         "ai"
+      ]
+    },
+    "msty-handy": {
+      "primary": "utilities",
+      "secondary": [
+        "productivity"
       ]
     },
     "mstystudio": {
