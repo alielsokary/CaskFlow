@@ -54366,6 +54366,110 @@
       ],
       "extractionVersion": 5,
       "diagnostics": []
+    },
+    "tauon": {
+      "caskVersion": "15.2.0",
+      "sourceURL": "https://github.com/Taiko2k/Tauon/releases/download/v15.2.0/Tauon.dmg",
+      "artifactSHA256": "a7b49066eee0f7c6ad66f45f43d354609416fd4f5e065c68c108413ce4cf9192",
+      "apps": [
+        {
+          "bundleName": "Tauon.app",
+          "bundleIdentifier": "com.github.taiko2k.tauonmb"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "parallel-code": {
+      "caskVersion": "6.0.1",
+      "sourceURL": "https://github.com/johannesjo/parallel-code/releases/download/v6.0.1/Parallel-Code-6.0.1-universal.dmg",
+      "artifactSHA256": "9bf57b4bd8c9dc39ed27806c204e70271186f409c897c15c90a73edde65f0abb",
+      "apps": [
+        {
+          "bundleName": "Parallel Code.app",
+          "bundleIdentifier": "com.parallel-code.app"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "yab": {
+      "caskVersion": "0.63.0,202612181321",
+      "sourceURL": "https://8hauzhgbhxiipn9a.public.blob.vercel-storage.com/releases/yab-0.63.0-202612181321.zip",
+      "artifactSHA256": "a774a4676758761c9c6ebe28ecc2c66725bc586533630c09928bc831f70cfdb9",
+      "apps": [
+        {
+          "bundleName": "yab.app",
+          "bundleIdentifier": "dev.serafim.fast"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "darkline": {
+      "caskVersion": "1.2.0",
+      "sourceURL": "https://github.com/anomalyco/darkline/releases/download/v1.2.0/Darkline-1.2.0-macos-universal.dmg",
+      "artifactSHA256": "905dfffb43b1302283ade62bcca2f6177d515c366faac1de2778410c8f84484e",
+      "apps": [
+        {
+          "bundleName": "Darkline.app",
+          "bundleIdentifier": "anomaly.darkline"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "diffcode": {
+      "caskVersion": "0.39.0",
+      "sourceURL": "https://github.com/ihou/DiffCode/releases/download/v0.39.0/DiffCode.zip",
+      "artifactSHA256": "96e5e635c3e087198136e3b9faa4b07336d3264c593ed185ce10ea6333d6fde8",
+      "apps": [
+        {
+          "bundleName": "DiffCode.app",
+          "bundleIdentifier": "com.nanshanbei.DiffCode"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "mrbizarro-phosphene": {
+      "caskVersion": "5.1.0",
+      "sourceURL": "https://phosphene.video/app/Phosphene-5.1.0.dmg",
+      "artifactSHA256": "3df7c75d096b10523d6ac1499fc8231d6193080413a8a9b3a4f7b9bbeef7510e",
+      "apps": [
+        {
+          "bundleName": "Phosphene.app",
+          "bundleIdentifier": "app.phosphene.mac"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "drivecraft": {
+      "caskVersion": "0.29.0",
+      "sourceURL": "https://github.com/fballiano/drivecraft/releases/download/v0.29.0/DriveCraft-0.29.0-macos-arm64.zip",
+      "artifactSHA256": "a9c768ad16ea01299f9d94e0cb167835b27b9350e0fd7b56a43eaaa648b9b769",
+      "apps": [
+        {
+          "bundleName": "DriveCraft.app",
+          "bundleIdentifier": "io.github.fballiano.drivecraft"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "patchy": {
+      "caskVersion": "1.57",
+      "sourceURL": "https://github.com/SethRobinson/Patchy/releases/download/v1.57/PatchyMacOS.dmg",
+      "artifactSHA256": "00acc548c9cd27ea2de6740dd7a65f9a84f4abb5d11fe750e048f86ae4ce1522",
+      "apps": [
+        {
+          "bundleName": "Patchy.app",
+          "bundleIdentifier": "com.rtsoft.patchy"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     }
   }
 }
