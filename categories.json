@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedDate": "2026-12-19",
-  "totalCasks": 5113,
+  "generatedDate": "2026-12-20",
+  "totalCasks": 5121,
   "categories": {
     "developerTools": {
       "displayName": "Developer Tools",
@@ -4450,6 +4450,12 @@
         "utilities"
       ]
     },
+    "darkline": {
+      "primary": "productivity",
+      "secondary": [
+        "developerTools"
+      ]
+    },
     "darkmodebuddy": {
       "primary": "utilities",
       "secondary": []
@@ -4952,6 +4958,10 @@
       "primary": "productivity",
       "secondary": []
     },
+    "diffcode": {
+      "primary": "developerTools",
+      "secondary": []
+    },
     "diffmerge": {
       "primary": "developerTools",
       "secondary": [
@@ -5351,6 +5361,12 @@
     "dremel-slicer": {
       "primary": "designGraphics",
       "secondary": []
+    },
+    "drivecraft": {
+      "primary": "cloudStorage",
+      "secondary": [
+        "utilities"
+      ]
     },
     "drivedx": {
       "primary": "utilities",
@@ -12732,6 +12748,13 @@
       "primary": "developerTools",
       "secondary": []
     },
+    "mrbizarro-phosphene": {
+      "primary": "videoMedia",
+      "secondary": [
+        "ai",
+        "audioMusic"
+      ]
+    },
     "msgfiler": {
       "primary": "communication",
       "secondary": []
@@ -14783,6 +14806,12 @@
       "primary": "utilities",
       "secondary": []
     },
+    "parallel-code": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
     "parallels": {
       "primary": "developerTools",
       "secondary": []
@@ -14859,6 +14888,10 @@
     },
     "pastenow": {
       "primary": "productivity",
+      "secondary": []
+    },
+    "patchy": {
+      "primary": "designGraphics",
       "secondary": []
     },
     "path-finder": {
@@ -20029,6 +20062,10 @@
         "scienceEducation"
       ]
     },
+    "tauon": {
+      "primary": "audioMusic",
+      "secondary": []
+    },
     "tauritavern": {
       "primary": "productivity",
       "secondary": [
@@ -23196,6 +23233,12 @@
     "yaak": {
       "primary": "developerTools",
       "secondary": []
+    },
+    "yab": {
+      "primary": "browsers",
+      "secondary": [
+        "ai"
+      ]
     },
     "yacreader": {
       "primary": "productivity",
