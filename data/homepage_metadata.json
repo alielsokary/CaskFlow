@@ -6875,6 +6875,13 @@
     "og_desc": ""
   },
   {
+    "token": "darkline",
+    "homepage": "https://anoma.ly/darkline/",
+    "title": "Darkline: free, open source PDF viewer and editor",
+    "meta_desc": "A free, open source PDF viewer and editor for macOS, Windows, Linux and the web. Mark up, fill forms, sign, edit pages and OCR scans. Also a CLI and an MCP server for agents. No AI features.",
+    "og_desc": "A free, open source PDF viewer and editor for macOS, Windows, Linux and the web. Mark up, fill forms, sign, edit pages and OCR scans. Also a CLI and an MCP server for agents. No AI features."
+  },
+  {
     "token": "darkmodebuddy",
     "homepage": "https://github.com/insidegui/DarkModeBuddy",
     "title": "GitHub - insidegui/DarkModeBuddy: Switch your Mac's system theme based on the ambient light intensity. · GitHub",
@@ -7670,6 +7677,13 @@
     "og_desc": "Dictionaries app extends your Mac, by adding bidirectional translation, spellchecking and pronunciation capabilities for over 80 languages."
   },
   {
+    "token": "diffcode",
+    "homepage": "https://ihou.github.io/DiffCode/",
+    "title": "DiffCode - Free Git Diff Viewer & Git Client for Mac, Windows and Linux",
+    "meta_desc": "Free, lightweight Git diff viewer and Git client for Mac, Windows and Linux, about 5 MB. Review side-by-side diffs, commit just the lines you choose, see what AI agents changed.",
+    "og_desc": "An IDE-grade Git diff, without the IDE. A native app for Mac, Windows and Linux, about 5 MB to download, that shows every change and commits exactly the lines you mean."
+  },
+  {
     "token": "diffmerge",
     "homepage": "https://www.sourcegear.com/diffmerge/",
     "title": "SourceGear  |  DiffMerge",
@@ -8348,6 +8362,13 @@
     "title": "Dremel DigiLab 3D Slicer | 3PI Tech Solutions",
     "meta_desc": "Dremel DigiLab 3D printer slicer allows you to slice your CAD files securely without needing an internet connection. Download the software for MAC and Windows.",
     "og_desc": "Dremel DigiLab 3D printer slicer allows you to slice your CAD files securely without needing an internet connection. Download the software for MAC and Windows."
+  },
+  {
+    "token": "drivecraft",
+    "homepage": "https://drivecraft.fabrizioballiano.com/",
+    "title": "DriveCraft: replace the official apps of OneDrive, Google Drive, Dropbox, and more",
+    "meta_desc": "Replace the closed source apps of OneDrive, Google Drive, Dropbox, and more with one light, private, open source app. Built on rclone. For macOS, Windows, and Linux.",
+    "og_desc": "Replace the closed source apps of your cloud with one light, private, open source app. Built on rclone. For macOS, Windows, and Linux."
   },
   {
     "token": "drivedx",
@@ -37630,6 +37651,13 @@
     "og_desc": "MQTTX: A powerful, all-in-one MQTT 5.0 client toolbox for desktop, CLI and WebSocket, it makes developing and testing MQTT applications faster and easier."
   },
   {
+    "token": "mrbizarro-phosphene",
+    "homepage": "https://phosphene.video/",
+    "title": "Phosphene · Free AI video with sound, on your Mac. Offline.",
+    "meta_desc": "Phosphene is a free, open-source Mac app for making AI videos, pictures, speech and songs offline on your Mac. Your AI agents can use it too.",
+    "og_desc": "Phosphene is a free, open-source Mac app for making AI videos, pictures, speech and songs offline on your Mac. Your AI agents can use it too."
+  },
+  {
     "token": "msgfiler",
     "homepage": "https://msgfiler.com/",
     "title": "MsgFiler",
@@ -40780,6 +40808,13 @@
     "og_desc": "Boost Your Mac with Paragon File System Link. Read/write Microsoft NTFS files on your Mac for free."
   },
   {
+    "token": "parallel-code",
+    "homepage": "https://parallelcode.app/",
+    "title": "Parallel Code: Run Claude Code, Codex and More Side by Side",
+    "meta_desc": "The open-source workspace for parallel AI coding. Each agent gets its own git worktree - review the diffs, merge the wins, toss the rest.",
+    "og_desc": "The open-source workspace for parallel AI coding. Each agent gets its own git worktree - review the diffs, merge the wins, toss the rest."
+  },
+  {
     "token": "parallels",
     "homepage": "https://www.parallels.com/products/desktop/",
     "title": "Parallels Desktop for Mac: Run Windows 11 on Apple silicon",
@@ -40918,6 +40953,13 @@
     "title": "PasteNow - Clipboard manager for macOS & iOS",
     "meta_desc": "",
     "og_desc": ""
+  },
+  {
+    "token": "patchy",
+    "homepage": "https://github.com/SethRobinson/Patchy",
+    "title": "GitHub - SethRobinson/Patchy: Open-source image editor focused on PSD compatibility and workflows familiar to Adobe Photoshop users. · GitHub",
+    "meta_desc": "Open-source image editor focused on PSD compatibility and workflows familiar to Adobe Photoshop users. - SethRobinson/Patchy",
+    "og_desc": "Open-source image editor focused on PSD compatibility and workflows familiar to Adobe Photoshop users. - SethRobinson/Patchy"
   },
   {
     "token": "path-finder",
@@ -48972,6 +49014,13 @@
     "og_desc": ""
   },
   {
+    "token": "tauon",
+    "homepage": "https://tauonmusicbox.rocks/",
+    "title": "Tauon - Your music player from another galaxy",
+    "meta_desc": "A fast, playlist-first music player for the music you own. For Linux, Windows and macOS.",
+    "og_desc": "A fast, playlist-first music player for the music you own. For Linux, Windows and macOS."
+  },
+  {
     "token": "tauritavern",
     "homepage": "https://tauritavern.github.io/",
     "title": "TauriTavern",
@@ -53896,6 +53945,13 @@
     "title": "Linux",
     "meta_desc": "Yaak is a fast, secure, and offline API client with an agent-friendly CLI",
     "og_desc": "Yaak is a fast, secure, and offline API client with an agent-friendly CLI"
+  },
+  {
+    "token": "yab",
+    "homepage": "https://yetanotherbrowser.com/",
+    "title": "Yab, Yet Another Browser: a free Mac browser like Arc, with AI",
+    "meta_desc": "Everything you loved about Arc, now with AI. And faster. A browser for your Mac.",
+    "og_desc": "Everything you loved about Arc, now with AI. And faster. A browser for your Mac."
   },
   {
     "token": "yacreader",
