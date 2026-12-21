@@ -516,10 +516,6 @@
     "status": "no_icon",
     "reason": "no app/suite/pkg artifact"
   },
-  "betterleaks/tap/betterleaks@next": {
-    "status": "no_icon",
-    "reason": "no app/suite/pkg artifact"
-  },
   "bigwig-club/brew/font-operator-mono-lig": {
     "status": "no_icon",
     "reason": "no app/suite/pkg artifact"
@@ -727,10 +723,6 @@
     "reason": "no app/suite/pkg artifact"
   },
   "caligraltd/tap/artcraft-launcher-linux": {
-    "status": "no_icon",
-    "reason": "no app/suite/pkg artifact"
-  },
-  "caligraltd/tap/asdbctl": {
     "status": "no_icon",
     "reason": "no app/suite/pkg artifact"
   },
@@ -997,11 +989,6 @@
   "cvc5/cvc5/cvc5": {
     "status": "no_icon",
     "reason": "no app/suite/pkg artifact"
-  },
-  "cyberdeliaai/apps/scene-director": {
-    "status": "failed",
-    "reason": "download failed: curl: (56) The requested URL returned error: 404",
-    "attempts": 3
   },
   "dagger/tap/container-use": {
     "status": "no_icon",

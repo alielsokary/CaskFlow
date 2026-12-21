@@ -5069,7 +5069,6 @@
     "flameshot-org/flameshot/flameshot-org-flameshot": "f9a40bd8ba9817bbea272349d737a21d88636bae",
     "flewgg/tap/eps-quick-look": "ec1f63263fce075f1843bb9e937f8c5d10ed8bbe",
     "flewgg/tap/shear": "5787fab2612f933d1b057ffe2371204c651ffee8",
-    "flewgg/tap/splice": "e47016bb142f591cb6aa76586d3dab19a28a22cf",
     "flewgg/tap/unfold": "5453ebe8e0629f234db81e1b6e3957d80d85ed64",
     "frankea/whisky/whisky": "1ab00fc80d88f2231243e7f75a09f076f1cc5465",
     "frigadehq/tap/yap": "da02218fdf894de9187a152fdafdd0b0124fbb4d",
@@ -5498,7 +5497,6 @@
     "romankurnovskii/awesome-brew/orca": "a70d317f59574119510dcf68252e9167d80a411c",
     "romankurnovskii/awesome-brew/orca@rc": "a70d317f59574119510dcf68252e9167d80a411c",
     "romankurnovskii/awesome-brew/ostara": "779130f6a4de59c71e4f680540bbca04a60177f2",
-    "romankurnovskii/awesome-brew/pass-simple": "3ecfd9a50ff5628b7a9f549ff18ec88dc4582ebd",
     "romankurnovskii/awesome-brew/photos-desktop": "5bf56e2df1d834b983cf89700632848ddedac3de",
     "romankurnovskii/awesome-brew/picgo-arm": "3d9e8c5ef39e7bf4a5a35737da8e81a2b3e0542a",
     "romankurnovskii/awesome-brew/picgo-intel": "3d9e8c5ef39e7bf4a5a35737da8e81a2b3e0542a",
@@ -5532,7 +5530,6 @@
     "ruittenb/tap/spaceman": "a7e74d3abcf4841ee817e4047e7eda5baf452e96",
     "rvarunrathod/tap/hifidelity": "c5320eb4f85c0177e5824dd92dcefc0706b5874e",
     "saffsanity/sill/sill": "ce1c4f0364ac535ad4bcfc5c0252318efc117035",
-    "sane-apps/tap/sanebar": "b450415d0513eb0a77823f1673446e66e9cbb4d9",
     "sane-apps/tap/saneclick": "18e2b60e08cdc8824f4d9f1e9bd0a70b05c2af77",
     "sane-apps/tap/saneclip": "26f82cbe6270176a55c520a2e3979725e23c85f5",
     "sane-apps/tap/sanehosts": "7ccb6e35200a0058e924123abb2efd77c3f7be73",
@@ -5676,7 +5673,6 @@
     "zoispag/tap/omniroute-tray": "6fc0bd3c133e659a1e0b64157e0d106aad632895",
     "zqxwce/tap/vphone-cli-legacy": "098bc94d3b78753fca3052a1f49d47ce17255219",
     "zqxwce/tap/vphone-launchpad": "0131cf1aa133df4f4abeb87544022bde594d015e",
-    "zqxwce/tap/vphone-ws": "bc929728fc4a225e0be858401b4cf107242fb03f",
-    "zseven-w/openpencil/openpencil": "cfc229b9264783c9be238fb956745f34759587a4"
+    "zqxwce/tap/vphone-ws": "bc929728fc4a225e0be858401b4cf107242fb03f"
   }
 }
