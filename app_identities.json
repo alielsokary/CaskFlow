@@ -54470,6 +54470,130 @@
       ],
       "extractionVersion": 5,
       "diagnostics": []
+    },
+    "crossdesk": {
+      "caskVersion": "1.7.13,20261221,4",
+      "sourceURL": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.13-4-20261221/crossdesk-macos-arm64-v1.7.13-4-20261221.pkg",
+      "artifactSHA256": "e2c91e1a1c8b00e7a5b9cdcd383c995d00e05a15d798236c039082a1e7af1810",
+      "apps": [
+        {
+          "bundleName": "CrossDesk.app",
+          "bundleIdentifier": "cn.crossdesk.app",
+          "packageIdentifier": "cn.crossdesk.app",
+          "installedPath": "/Applications/CrossDesk.app"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": [
+        {
+          "artifact": "CrossDeskMicrophone.pkg/PackageInfo",
+          "reason": "no application payload under /Applications"
+        }
+      ]
+    },
+    "easyeda-pro": {
+      "caskVersion": "4.1.128",
+      "sourceURL": "https://image.easyeda.com/files/easyeda-pro-mac-arm64-4.1.128.zip",
+      "artifactSHA256": "b3103de9242227bfe038d2bacdfda02441b8733cc8f7bd4f837217bf49e4c235",
+      "apps": [
+        {
+          "bundleName": "EasyEDA-Pro.app",
+          "bundleIdentifier": "com.easyeda.pro"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "dbcode": {
+      "caskVersion": "1.41.0",
+      "sourceURL": "https://github.com/dbcodeio/public/releases/download/v1.41.0/DBCode-1.41.0-arm64.dmg",
+      "artifactSHA256": "29fd6bbe5140e42fa3c02263a6e751bbec04d52f4d4608c7d2167074615314c8",
+      "apps": [
+        {
+          "bundleName": "DBCode.app",
+          "bundleIdentifier": "io.dbcode.desktop"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "crypt": {
+      "caskVersion": "0.2.3,c07a139967f217c4b5cf35e2eb9445a26166bf1dd0d5c9f1d1f53f3313d827f9",
+      "sourceURL": "https://anoma.ly/release/crypt/files/c07a139967f217c4b5cf35e2eb9445a26166bf1dd0d5c9f1d1f53f3313d827f9/Crypt-macos-arm64.dmg",
+      "artifactSHA256": "c07a139967f217c4b5cf35e2eb9445a26166bf1dd0d5c9f1d1f53f3313d827f9",
+      "apps": [
+        {
+          "bundleName": "Crypt.app",
+          "bundleIdentifier": "ly.anoma.inbox"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "myagents": {
+      "caskVersion": "0.6.3",
+      "sourceURL": "https://github.com/hAcKlyc/MyAgents/releases/download/v0.6.3/MyAgents_0.6.3_aarch64.dmg",
+      "artifactSHA256": "43d3087896de5af5ae20006af3ee5a9dfe67c0f447be28ab0314d736c21d94c3",
+      "apps": [
+        {
+          "bundleName": "MyAgents.app",
+          "bundleIdentifier": "com.myagents.app"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "stencil-tern": {
+      "caskVersion": "1.0.1,20261220-234644-5803524",
+      "sourceURL": "https://build.stencil.so/d/tern/20261220-234644-5803524/Tern-1.0.1-macos-arm64.zip",
+      "artifactSHA256": "ce92d920a8ad2b68d91c1faa231eeb805fcf8d3c50da1dfa2988269df9cca463",
+      "apps": [
+        {
+          "bundleName": "Tern.app",
+          "bundleIdentifier": "so.stencil.tern"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "fenn": {
+      "caskVersion": "1.4.1",
+      "sourceURL": "https://releases.usefenn.com/Fenn-1.4.1-arm64.dmg",
+      "artifactSHA256": "f7061239a3768192af826dac502e517bf8e254d8e3d8c9e1f6708c8ac2d211d3",
+      "apps": [
+        {
+          "bundleName": "Fenn.app",
+          "bundleIdentifier": "com.fenn.app"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "op-studio": {
+      "caskVersion": "0.10.0",
+      "sourceURL": "https://github.com/ZSeven-W/op-studio/releases/download/v0.10.0/OpenPencil-0.10.0-arm64-mac.dmg",
+      "artifactSHA256": "fb50c8159aa9360c0d53dcae2a31d827adc3a90d8bc1eff575f195659f0f896f",
+      "apps": [
+        {
+          "bundleName": "OP Studio.app",
+          "bundleIdentifier": "com.zseven-w.openpencil"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "atomic-chat": {
+      "caskVersion": "2.7.3",
+      "sourceURL": "https://github.com/AtomicBot-ai/Atomic-Chat/releases/download/v2.7.3/Atomic.Chat_2.7.3_universal.dmg",
+      "artifactSHA256": "92197947c2152a326a0a447de145774234c52ea5db8807042a232664c7f6ec20",
+      "apps": [
+        {
+          "bundleName": "Atomic Chat.app",
+          "bundleIdentifier": "chat.atomic.app"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     }
   }
 }
