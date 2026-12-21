@@ -2117,6 +2117,13 @@
     "og_desc": "用户可通过自然语言在终端中让 AI 自主完成代码编辑、命令执行和工作验证等开发任务。该项目支持多步骤执行、动态预算控制、循环检测，内置文件操作、代码分析等工具，兼容多种 OpenAI 兼容 API 及本地模型。"
   },
   {
+    "token": "atomic-chat",
+    "homepage": "https://atomic.chat/",
+    "title": "Copied",
+    "meta_desc": "Run Gemma, Qwen, DeepSeek and 1,000+ AI models locally on your device. Fully private and offline. No cloud, no account, no rate limits. Free & open-source.",
+    "og_desc": "Run Gemma, Qwen, DeepSeek and 1,000+ AI models locally on your device. Fully private and offline. No cloud, no account, no rate limits. Free & open-source."
+  },
+  {
     "token": "atomic-wallet",
     "homepage": "https://atomicwallet.io/",
     "title": "Atomic: Best Crypto Wallet",
@@ -6615,6 +6622,13 @@
     "og_desc": "The wildest racing game since man invented the wheel!"
   },
   {
+    "token": "crossdesk",
+    "homepage": "https://www.crossdesk.cn/",
+    "title": "CrossDesk - 免费开源的跨平台远程桌面",
+    "meta_desc": "CrossDesk 是免费开源的跨平台远程桌面软件，支持电脑、手机与浏览器访问，提供多设备管理、自托管部署，并可通过 MCP 用自然语言安排 AI 远程操作。",
+    "og_desc": "CrossDesk 是免费开源的跨平台远程桌面软件，支持电脑、手机与浏览器访问，提供多设备管理、自托管部署，并可通过 MCP 用自然语言安排 AI 远程操作。"
+  },
+  {
     "token": "crossover",
     "homepage": "https://www.codeweavers.com/products/crossover-mac/",
     "title": "Run Microsoft Windows software on Mac and Linux | CodeWeavers",
@@ -6641,6 +6655,13 @@
     "title": "CrushFTP - Enterprise Grade File Transfer for Everyone",
     "meta_desc": "",
     "og_desc": ""
+  },
+  {
+    "token": "crypt",
+    "homepage": "https://anoma.ly/crypt/",
+    "title": "Crypt: your mail, on your machines",
+    "meta_desc": "Crypt is a mail app for Gmail and IMAP that keeps your mail on your own computer. The desktop app, a browser and your phone read it from there.",
+    "og_desc": "A mail app that keeps your Gmail and IMAP mail on your own computer. Your desktop, browser and phone read it from there. No Crypt account."
   },
   {
     "token": "crypto-native-app-ng",
@@ -7065,6 +7086,13 @@
     "title": "DB Pro - Modern Database Management",
     "meta_desc": "Query, explore, and manage your databases with a powerful yet intuitive interface. Built for developers who demand speed, reliability, and elegant workflows to export.",
     "og_desc": "Query, explore, and manage PostgreSQL, MySQL, SQLite, and more with a powerful desktop app, collaborative web workspaces, and built-in AI chat."
+  },
+  {
+    "token": "dbcode",
+    "homepage": "https://dbcode.io/",
+    "title": "DBCode: a database client for 100+ databases, on the desktop, in VS Code or with your agents",
+    "meta_desc": "DBCode is one database client for 100+ databases. Use it as a desktop app, in VS Code, or with your agents through its CLI and MCP server.",
+    "og_desc": "DBCode is one database client for 100+ databases. Use it as a desktop app, in VS Code, or with your agents through its CLI and MCP server."
   },
   {
     "token": "dbeaver-community",
@@ -8738,6 +8766,13 @@
     "og_desc": ""
   },
   {
+    "token": "easyeda-pro",
+    "homepage": "https://pro.easyeda.com/",
+    "title": "svg-double-arrow",
+    "meta_desc": "EasyEDA - Free browser-based circuit board design software",
+    "og_desc": ""
+  },
+  {
     "token": "easyfind",
     "homepage": "https://www.devontechnologies.com/apps/freeware",
     "title": "DEVONtechnologies | Needful Things",
@@ -10025,6 +10060,13 @@
     "title": "Fellow.ai | AI Meeting Assistant and Notetaker",
     "meta_desc": "Let AI take your meeting notes. Fellow's Meeting note taker transcribes, summarizes, and gathers insights with human-level accuracy. Start for free!",
     "og_desc": "Let AI take your meeting notes. Fellow's Meeting note taker transcribes, summarizes, and gathers insights with human-level accuracy. Start for free!"
+  },
+  {
+    "token": "fenn",
+    "homepage": "https://www.usefenn.com/",
+    "title": "Fenn - Private AI File Search for Mac",
+    "meta_desc": "Find a phrase in a scanned PDF, text in a screenshot or the exact moment someone said something in a recording. Search privately on your Mac with Fenn.",
+    "og_desc": "Find a phrase in a scanned PDF, text in a screenshot or the exact moment someone said something in a recording. Search privately on your Mac with Fenn."
   },
   {
     "token": "ferdium",
@@ -37990,6 +38032,13 @@
     "og_desc": "Get drivers, software, manual and other product support for your Canon Product."
   },
   {
+    "token": "myagents",
+    "homepage": "https://myagents.io/",
+    "title": "MyAgents - 开源 Agent 工作台与任务网络",
+    "meta_desc": "轻量开源（Apache-2.0）桌面 AI Agent 助理工作台与自主任务网络。支持 macOS 与 Windows，统一使用 Claude Code、Codex、Antigravity CLI 与 DeepSeek Harness，切换运行环境可一键接续上下文；提供本地条件脚本零 Token 空转监测、微信/飞书/钉钉/Telegram 统一主对话与 AgentNet 多设备组网。",
+    "og_desc": "轻量开源（Apache-2.0）桌面 AI Agent 助理工作台与自主任务网络。支持 macOS 与 Windows，统一使用 Claude Code、Codex、Antigravity CLI 与 DeepSeek Harness，切换运行环境可一键接续上下文；提供本地条件脚本零 Token 空转监测、微信/飞书/钉钉/Telegram 统一主对话与 AgentNet 多设备组网。"
+  },
+  {
     "token": "mycard",
     "homepage": "https://mycard.moe/",
     "title": "MyCard - 萌卡",
@@ -39503,6 +39552,13 @@
     "title": "Titanium Software | Operating System Utilities for Mac - OnyX",
     "meta_desc": "OnyX is a multifunction utility that you can use to verify the startup disk and the structure of its system files, perform cleaning and computer maintenance tasks, uninstall applications, configure some hidden parameters of many Apple applications, and more.",
     "og_desc": ""
+  },
+  {
+    "token": "op-studio",
+    "homepage": "https://op.zseven.tech/",
+    "title": "OpenPencil - From Prompt to Editable Product UI",
+    "meta_desc": "Generate complete, multi-screen product interfaces on a live canvas. Refine every layer with AI, collaborate through agent teams and MCP, then export an editable design or code.",
+    "og_desc": "Generate complete, multi-screen interfaces on a live canvas, refine every layer with AI, and export an editable design or code."
   },
   {
     "token": "opal-app",
@@ -47839,6 +47895,13 @@
     "title": "Stellarium Astronomy Software",
     "meta_desc": "Stellarium is a planetarium software that shows exactly what you see when you look up at the stars. It's easy to use, and free.",
     "og_desc": ""
+  },
+  {
+    "token": "stencil-tern",
+    "homepage": "https://stencil.so/tern",
+    "title": "Tern · Stencil",
+    "meta_desc": "Tern is an open-source native terminal from Stencil whose sessions outlive the window: shells, omp and browser panes keep running in a daemon, shared live across the Mac, iOS and a WebGPU browser tab, with git, SQLite, Jupyter, kanban, task-manager and screen-sharing blocks beside them.",
+    "og_desc": "Tern is an open-source native terminal from Stencil whose sessions outlive the window: shells, omp and browser panes keep running in a daemon, shared live across the Mac, iOS and a WebGPU browser tab, with git, SQLite, Jupyter, kanban, task-manager and screen-sharing blocks beside them."
   },
   {
     "token": "stillcolor",
