@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedDate": "2026-12-20",
-  "totalCasks": 5121,
+  "generatedDate": "2026-12-21",
+  "totalCasks": 5130,
   "categories": {
     "developerTools": {
       "displayName": "Developer Tools",
@@ -1378,6 +1378,12 @@
     },
     "atomcode": {
       "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
+    "atomic-chat": {
+      "primary": "productivity",
       "secondary": [
         "ai"
       ]
@@ -4282,6 +4288,12 @@
       "primary": "games",
       "secondary": []
     },
+    "crossdesk": {
+      "primary": "utilities",
+      "secondary": [
+        "ai"
+      ]
+    },
     "crossover": {
       "primary": "utilities",
       "secondary": []
@@ -4299,6 +4311,12 @@
     "crushftp": {
       "primary": "developerTools",
       "secondary": []
+    },
+    "crypt": {
+      "primary": "communication",
+      "secondary": [
+        "securityPrivacy"
+      ]
     },
     "crypto-native-app-ng": {
       "primary": "securityPrivacy",
@@ -4560,6 +4578,12 @@
       "secondary": []
     },
     "db-pro": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
+    "dbcode": {
       "primary": "developerTools",
       "secondary": [
         "ai"
@@ -5602,6 +5626,12 @@
         "developerTools"
       ]
     },
+    "easyeda-pro": {
+      "primary": "designGraphics",
+      "secondary": [
+        "developerTools"
+      ]
+    },
     "easyfind": {
       "primary": "utilities",
       "secondary": []
@@ -6394,6 +6424,12 @@
     "fender-universal-control": {
       "primary": "audioMusic",
       "secondary": []
+    },
+    "fenn": {
+      "primary": "utilities",
+      "secondary": [
+        "ai"
+      ]
     },
     "ferdium": {
       "primary": "communication",
@@ -12970,6 +13006,13 @@
       "primary": "designGraphics",
       "secondary": []
     },
+    "myagents": {
+      "primary": "productivity",
+      "secondary": [
+        "ai",
+        "developerTools"
+      ]
+    },
     "mycard": {
       "primary": "games",
       "secondary": []
@@ -13954,6 +13997,12 @@
     "onyx": {
       "primary": "utilities",
       "secondary": []
+    },
+    "op-studio": {
+      "primary": "designGraphics",
+      "secondary": [
+        "ai"
+      ]
     },
     "opal-app": {
       "primary": "utilities",
@@ -19304,6 +19353,12 @@
     "stellarium": {
       "primary": "scienceEducation",
       "secondary": []
+    },
+    "stencil-tern": {
+      "primary": "developerTools",
+      "secondary": [
+        "utilities"
+      ]
     },
     "stillcolor": {
       "primary": "designGraphics",
