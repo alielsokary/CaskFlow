@@ -54594,6 +54594,97 @@
       ],
       "extractionVersion": 5,
       "diagnostics": []
+    },
+    "mcpsafari": {
+      "caskVersion": "0.7.0",
+      "sourceURL": "https://github.com/Epistates/MCPSafari/releases/download/v0.7.0/MCPSafari-Extension-arm64.tar.gz",
+      "artifactSHA256": "c7d7f5d1a0553b6be43ba714e9802e4db73da966a7dd822602b8256614f815aa",
+      "apps": [
+        {
+          "bundleName": "MCPSafari.app",
+          "bundleIdentifier": "com.epistates.MCPSafari"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "magnitude": {
+      "caskVersion": "0.3.49",
+      "sourceURL": "https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev%2Fcli%400.3.49/magnitude-desktop-darwin-arm64.dmg",
+      "artifactSHA256": "fe42f1237e2e05972f90c24f7433456d10747cfe92c59532bd01f462130e6f0e",
+      "apps": [
+        {
+          "bundleName": "Magnitude.app",
+          "bundleIdentifier": "dev.magnitude.desktop"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "gp-connect": {
+      "caskVersion": "3.8.0",
+      "sourceURL": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.8.0/GPConnect_3.8.0_arm64.dmg",
+      "artifactSHA256": "353639edea882482563c045d1f7cfcec8cf17394d523053e0d0ab62fbb4b14b4",
+      "apps": [
+        {
+          "bundleName": "GP Connect.app",
+          "bundleIdentifier": "com.yuezk.gpgui"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "hermes-conduit": {
+      "caskVersion": "1.2.3",
+      "sourceURL": "https://github.com/kaishi00/hermes-conduit-desktop/releases/download/v1.2.3/Conduit-mac.dmg",
+      "artifactSHA256": "215561036ef589df91ed79a5d74ecb1046391e18aaef338216b497408cd9b2ab",
+      "apps": [
+        {
+          "bundleName": "Conduit.app",
+          "bundleIdentifier": "dev.conduit.desktop"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "betterwispr": {
+      "caskVersion": "0.1.6",
+      "sourceURL": "https://github.com/opennookorg/betterwispr/releases/download/v0.1.6/BetterWispr-arm64.dmg",
+      "artifactSHA256": "b624f5e0094695d25213678e9014463adae8018502ea3b6177bf6b41c3130e9f",
+      "apps": [
+        {
+          "bundleName": "BetterWispr.app",
+          "bundleIdentifier": "org.betterwispr.app"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "pi-roam": {
+      "caskVersion": "1.10.0,202612211633",
+      "sourceURL": "https://dl.earendil.com/pi-roam-mac/stable/files/Pi-Roam-202612211633.dmg",
+      "artifactSHA256": "0a319881e03134740034c5c11c29ec1cf753dfe3211936a5fa3044a2031c2bdc",
+      "apps": [
+        {
+          "bundleName": "Pi Roam.app",
+          "bundleIdentifier": "com.earendil.pi-roam"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "removemacai": {
+      "caskVersion": "1.5.0",
+      "sourceURL": "https://github.com/omlahore/RemoveMacAI/releases/download/v1.5.0/RemoveMacAI.zip",
+      "artifactSHA256": "5101d31511ffbc97dc67b04c019f85fc650d30eff869407bf662f13d6266dd93",
+      "apps": [
+        {
+          "bundleName": "RemoveMacAI.app",
+          "bundleIdentifier": "io.github.omlahore.removemacai.app"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     }
   }
 }
