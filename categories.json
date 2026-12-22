@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedDate": "2026-12-21",
-  "totalCasks": 5130,
+  "generatedDate": "2026-12-22",
+  "totalCasks": 5138,
   "categories": {
     "developerTools": {
       "displayName": "Developer Tools",
@@ -1994,6 +1994,12 @@
     "bettertouchtool": {
       "primary": "utilities",
       "secondary": []
+    },
+    "betterwispr": {
+      "primary": "productivity",
+      "secondary": [
+        "ai"
+      ]
     },
     "betterzip": {
       "primary": "utilities",
@@ -5320,6 +5326,12 @@
       "primary": "productivity",
       "secondary": []
     },
+    "doubao-cli": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
     "doubaoime": {
       "primary": "utilities",
       "secondary": [
@@ -7894,6 +7906,10 @@
         "games"
       ]
     },
+    "gp-connect": {
+      "primary": "securityPrivacy",
+      "secondary": []
+    },
     "gpg-suite": {
       "primary": "securityPrivacy",
       "secondary": []
@@ -8356,6 +8372,12 @@
     },
     "herdr-app": {
       "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
+    "hermes-conduit": {
+      "primary": "communication",
       "secondary": [
         "ai"
       ]
@@ -11487,6 +11509,12 @@
       "primary": "utilities",
       "secondary": []
     },
+    "magnitude": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
     "magpie": {
       "primary": "developerTools",
       "secondary": [
@@ -11781,6 +11809,12 @@
       "secondary": []
     },
     "mcplinker": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
+    "mcpsafari": {
       "primary": "developerTools",
       "secondary": [
         "ai"
@@ -15203,6 +15237,13 @@
       "primary": "scienceEducation",
       "secondary": []
     },
+    "pi-roam": {
+      "primary": "productivity",
+      "secondary": [
+        "ai",
+        "developerTools"
+      ]
+    },
     "pia": {
       "primary": "securityPrivacy",
       "secondary": []
@@ -17009,6 +17050,12 @@
     "removebg": {
       "primary": "designGraphics",
       "secondary": []
+    },
+    "removemacai": {
+      "primary": "utilities",
+      "secondary": [
+        "securityPrivacy"
+      ]
     },
     "renameclick": {
       "primary": "utilities",

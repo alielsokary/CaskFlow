@@ -1,11 +1,11 @@
 # Daily classification update
 
-Generated 2026-12-21
+Generated 2026-12-22
 
 ## Summary
 
-- 9 new casks classified
-- 1 classifications require manual review (confidence below 0.75)
+- 8 new casks classified
+- 2 classifications require manual review (confidence below 0.75)
 - 0 new casks **skipped** (LLM/validation failures, will retry tomorrow)
 - 0 casks renamed in Homebrew (classification migrated, no LLM call)
 
@@ -13,18 +13,18 @@ Generated 2026-12-21
 
 | token | primary | secondary | confidence | reason |
 |---|---|---|---|---|
-| `fenn` | utilities | ai | 0.70 | Fenn is a file search/management tool for Mac that uses AI for private semantic search across documents and media. |
+| `hermes-conduit` | communication | ai | 0.70 | Desktop client for chats, bots, group chats and voice with an AI agent, resembling a messaging/communication app with AI features. |
+| `pi-roam` | productivity | ai, developerTools | 0.55 | A shared AI-agent workspace for building software, blending productivity collaboration with developer tooling and AI traits. |
 
 ## New classifications
 
 | token | primary | secondary | confidence | reason |
 |---|---|---|---|---|
-| `atomic-chat` | productivity | ai | 0.85 | A local LLM chat client falls under productivity AI assistants with the ai trait. |
-| `crossdesk` | utilities | ai | 0.85 | CrossDesk is a cross-platform remote desktop tool with optional AI-driven natural language control via MCP. |
-| `crypt` | communication | securityPrivacy | 0.85 | Crypt is an email client, with a privacy-focused local-storage design. |
-| `dbcode` | developerTools | ai | 0.90 | DBCode is a database client/IDE tool for developers, with agent/MCP AI integration as a secondary trait. |
-| `easyeda-pro` | designGraphics | developerTools | 0.75 | EasyEDA Pro is a PCB/schematic design tool, blending electronic design (CAD-like graphics) with developer/engineering tooling.. |
-| `fenn` | utilities | ai | 0.70 | Fenn is a file search/management tool for Mac that uses AI for private semantic search across documents and media. |
-| `myagents` | productivity | ai, developerTools | 0.80 | AI agent workbench for task automation and coding assistants, fitting productivity with strong AI and developer tooling traits. |
-| `op-studio` | designGraphics | ai | 0.80 | Vector design and UI prototyping tool with AI-powered generation and editing features. |
-| `stencil-tern` | developerTools | utilities | 0.90 | Tern is a native terminal emulator with developer-focused panes (git, SQLite, Jupyter), fitting developer tools. |
+| `betterwispr` | productivity | ai | 0.80 | Voice dictation tool using local speech models to produce text and meeting notes, which is a productivity utility with AI-powered transcription. |
+| `doubao-cli` | developerTools | ai | 0.85 | A command-line AI assistant tool for code analysis and automation tasks, fitting developer tools with an AI trait. |
+| `gp-connect` | securityPrivacy | - | 0.95 | GP Connect is an unofficial GlobalProtect VPN client, fitting security/privacy tools. |
+| `hermes-conduit` | communication | ai | 0.70 | Desktop client for chats, bots, group chats and voice with an AI agent, resembling a messaging/communication app with AI features. |
+| `magnitude` | developerTools | ai | 0.75 | An open-source AI inference engine for running models locally is a developer-focused tool with an AI trait. |
+| `mcpsafari` | developerTools | ai | 0.75 | A native MCP server enabling AI agents to automate Safari, aimed at developers integrating AI tooling. |
+| `pi-roam` | productivity | ai, developerTools | 0.55 | A shared AI-agent workspace for building software, blending productivity collaboration with developer tooling and AI traits. |
+| `removemacai` | utilities | securityPrivacy | 0.80 | A system utility that disables Apple Intelligence features and tweaks privacy-related settings on macOS. |
