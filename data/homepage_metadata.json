@@ -3076,6 +3076,13 @@
     "og_desc": ""
   },
   {
+    "token": "betterwispr",
+    "homepage": "https://betterwispr.com/",
+    "title": "BetterWispr: local dictation for macOS",
+    "meta_desc": "Hold a shortcut, speak, and BetterWispr types clean text into any Mac app. Local speech models, a style for each app, meeting notes and insights. Free and open source, with no account required.",
+    "og_desc": "Hold a shortcut, speak, and BetterWispr types clean text into any Mac app. Local speech models, a style for each app, meeting notes and insights. Free and open source, with no account required."
+  },
+  {
     "token": "betterzip",
     "homepage": "https://macitbetter.com/",
     "title": "BetterZip 5 - MacItBetter",
@@ -8286,6 +8293,13 @@
     "homepage": "https://www.doubao.com/chat/",
     "title": "",
     "meta_desc": "",
+    "og_desc": ""
+  },
+  {
+    "token": "doubao-cli",
+    "homepage": "https://www.doubao.com/work/docs/zh-cn/doubao-cli",
+    "title": "豆包 CLI - 终端 AI 助手与快速上手指南",
+    "meta_desc": "豆包 CLI 是一款命令行工具，既可以在电脑终端中直接使用，也可以由 Agent 调用，让你使用豆包的能力完成代码分析、文件处理和自动化任务等工作。了解 npm 与 Agent 安装方式、登录流程及应用场景，快速开始第一个任务。",
     "og_desc": ""
   },
   {
@@ -30142,6 +30156,13 @@
     "og_desc": ""
   },
   {
+    "token": "gp-connect",
+    "homepage": "https://gpgui.com/",
+    "title": "GP Connect - Connect with confidence",
+    "meta_desc": "Connect to your GlobalProtect VPN on Windows, macOS, Linux, FreeBSD, and OpenBSD. Try GP Connect free for seven days.",
+    "og_desc": ""
+  },
+  {
     "token": "gpg-suite",
     "homepage": "https://gpgtools.org/",
     "title": "GPG Suite",
@@ -30823,6 +30844,13 @@
     "title": "Herdr: made for your agents, remade by them",
     "meta_desc": "Herdr is a native app for running coding agents. Your agent can change any part of it, from the sidebar to whole new panels. Close it and your agents keep working.",
     "og_desc": "Herdr is a native app for running coding agents. Your agent can change any part of it, from the sidebar to whole new panels. Close it and your agents keep working."
+  },
+  {
+    "token": "hermes-conduit",
+    "homepage": "https://hermesconduit.app/desktop/",
+    "title": "Hermes Agent for Mac, Windows and Linux: Conduit for desktop | Hermes Conduit",
+    "meta_desc": "Download Conduit for Mac, Windows and Linux: a free, open-source desktop app for Hermes Agent, with chats, bots, group chats, Quick Ask, voice and Conduit Studio.",
+    "og_desc": "Download Conduit for Mac, Windows and Linux: a free, open-source desktop app for Hermes Agent, with chats, bots, group chats, Quick Ask, voice and Conduit Studio."
   },
   {
     "token": "hermes-desktop",
@@ -35635,6 +35663,13 @@
     "og_desc": "Automatically close unused apps on your Mac for better focus and efficiency."
   },
   {
+    "token": "magnitude",
+    "homepage": "https://magnitude.dev/",
+    "title": "Run powerful open models on the hardware you already own | Magnitude",
+    "meta_desc": "Magnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs.",
+    "og_desc": "Magnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs."
+  },
+  {
     "token": "magpie",
     "homepage": "https://usemagpie.ai/",
     "title": "magpie",
@@ -36081,6 +36116,13 @@
     "title": "GitHub - milisp/mcp-linker: mcp store manager, add & syncs MCP server configurations across clients like Claude code, Cursor💡mcphub · GitHub",
     "meta_desc": "mcp store manager, add & syncs MCP server configurations across clients like Claude code, Cursor💡mcphub - milisp/mcp-linker",
     "og_desc": "mcp store manager, add & syncs MCP server configurations across clients like Claude code, Cursor💡mcphub - milisp/mcp-linker"
+  },
+  {
+    "token": "mcpsafari",
+    "homepage": "https://github.com/Epistates/MCPSafari",
+    "title": "GitHub - Epistates/MCPSafari: MCPSafari: Native Safari MCP Server for AI Agents · GitHub",
+    "meta_desc": "MCPSafari: Native Safari MCP Server for AI Agents. Contribute to Epistates/MCPSafari development by creating an account on GitHub.",
+    "og_desc": "MCPSafari: Native Safari MCP Server for AI Agents. Contribute to Epistates/MCPSafari development by creating an account on GitHub."
   },
   {
     "token": "mcreator",
@@ -41420,6 +41462,13 @@
     "og_desc": ""
   },
   {
+    "token": "pi-roam",
+    "homepage": "https://pi.dev/roam",
+    "title": "Pi Roam: craft anything, with anyone, anywhere",
+    "meta_desc": "Pi Roam is a shared space to craft software around the way you work, live and play, on your laptop, your phone or any device with a browser.",
+    "og_desc": "Pi Roam is a shared space to craft software around the way you work, live and play, on your laptop, your phone or any device with a browser."
+  },
+  {
     "token": "pia",
     "homepage": "https://github.com/LINCnil/pia",
     "title": "GitHub - LINCnil/pia: Version web front office de l'application PIA à déployer sur un serveur afin d'en donner l'accès via un navigateur web | Front office of the PIA application to be deployed on a server in order to access it through a web browser. · GitHub",
@@ -44208,6 +44257,13 @@
     "title": "Remove Background from Image for Free - remove.bg",
     "meta_desc": "Remove image backgrounds automatically in 5 seconds with just one click. Don't spend hours manually picking pixels. Upload your photo now & see the magic.",
     "og_desc": "Remove image backgrounds automatically in 5 seconds with just one click. Don't spend hours manually picking pixels. Upload your photo now & see the magic."
+  },
+  {
+    "token": "removemacai",
+    "homepage": "https://github.com/omlahore/RemoveMacAI",
+    "title": "GitHub - omlahore/RemoveMacAI: Turn off Apple Intelligence and delete its models on your Mac. Optional tweaks for analytics, ads and pop-ups. A native app and CLI, and every change can be undone. · GitHub",
+    "meta_desc": "Turn off Apple Intelligence and delete its models on your Mac. Optional tweaks for analytics, ads and pop-ups. A native app and CLI, and every change can be undone. - omlahore/RemoveMacAI",
+    "og_desc": "Turn off Apple Intelligence and delete its models on your Mac. Optional tweaks for analytics, ads and pop-ups. A native app and CLI, and every change can be undone. - omlahore/RemoveMacAI"
   },
   {
     "token": "renameclick",
