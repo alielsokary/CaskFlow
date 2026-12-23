@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedDate": "2026-12-20",
-  "totalCasks": 5121,
+  "generatedDate": "2026-12-22",
+  "totalCasks": 5138,
   "categories": {
     "developerTools": {
       "displayName": "Developer Tools",
@@ -1382,6 +1382,12 @@
         "ai"
       ]
     },
+    "atomic-chat": {
+      "primary": "productivity",
+      "secondary": [
+        "ai"
+      ]
+    },
     "atomic-wallet": {
       "primary": "financeCrypto",
       "secondary": []
@@ -1988,6 +1994,12 @@
     "bettertouchtool": {
       "primary": "utilities",
       "secondary": []
+    },
+    "betterwispr": {
+      "primary": "productivity",
+      "secondary": [
+        "ai"
+      ]
     },
     "betterzip": {
       "primary": "utilities",
@@ -4282,6 +4294,12 @@
       "primary": "games",
       "secondary": []
     },
+    "crossdesk": {
+      "primary": "utilities",
+      "secondary": [
+        "ai"
+      ]
+    },
     "crossover": {
       "primary": "utilities",
       "secondary": []
@@ -4299,6 +4317,12 @@
     "crushftp": {
       "primary": "developerTools",
       "secondary": []
+    },
+    "crypt": {
+      "primary": "communication",
+      "secondary": [
+        "securityPrivacy"
+      ]
     },
     "crypto-native-app-ng": {
       "primary": "securityPrivacy",
@@ -4560,6 +4584,12 @@
       "secondary": []
     },
     "db-pro": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
+    "dbcode": {
       "primary": "developerTools",
       "secondary": [
         "ai"
@@ -5296,6 +5326,12 @@
       "primary": "productivity",
       "secondary": []
     },
+    "doubao-cli": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
     "doubaoime": {
       "primary": "utilities",
       "secondary": [
@@ -5597,6 +5633,12 @@
       "secondary": []
     },
     "easyeda": {
+      "primary": "designGraphics",
+      "secondary": [
+        "developerTools"
+      ]
+    },
+    "easyeda-pro": {
       "primary": "designGraphics",
       "secondary": [
         "developerTools"
@@ -6394,6 +6436,12 @@
     "fender-universal-control": {
       "primary": "audioMusic",
       "secondary": []
+    },
+    "fenn": {
+      "primary": "utilities",
+      "secondary": [
+        "ai"
+      ]
     },
     "ferdium": {
       "primary": "communication",
@@ -7858,6 +7906,10 @@
         "games"
       ]
     },
+    "gp-connect": {
+      "primary": "securityPrivacy",
+      "secondary": []
+    },
     "gpg-suite": {
       "primary": "securityPrivacy",
       "secondary": []
@@ -8320,6 +8372,12 @@
     },
     "herdr-app": {
       "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
+    "hermes-conduit": {
+      "primary": "communication",
       "secondary": [
         "ai"
       ]
@@ -11451,6 +11509,12 @@
       "primary": "utilities",
       "secondary": []
     },
+    "magnitude": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
     "magpie": {
       "primary": "developerTools",
       "secondary": [
@@ -11745,6 +11809,12 @@
       "secondary": []
     },
     "mcplinker": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
+    "mcpsafari": {
       "primary": "developerTools",
       "secondary": [
         "ai"
@@ -12970,6 +13040,13 @@
       "primary": "designGraphics",
       "secondary": []
     },
+    "myagents": {
+      "primary": "productivity",
+      "secondary": [
+        "ai",
+        "developerTools"
+      ]
+    },
     "mycard": {
       "primary": "games",
       "secondary": []
@@ -13954,6 +14031,12 @@
     "onyx": {
       "primary": "utilities",
       "secondary": []
+    },
+    "op-studio": {
+      "primary": "designGraphics",
+      "secondary": [
+        "ai"
+      ]
     },
     "opal-app": {
       "primary": "utilities",
@@ -15153,6 +15236,13 @@
     "physics-101": {
       "primary": "scienceEducation",
       "secondary": []
+    },
+    "pi-roam": {
+      "primary": "productivity",
+      "secondary": [
+        "ai",
+        "developerTools"
+      ]
     },
     "pia": {
       "primary": "securityPrivacy",
@@ -16960,6 +17050,12 @@
     "removebg": {
       "primary": "designGraphics",
       "secondary": []
+    },
+    "removemacai": {
+      "primary": "utilities",
+      "secondary": [
+        "securityPrivacy"
+      ]
     },
     "renameclick": {
       "primary": "utilities",
@@ -19304,6 +19400,12 @@
     "stellarium": {
       "primary": "scienceEducation",
       "secondary": []
+    },
+    "stencil-tern": {
+      "primary": "developerTools",
+      "secondary": [
+        "utilities"
+      ]
     },
     "stillcolor": {
       "primary": "designGraphics",

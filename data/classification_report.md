@@ -1,23 +1,30 @@
 # Daily classification update
 
-Generated 2026-12-20
+Generated 2026-12-22
 
 ## Summary
 
 - 8 new casks classified
-- 0 classifications require manual review (confidence below 0.75)
+- 2 classifications require manual review (confidence below 0.75)
 - 0 new casks **skipped** (LLM/validation failures, will retry tomorrow)
 - 0 casks renamed in Homebrew (classification migrated, no LLM call)
+
+## Manual review required
+
+| token | primary | secondary | confidence | reason |
+|---|---|---|---|---|
+| `hermes-conduit` | communication | ai | 0.70 | Desktop client for chats, bots, group chats and voice with an AI agent, resembling a messaging/communication app with AI features. |
+| `pi-roam` | productivity | ai, developerTools | 0.55 | A shared AI-agent workspace for building software, blending productivity collaboration with developer tooling and AI traits. |
 
 ## New classifications
 
 | token | primary | secondary | confidence | reason |
 |---|---|---|---|---|
-| `darkline` | productivity | developerTools | 0.85 | A PDF viewer/editor with signing and OCR fits productivity, with a CLI/MCP server for developers. |
-| `diffcode` | developerTools | - | 0.95 | A Git diff viewer and commit client is a developer version-control tool. |
-| `drivecraft` | cloudStorage | utilities | 0.95 | A sync client built on rclone for OneDrive, Google Drive, Dropbox and other cloud storage services. |
-| `mrbizarro-phosphene` | videoMedia | ai, audioMusic | 0.75 | An offline AI generator for video, images, speech and music, with video as a primary output. |
-| `parallel-code` | developerTools | ai | 0.90 | A workspace for managing parallel AI coding agents in git worktrees, aimed at developers. |
-| `patchy` | designGraphics | - | 0.96 | Patchy is a layered image editor aimed at PSD/Photoshop-style workflows. |
-| `tauon` | audioMusic | - | 0.97 | Tauon is a music player application. |
-| `yab` | browsers | ai | 0.90 | Yab is a web browser with built-in AI agent features. |
+| `betterwispr` | productivity | ai | 0.80 | Voice dictation tool using local speech models to produce text and meeting notes, which is a productivity utility with AI-powered transcription. |
+| `doubao-cli` | developerTools | ai | 0.85 | A command-line AI assistant tool for code analysis and automation tasks, fitting developer tools with an AI trait. |
+| `gp-connect` | securityPrivacy | - | 0.95 | GP Connect is an unofficial GlobalProtect VPN client, fitting security/privacy tools. |
+| `hermes-conduit` | communication | ai | 0.70 | Desktop client for chats, bots, group chats and voice with an AI agent, resembling a messaging/communication app with AI features. |
+| `magnitude` | developerTools | ai | 0.75 | An open-source AI inference engine for running models locally is a developer-focused tool with an AI trait. |
+| `mcpsafari` | developerTools | ai | 0.75 | A native MCP server enabling AI agents to automate Safari, aimed at developers integrating AI tooling. |
+| `pi-roam` | productivity | ai, developerTools | 0.55 | A shared AI-agent workspace for building software, blending productivity collaboration with developer tooling and AI traits. |
+| `removemacai` | utilities | securityPrivacy | 0.80 | A system utility that disables Apple Intelligence features and tweaks privacy-related settings on macOS. |
