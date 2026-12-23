@@ -54685,6 +54685,62 @@
       ],
       "extractionVersion": 5,
       "diagnostics": []
+    },
+    "loopcraft": {
+      "caskVersion": "0.1.1-nightly.20261223.51265782769.1.gbdf456d04c85",
+      "sourceURL": "https://github.com/storytold/loopcraft/releases/download/v0.1.1-nightly.20261223.51265782769.1.gbdf456d04c85/loopcraft-0.1.1-nightly.20261223.51265782769.1.gbdf456d04c85-macos-aarch64-nightly.zip",
+      "artifactSHA256": "9e82b8a760a783be259818d34b96617e594a57ae8dbaa7c12477adfece432734",
+      "apps": [
+        {
+          "bundleName": "LoopCraft Nightly.app",
+          "bundleIdentifier": "ai.storyteller.loopcraft.nightly"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "paperweight": {
+      "caskVersion": "1.3.0",
+      "sourceURL": "https://github.com/wslyvh/paperweight/releases/download/v1.3.0/Paperweight-1.3.0.dmg",
+      "artifactSHA256": "f7decf7c191f185516cfbcd045d5bdb07078b7a85a0c1508a7ffa711c18aefb2",
+      "apps": [
+        {
+          "bundleName": "Paperweight.app",
+          "bundleIdentifier": "email.paperweight"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "freebuff": {
+      "caskVersion": "0.0.212",
+      "sourceURL": "https://github.com/CodebuffAI/codebuff-community/releases/download/freebuff-desktop-v0.0.212/Freebuff-0.0.212-mac-arm64.dmg",
+      "artifactSHA256": "58cab353b2dd8cdbd4d4c2fa55339e307c9008807d5a72d257014b84cd6eb6dd",
+      "apps": [
+        {
+          "bundleName": "Freebuff.app",
+          "bundleIdentifier": "com.freebuff.desktop"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "nomachine-player": {
+      "caskVersion": "10.3.10_1",
+      "sourceURL": "https://download.nomachine.com/download/10.3/MacOSX/nomachine-player_10.3.10_1.dmg",
+      "artifactSHA256": "1b324817922c5de5aa2ebc4b9e81814c2e1a409326a356910a76a12304afe288",
+      "apps": [],
+      "extractionVersion": 5,
+      "diagnostics": [
+        {
+          "artifact": "NoMachine.app",
+          "reason": "ambiguous installed bundle name"
+        },
+        {
+          "artifact": "NoMachine.app",
+          "reason": "ambiguous installed bundle name"
+        }
+      ]
     }
   }
 }
