@@ -1,30 +1,34 @@
 # Daily classification update
 
-Generated 2026-12-22
+Generated 2026-12-24
 
 ## Summary
 
-- 8 new casks classified
-- 2 classifications require manual review (confidence below 0.75)
+- 7 new casks classified
+- 3 classifications require manual review (confidence below 0.75)
 - 0 new casks **skipped** (LLM/validation failures, will retry tomorrow)
-- 0 casks renamed in Homebrew (classification migrated, no LLM call)
+- 1 casks renamed in Homebrew (classification migrated, no LLM call)
+
+## Renamed (classification migrated)
+
+- `nomachine-enterprise-client` → `nomachine-player`
 
 ## Manual review required
 
 | token | primary | secondary | confidence | reason |
 |---|---|---|---|---|
-| `hermes-conduit` | communication | ai | 0.70 | Desktop client for chats, bots, group chats and voice with an AI agent, resembling a messaging/communication app with AI features. |
-| `pi-roam` | productivity | ai, developerTools | 0.55 | A shared AI-agent workspace for building software, blending productivity collaboration with developer tooling and AI traits. |
+| `freebuff` | developerTools | ai | 0.70 | An AI coding assistant/agent tool fits developer tools with AI as a trait. |
+| `paperweight` | securityPrivacy | productivity | 0.70 | Scans inbox to find personal data exposure and manage privacy, aligning with security/privacy tools. |
+| `skyfall` | productivity | ai, utilities | 0.70 | A local-model computer-use agent automating tasks on macOS fits productivity with an AI trait. |
 
 ## New classifications
 
 | token | primary | secondary | confidence | reason |
 |---|---|---|---|---|
-| `betterwispr` | productivity | ai | 0.80 | Voice dictation tool using local speech models to produce text and meeting notes, which is a productivity utility with AI-powered transcription. |
-| `doubao-cli` | developerTools | ai | 0.85 | A command-line AI assistant tool for code analysis and automation tasks, fitting developer tools with an AI trait. |
-| `gp-connect` | securityPrivacy | - | 0.95 | GP Connect is an unofficial GlobalProtect VPN client, fitting security/privacy tools. |
-| `hermes-conduit` | communication | ai | 0.70 | Desktop client for chats, bots, group chats and voice with an AI agent, resembling a messaging/communication app with AI features. |
-| `magnitude` | developerTools | ai | 0.75 | An open-source AI inference engine for running models locally is a developer-focused tool with an AI trait. |
-| `mcpsafari` | developerTools | ai | 0.75 | A native MCP server enabling AI agents to automate Safari, aimed at developers integrating AI tooling. |
-| `pi-roam` | productivity | ai, developerTools | 0.55 | A shared AI-agent workspace for building software, blending productivity collaboration with developer tooling and AI traits. |
-| `removemacai` | utilities | securityPrivacy | 0.80 | A system utility that disables Apple Intelligence features and tweaks privacy-related settings on macOS. |
+| `freebuff` | developerTools | ai | 0.70 | An AI coding assistant/agent tool fits developer tools with AI as a trait. |
+| `fritax-2025` | financeCrypto | - | 0.90 | FriTax is a tax declaration application for filing taxes in the canton of Fribourg. |
+| `loopcraft` | audioMusic | developerTools | 0.90 | A music production studio and beat maker is a DAW-type audio tool, though open-source and written in Rust. |
+| `omlx` | developerTools | ai | 0.85 | LLM inference server providing a developer API for Apple Silicon is primarily a dev tool with an AI trait. |
+| `omni` | utilities | ai | 0.75 | A local semantic file-search tool for macOS that uses AI-based meaning matching, functioning as a system utility. |
+| `paperweight` | securityPrivacy | productivity | 0.70 | Scans inbox to find personal data exposure and manage privacy, aligning with security/privacy tools. |
+| `skyfall` | productivity | ai, utilities | 0.70 | A local-model computer-use agent automating tasks on macOS fits productivity with an AI trait. |

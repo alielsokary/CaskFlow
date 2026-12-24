@@ -28821,6 +28821,13 @@
     "og_desc": ""
   },
   {
+    "token": "freebuff",
+    "homepage": "https://freebuff.com/",
+    "title": "Freebuff: One free AI for everything",
+    "meta_desc": "One free, unlimited AI for everything. Automate tasks with Buffy, code with an AI agent, build websites, and chat on any device.",
+    "og_desc": "One free, unlimited AI for everything. Automate tasks with Buffy, code with an AI agent, build websites, and chat on any device."
+  },
+  {
     "token": "freecad",
     "homepage": "https://www.freecad.org/",
     "title": "FreeCAD: Your own 3D parametric modeler",
@@ -28957,6 +28964,13 @@
     "title": "《法语助手》法语翻译软件官方主页，最新支持GPT翻译和写作语法批改，法语学习首选的词典软件_欧路软件官网",
     "meta_desc": "『法语助手』权威的法语词典软件，为您提供单词真人发音、法语翻译、法语动词变位查询及背诵、法语扩充词库、法语背单词、法语听力、实时法语电台、法语题库、法语输入法等。",
     "og_desc": ""
+  },
+  {
+    "token": "fritax-2025",
+    "homepage": "https://www.fr.ch/impots/personnes-physiques/fritax/telecharger-fritax",
+    "title": "Télécharger FriTax | Etat de Fribourg",
+    "meta_desc": "Téléchargez FriTax, la déclaration d'impôt électronique du Service cantonal des contributions du canton de Fribourg",
+    "og_desc": "Téléchargez FriTax, la déclaration d'impôt électronique  du Service cantonal des contributions du canton de Fribourg"
   },
   {
     "token": "front",
@@ -34923,6 +34937,13 @@
     "og_desc": "Get all the power of a high-end studio mixing board, right inside your Mac!"
   },
   {
+    "token": "loopcraft",
+    "homepage": "https://github.com/storytold/loopcraft",
+    "title": "GitHub - storytold/loopcraft: LoopCraft: An open-source music production studio and beat maker written from scratch in pure Rust · GitHub",
+    "meta_desc": "LoopCraft: An open-source music production studio and beat maker written from scratch in pure Rust - storytold/loopcraft",
+    "og_desc": "LoopCraft: An open-source music production studio and beat maker written from scratch in pure Rust - storytold/loopcraft"
+  },
+  {
     "token": "losslesscut",
     "homepage": "https://github.com/mifi/lossless-cut",
     "title": "GitHub - mifi/lossless-cut: The swiss army knife of lossless video/audio editing · GitHub",
@@ -39437,6 +39458,20 @@
     "og_desc": "OmegaT is a free open-source translation memory application for professional translators written in Java."
   },
   {
+    "token": "omlx",
+    "homepage": "https://omlx.ai/",
+    "title": "oMLX - LLM inference, optimized for your Mac",
+    "meta_desc": "A native macOS inference server built on MLX. Paged SSD KV caching drops agent TTFT from 30-90s to under 5s. OpenAI & Anthropic compatible API for Apple Silicon.",
+    "og_desc": "Native macOS inference server built on MLX. Paged SSD KV caching, continuous batching, and drop-in API for Claude Code, OpenClaw, and Cursor."
+  },
+  {
+    "token": "omni",
+    "homepage": "https://hanxiao.io/omni/",
+    "title": "Omni: search your Mac by meaning",
+    "meta_desc": "A free, open source Mac app that finds files by what is in them: documents, code, photos, recordings and videos, in any language. It runs entirely on your Mac, and gives AI agents the same search over MCP and a command line.",
+    "og_desc": "Find documents, code, photos, recordings and videos by describing them. Free, open source, and entirely on your Mac."
+  },
+  {
     "token": "omnidisksweeper",
     "homepage": "https://www.omnigroup.com/more/",
     "title": "Forums",
@@ -40869,6 +40904,13 @@
     "title": "Paperspace App | Download for Mac, PC or Linux",
     "meta_desc": "Download the Paperspace desktop app for Mac, Windows, or Linux. Enjoy increased performance and a seamless user experience.",
     "og_desc": "Download the Paperspace desktop app for Mac, Windows, or Linux. Enjoy increased performance and a seamless user experience."
+  },
+  {
+    "token": "paperweight",
+    "homepage": "https://www.paperweight.email/",
+    "title": "Manage Your Digital Footprint | Paperweight",
+    "meta_desc": "Take control of your personal data with Paperweight. Find forgotten accounts, unsubscribe in bulk and request data removal. Local-first and open source.",
+    "og_desc": "Take control of your personal data with Paperweight. Find forgotten accounts, unsubscribe in bulk and request data removal. Local-first and open source."
   },
   {
     "token": "papyrus",
@@ -46572,6 +46614,13 @@
     "title": "en:start [Skychart]",
     "meta_desc": "",
     "og_desc": ""
+  },
+  {
+    "token": "skyfall",
+    "homepage": "https://skyfallmac.github.io/",
+    "title": "Skyfall for macOS",
+    "meta_desc": "A local-first computer-use agent for macOS. Say or type what you want; Skyfall reads the screen, plans on your Mac and shows you the next action.",
+    "og_desc": "A local-first computer-use agent for macOS."
   },
   {
     "token": "skyfonts",
