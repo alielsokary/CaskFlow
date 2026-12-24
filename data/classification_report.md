@@ -1,30 +1,32 @@
 # Daily classification update
 
-Generated 2026-12-22
+Generated 2026-12-24
 
 ## Summary
 
-- 8 new casks classified
-- 2 classifications require manual review (confidence below 0.75)
+- 7 new casks classified
+- 1 classifications require manual review (confidence below 0.75)
 - 0 new casks **skipped** (LLM/validation failures, will retry tomorrow)
-- 0 casks renamed in Homebrew (classification migrated, no LLM call)
+- 1 casks renamed in Homebrew (classification migrated, no LLM call)
+
+## Renamed (classification migrated)
+
+- `nomachine-enterprise-client` → `nomachine-player`
 
 ## Manual review required
 
 | token | primary | secondary | confidence | reason |
 |---|---|---|---|---|
-| `hermes-conduit` | communication | ai | 0.70 | Desktop client for chats, bots, group chats and voice with an AI agent, resembling a messaging/communication app with AI features. |
-| `pi-roam` | productivity | ai, developerTools | 0.55 | A shared AI-agent workspace for building software, blending productivity collaboration with developer tooling and AI traits. |
+| `freebuff` | developerTools | ai | 0.70 | An AI coding agent assistant, best fit under developer tools with AI trait. |
 
 ## New classifications
 
 | token | primary | secondary | confidence | reason |
 |---|---|---|---|---|
-| `betterwispr` | productivity | ai | 0.80 | Voice dictation tool using local speech models to produce text and meeting notes, which is a productivity utility with AI-powered transcription. |
-| `doubao-cli` | developerTools | ai | 0.85 | A command-line AI assistant tool for code analysis and automation tasks, fitting developer tools with an AI trait. |
-| `gp-connect` | securityPrivacy | - | 0.95 | GP Connect is an unofficial GlobalProtect VPN client, fitting security/privacy tools. |
-| `hermes-conduit` | communication | ai | 0.70 | Desktop client for chats, bots, group chats and voice with an AI agent, resembling a messaging/communication app with AI features. |
-| `magnitude` | developerTools | ai | 0.75 | An open-source AI inference engine for running models locally is a developer-focused tool with an AI trait. |
-| `mcpsafari` | developerTools | ai | 0.75 | A native MCP server enabling AI agents to automate Safari, aimed at developers integrating AI tooling. |
-| `pi-roam` | productivity | ai, developerTools | 0.55 | A shared AI-agent workspace for building software, blending productivity collaboration with developer tooling and AI traits. |
-| `removemacai` | utilities | securityPrivacy | 0.80 | A system utility that disables Apple Intelligence features and tweaks privacy-related settings on macOS. |
+| `freebuff` | developerTools | ai | 0.70 | An AI coding agent assistant, best fit under developer tools with AI trait. |
+| `fritax-2025` | financeCrypto | - | 0.90 | Official tax declaration software for filing taxes in the canton of Fribourg. |
+| `loopcraft` | audioMusic | developerTools | 0.90 | A music production studio and beat maker is a DAW-style audio creation tool. |
+| `omlx` | developerTools | ai | 0.85 | A local LLM inference server with developer-facing API, closely tied to AI tooling. |
+| `omni` | productivity | ai, utilities | 0.75 | A local semantic file search tool using AI embeddings, functioning as a productivity/search utility with AI underpinnings. |
+| `paperweight` | securityPrivacy | productivity | 0.75 | Scans email inbox to find and remove personal data footprint, a privacy-focused tool. |
+| `skyfall` | productivity | ai, utilities | 0.75 | A local AI agent that automates computer tasks, fitting productivity with AI trait and system-level utility overlap. |
