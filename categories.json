@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedDate": "2026-12-22",
-  "totalCasks": 5138,
+  "generatedDate": "2026-12-24",
+  "totalCasks": 5145,
   "categories": {
     "developerTools": {
       "displayName": "Developer Tools",
@@ -7105,6 +7105,12 @@
       "primary": "scienceEducation",
       "secondary": []
     },
+    "freebuff": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
     "freecad": {
       "primary": "designGraphics",
       "secondary": []
@@ -7183,6 +7189,10 @@
     },
     "frhelper": {
       "primary": "scienceEducation",
+      "secondary": []
+    },
+    "fritax-2025": {
+      "primary": "financeCrypto",
       "secondary": []
     },
     "front": {
@@ -11026,6 +11036,12 @@
       "primary": "audioMusic",
       "secondary": []
     },
+    "loopcraft": {
+      "primary": "audioMusic",
+      "secondary": [
+        "developerTools"
+      ]
+    },
     "losslesscut": {
       "primary": "videoMedia",
       "secondary": []
@@ -13493,7 +13509,7 @@
       "primary": "utilities",
       "secondary": []
     },
-    "nomachine-enterprise-client": {
+    "nomachine-player": {
       "primary": "utilities",
       "secondary": []
     },
@@ -13934,6 +13950,18 @@
       "primary": "productivity",
       "secondary": [
         "scienceEducation"
+      ]
+    },
+    "omlx": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
+    "omni": {
+      "primary": "utilities",
+      "secondary": [
+        "ai"
       ]
     },
     "omnidisksweeper": {
@@ -14866,6 +14894,12 @@
     "paperspace": {
       "primary": "utilities",
       "secondary": []
+    },
+    "paperweight": {
+      "primary": "securityPrivacy",
+      "secondary": [
+        "productivity"
+      ]
     },
     "papyrus": {
       "primary": "developerTools",
@@ -18512,6 +18546,13 @@
     "skychart": {
       "primary": "scienceEducation",
       "secondary": []
+    },
+    "skyfall": {
+      "primary": "productivity",
+      "secondary": [
+        "ai",
+        "utilities"
+      ]
     },
     "skyfonts": {
       "primary": "utilities",
