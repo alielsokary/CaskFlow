@@ -54741,6 +54741,32 @@
           "reason": "ambiguous installed bundle name"
         }
       ]
+    },
+    "omni": {
+      "caskVersion": "0.24.0",
+      "sourceURL": "https://github.com/hanxiao/omni-macos/releases/download/v0.24.0/Omni-0.24.0.dmg",
+      "artifactSHA256": "9b27e3e06571418be9c7e4136f4c1a2e0225e6fe00665fb3e1fff9d0b0e5c207",
+      "apps": [
+        {
+          "bundleName": "Omni.app",
+          "bundleIdentifier": "io.hanxiao.omni"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "skyfall": {
+      "caskVersion": "0.3.1",
+      "sourceURL": "https://github.com/PycKamil/skyfall/releases/download/v0.3.1/Skyfall-0.3.1.dmg",
+      "artifactSHA256": "5c70bebb049767918d07a9327dd19b687f6e2b28b49731ad503b0490ebd09cbb",
+      "apps": [],
+      "extractionVersion": 5,
+      "diagnostics": [
+        {
+          "artifact": "Skyfall.app",
+          "reason": "unreadable Info.plist: ExpatError"
+        }
+      ]
     }
   }
 }
