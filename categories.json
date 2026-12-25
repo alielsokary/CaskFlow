@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedDate": "2026-12-20",
-  "totalCasks": 5121,
+  "generatedDate": "2026-12-24",
+  "totalCasks": 5145,
   "categories": {
     "developerTools": {
       "displayName": "Developer Tools",
@@ -1382,6 +1382,12 @@
         "ai"
       ]
     },
+    "atomic-chat": {
+      "primary": "productivity",
+      "secondary": [
+        "ai"
+      ]
+    },
     "atomic-wallet": {
       "primary": "financeCrypto",
       "secondary": []
@@ -1988,6 +1994,12 @@
     "bettertouchtool": {
       "primary": "utilities",
       "secondary": []
+    },
+    "betterwispr": {
+      "primary": "productivity",
+      "secondary": [
+        "ai"
+      ]
     },
     "betterzip": {
       "primary": "utilities",
@@ -4282,6 +4294,12 @@
       "primary": "games",
       "secondary": []
     },
+    "crossdesk": {
+      "primary": "utilities",
+      "secondary": [
+        "ai"
+      ]
+    },
     "crossover": {
       "primary": "utilities",
       "secondary": []
@@ -4299,6 +4317,12 @@
     "crushftp": {
       "primary": "developerTools",
       "secondary": []
+    },
+    "crypt": {
+      "primary": "communication",
+      "secondary": [
+        "securityPrivacy"
+      ]
     },
     "crypto-native-app-ng": {
       "primary": "securityPrivacy",
@@ -4560,6 +4584,12 @@
       "secondary": []
     },
     "db-pro": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
+    "dbcode": {
       "primary": "developerTools",
       "secondary": [
         "ai"
@@ -5296,6 +5326,12 @@
       "primary": "productivity",
       "secondary": []
     },
+    "doubao-cli": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
     "doubaoime": {
       "primary": "utilities",
       "secondary": [
@@ -5597,6 +5633,12 @@
       "secondary": []
     },
     "easyeda": {
+      "primary": "designGraphics",
+      "secondary": [
+        "developerTools"
+      ]
+    },
+    "easyeda-pro": {
       "primary": "designGraphics",
       "secondary": [
         "developerTools"
@@ -6395,6 +6437,12 @@
       "primary": "audioMusic",
       "secondary": []
     },
+    "fenn": {
+      "primary": "utilities",
+      "secondary": [
+        "ai"
+      ]
+    },
     "ferdium": {
       "primary": "communication",
       "secondary": []
@@ -7057,6 +7105,12 @@
       "primary": "scienceEducation",
       "secondary": []
     },
+    "freebuff": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
     "freecad": {
       "primary": "designGraphics",
       "secondary": []
@@ -7135,6 +7189,10 @@
     },
     "frhelper": {
       "primary": "scienceEducation",
+      "secondary": []
+    },
+    "fritax-2025": {
+      "primary": "financeCrypto",
       "secondary": []
     },
     "front": {
@@ -7858,6 +7916,10 @@
         "games"
       ]
     },
+    "gp-connect": {
+      "primary": "securityPrivacy",
+      "secondary": []
+    },
     "gpg-suite": {
       "primary": "securityPrivacy",
       "secondary": []
@@ -8320,6 +8382,12 @@
     },
     "herdr-app": {
       "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
+    "hermes-conduit": {
+      "primary": "communication",
       "secondary": [
         "ai"
       ]
@@ -10968,6 +11036,12 @@
       "primary": "audioMusic",
       "secondary": []
     },
+    "loopcraft": {
+      "primary": "audioMusic",
+      "secondary": [
+        "developerTools"
+      ]
+    },
     "losslesscut": {
       "primary": "videoMedia",
       "secondary": []
@@ -11451,6 +11525,12 @@
       "primary": "utilities",
       "secondary": []
     },
+    "magnitude": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
     "magpie": {
       "primary": "developerTools",
       "secondary": [
@@ -11745,6 +11825,12 @@
       "secondary": []
     },
     "mcplinker": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
+    "mcpsafari": {
       "primary": "developerTools",
       "secondary": [
         "ai"
@@ -12970,6 +13056,13 @@
       "primary": "designGraphics",
       "secondary": []
     },
+    "myagents": {
+      "primary": "productivity",
+      "secondary": [
+        "ai",
+        "developerTools"
+      ]
+    },
     "mycard": {
       "primary": "games",
       "secondary": []
@@ -13416,7 +13509,7 @@
       "primary": "utilities",
       "secondary": []
     },
-    "nomachine-enterprise-client": {
+    "nomachine-player": {
       "primary": "utilities",
       "secondary": []
     },
@@ -13859,6 +13952,18 @@
         "scienceEducation"
       ]
     },
+    "omlx": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
+    "omni": {
+      "primary": "utilities",
+      "secondary": [
+        "ai"
+      ]
+    },
     "omnidisksweeper": {
       "primary": "utilities",
       "secondary": []
@@ -13954,6 +14059,12 @@
     "onyx": {
       "primary": "utilities",
       "secondary": []
+    },
+    "op-studio": {
+      "primary": "designGraphics",
+      "secondary": [
+        "ai"
+      ]
     },
     "opal-app": {
       "primary": "utilities",
@@ -14784,6 +14895,12 @@
       "primary": "utilities",
       "secondary": []
     },
+    "paperweight": {
+      "primary": "securityPrivacy",
+      "secondary": [
+        "productivity"
+      ]
+    },
     "papyrus": {
       "primary": "developerTools",
       "secondary": [
@@ -15153,6 +15270,13 @@
     "physics-101": {
       "primary": "scienceEducation",
       "secondary": []
+    },
+    "pi-roam": {
+      "primary": "productivity",
+      "secondary": [
+        "ai",
+        "developerTools"
+      ]
     },
     "pia": {
       "primary": "securityPrivacy",
@@ -16961,6 +17085,12 @@
       "primary": "designGraphics",
       "secondary": []
     },
+    "removemacai": {
+      "primary": "utilities",
+      "secondary": [
+        "securityPrivacy"
+      ]
+    },
     "renameclick": {
       "primary": "utilities",
       "secondary": [
@@ -18417,6 +18547,13 @@
       "primary": "scienceEducation",
       "secondary": []
     },
+    "skyfall": {
+      "primary": "productivity",
+      "secondary": [
+        "ai",
+        "utilities"
+      ]
+    },
     "skyfonts": {
       "primary": "utilities",
       "secondary": [
@@ -19304,6 +19441,12 @@
     "stellarium": {
       "primary": "scienceEducation",
       "secondary": []
+    },
+    "stencil-tern": {
+      "primary": "developerTools",
+      "secondary": [
+        "utilities"
+      ]
     },
     "stillcolor": {
       "primary": "designGraphics",

@@ -1,23 +1,34 @@
 # Daily classification update
 
-Generated 2026-12-20
+Generated 2026-12-24
 
 ## Summary
 
-- 8 new casks classified
-- 0 classifications require manual review (confidence below 0.75)
+- 7 new casks classified
+- 3 classifications require manual review (confidence below 0.75)
 - 0 new casks **skipped** (LLM/validation failures, will retry tomorrow)
-- 0 casks renamed in Homebrew (classification migrated, no LLM call)
+- 1 casks renamed in Homebrew (classification migrated, no LLM call)
+
+## Renamed (classification migrated)
+
+- `nomachine-enterprise-client` → `nomachine-player`
+
+## Manual review required
+
+| token | primary | secondary | confidence | reason |
+|---|---|---|---|---|
+| `freebuff` | developerTools | ai | 0.70 | An AI coding assistant/agent tool fits developer tools with AI as a trait. |
+| `paperweight` | securityPrivacy | productivity | 0.70 | Scans inbox to find personal data exposure and manage privacy, aligning with security/privacy tools. |
+| `skyfall` | productivity | ai, utilities | 0.70 | A local-model computer-use agent automating tasks on macOS fits productivity with an AI trait. |
 
 ## New classifications
 
 | token | primary | secondary | confidence | reason |
 |---|---|---|---|---|
-| `darkline` | productivity | developerTools | 0.85 | A PDF viewer/editor with signing and OCR fits productivity, with a CLI/MCP server for developers. |
-| `diffcode` | developerTools | - | 0.95 | A Git diff viewer and commit client is a developer version-control tool. |
-| `drivecraft` | cloudStorage | utilities | 0.95 | A sync client built on rclone for OneDrive, Google Drive, Dropbox and other cloud storage services. |
-| `mrbizarro-phosphene` | videoMedia | ai, audioMusic | 0.75 | An offline AI generator for video, images, speech and music, with video as a primary output. |
-| `parallel-code` | developerTools | ai | 0.90 | A workspace for managing parallel AI coding agents in git worktrees, aimed at developers. |
-| `patchy` | designGraphics | - | 0.96 | Patchy is a layered image editor aimed at PSD/Photoshop-style workflows. |
-| `tauon` | audioMusic | - | 0.97 | Tauon is a music player application. |
-| `yab` | browsers | ai | 0.90 | Yab is a web browser with built-in AI agent features. |
+| `freebuff` | developerTools | ai | 0.70 | An AI coding assistant/agent tool fits developer tools with AI as a trait. |
+| `fritax-2025` | financeCrypto | - | 0.90 | FriTax is a tax declaration application for filing taxes in the canton of Fribourg. |
+| `loopcraft` | audioMusic | developerTools | 0.90 | A music production studio and beat maker is a DAW-type audio tool, though open-source and written in Rust. |
+| `omlx` | developerTools | ai | 0.85 | LLM inference server providing a developer API for Apple Silicon is primarily a dev tool with an AI trait. |
+| `omni` | utilities | ai | 0.75 | A local semantic file-search tool for macOS that uses AI-based meaning matching, functioning as a system utility. |
+| `paperweight` | securityPrivacy | productivity | 0.70 | Scans inbox to find personal data exposure and manage privacy, aligning with security/privacy tools. |
+| `skyfall` | productivity | ai, utilities | 0.70 | A local-model computer-use agent automating tasks on macOS fits productivity with an AI trait. |

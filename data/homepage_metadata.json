@@ -2117,6 +2117,13 @@
     "og_desc": "用户可通过自然语言在终端中让 AI 自主完成代码编辑、命令执行和工作验证等开发任务。该项目支持多步骤执行、动态预算控制、循环检测，内置文件操作、代码分析等工具，兼容多种 OpenAI 兼容 API 及本地模型。"
   },
   {
+    "token": "atomic-chat",
+    "homepage": "https://atomic.chat/",
+    "title": "Copied",
+    "meta_desc": "Run Gemma, Qwen, DeepSeek and 1,000+ AI models locally on your device. Fully private and offline. No cloud, no account, no rate limits. Free & open-source.",
+    "og_desc": "Run Gemma, Qwen, DeepSeek and 1,000+ AI models locally on your device. Fully private and offline. No cloud, no account, no rate limits. Free & open-source."
+  },
+  {
     "token": "atomic-wallet",
     "homepage": "https://atomicwallet.io/",
     "title": "Atomic: Best Crypto Wallet",
@@ -3067,6 +3074,13 @@
     "title": "folivora.ai - Great Tools for your Mac!",
     "meta_desc": "",
     "og_desc": ""
+  },
+  {
+    "token": "betterwispr",
+    "homepage": "https://betterwispr.com/",
+    "title": "BetterWispr: local dictation for macOS",
+    "meta_desc": "Hold a shortcut, speak, and BetterWispr types clean text into any Mac app. Local speech models, a style for each app, meeting notes and insights. Free and open source, with no account required.",
+    "og_desc": "Hold a shortcut, speak, and BetterWispr types clean text into any Mac app. Local speech models, a style for each app, meeting notes and insights. Free and open source, with no account required."
   },
   {
     "token": "betterzip",
@@ -6615,6 +6629,13 @@
     "og_desc": "The wildest racing game since man invented the wheel!"
   },
   {
+    "token": "crossdesk",
+    "homepage": "https://www.crossdesk.cn/",
+    "title": "CrossDesk - 免费开源的跨平台远程桌面",
+    "meta_desc": "CrossDesk 是免费开源的跨平台远程桌面软件，支持电脑、手机与浏览器访问，提供多设备管理、自托管部署，并可通过 MCP 用自然语言安排 AI 远程操作。",
+    "og_desc": "CrossDesk 是免费开源的跨平台远程桌面软件，支持电脑、手机与浏览器访问，提供多设备管理、自托管部署，并可通过 MCP 用自然语言安排 AI 远程操作。"
+  },
+  {
     "token": "crossover",
     "homepage": "https://www.codeweavers.com/products/crossover-mac/",
     "title": "Run Microsoft Windows software on Mac and Linux | CodeWeavers",
@@ -6641,6 +6662,13 @@
     "title": "CrushFTP - Enterprise Grade File Transfer for Everyone",
     "meta_desc": "",
     "og_desc": ""
+  },
+  {
+    "token": "crypt",
+    "homepage": "https://anoma.ly/crypt/",
+    "title": "Crypt: your mail, on your machines",
+    "meta_desc": "Crypt is a mail app for Gmail and IMAP that keeps your mail on your own computer. The desktop app, a browser and your phone read it from there.",
+    "og_desc": "A mail app that keeps your Gmail and IMAP mail on your own computer. Your desktop, browser and phone read it from there. No Crypt account."
   },
   {
     "token": "crypto-native-app-ng",
@@ -7065,6 +7093,13 @@
     "title": "DB Pro - Modern Database Management",
     "meta_desc": "Query, explore, and manage your databases with a powerful yet intuitive interface. Built for developers who demand speed, reliability, and elegant workflows to export.",
     "og_desc": "Query, explore, and manage PostgreSQL, MySQL, SQLite, and more with a powerful desktop app, collaborative web workspaces, and built-in AI chat."
+  },
+  {
+    "token": "dbcode",
+    "homepage": "https://dbcode.io/",
+    "title": "DBCode: a database client for 100+ databases, on the desktop, in VS Code or with your agents",
+    "meta_desc": "DBCode is one database client for 100+ databases. Use it as a desktop app, in VS Code, or with your agents through its CLI and MCP server.",
+    "og_desc": "DBCode is one database client for 100+ databases. Use it as a desktop app, in VS Code, or with your agents through its CLI and MCP server."
   },
   {
     "token": "dbeaver-community",
@@ -8261,6 +8296,13 @@
     "og_desc": ""
   },
   {
+    "token": "doubao-cli",
+    "homepage": "https://www.doubao.com/work/docs/zh-cn/doubao-cli",
+    "title": "豆包 CLI - 终端 AI 助手与快速上手指南",
+    "meta_desc": "豆包 CLI 是一款命令行工具，既可以在电脑终端中直接使用，也可以由 Agent 调用，让你使用豆包的能力完成代码分析、文件处理和自动化任务等工作。了解 npm 与 Agent 安装方式、登录流程及应用场景，快速开始第一个任务。",
+    "og_desc": ""
+  },
+  {
     "token": "doubaoime",
     "homepage": "https://shurufa.doubao.com/pc",
     "title": "豆包输入法 - 高效输入，享受输出",
@@ -8735,6 +8777,13 @@
     "homepage": "https://easyeda.com/",
     "title": "-mockplus-",
     "meta_desc": "EasyEDA is a free and easy to use circuit design, circuit simulator and pcb design that runs in your web browser.",
+    "og_desc": ""
+  },
+  {
+    "token": "easyeda-pro",
+    "homepage": "https://pro.easyeda.com/",
+    "title": "svg-double-arrow",
+    "meta_desc": "EasyEDA - Free browser-based circuit board design software",
     "og_desc": ""
   },
   {
@@ -10025,6 +10074,13 @@
     "title": "Fellow.ai | AI Meeting Assistant and Notetaker",
     "meta_desc": "Let AI take your meeting notes. Fellow's Meeting note taker transcribes, summarizes, and gathers insights with human-level accuracy. Start for free!",
     "og_desc": "Let AI take your meeting notes. Fellow's Meeting note taker transcribes, summarizes, and gathers insights with human-level accuracy. Start for free!"
+  },
+  {
+    "token": "fenn",
+    "homepage": "https://www.usefenn.com/",
+    "title": "Fenn - Private AI File Search for Mac",
+    "meta_desc": "Find a phrase in a scanned PDF, text in a screenshot or the exact moment someone said something in a recording. Search privately on your Mac with Fenn.",
+    "og_desc": "Find a phrase in a scanned PDF, text in a screenshot or the exact moment someone said something in a recording. Search privately on your Mac with Fenn."
   },
   {
     "token": "ferdium",
@@ -28765,6 +28821,13 @@
     "og_desc": ""
   },
   {
+    "token": "freebuff",
+    "homepage": "https://freebuff.com/",
+    "title": "Freebuff: One free AI for everything",
+    "meta_desc": "One free, unlimited AI for everything. Automate tasks with Buffy, code with an AI agent, build websites, and chat on any device.",
+    "og_desc": "One free, unlimited AI for everything. Automate tasks with Buffy, code with an AI agent, build websites, and chat on any device."
+  },
+  {
     "token": "freecad",
     "homepage": "https://www.freecad.org/",
     "title": "FreeCAD: Your own 3D parametric modeler",
@@ -28901,6 +28964,13 @@
     "title": "《法语助手》法语翻译软件官方主页，最新支持GPT翻译和写作语法批改，法语学习首选的词典软件_欧路软件官网",
     "meta_desc": "『法语助手』权威的法语词典软件，为您提供单词真人发音、法语翻译、法语动词变位查询及背诵、法语扩充词库、法语背单词、法语听力、实时法语电台、法语题库、法语输入法等。",
     "og_desc": ""
+  },
+  {
+    "token": "fritax-2025",
+    "homepage": "https://www.fr.ch/impots/personnes-physiques/fritax/telecharger-fritax",
+    "title": "Télécharger FriTax | Etat de Fribourg",
+    "meta_desc": "Téléchargez FriTax, la déclaration d'impôt électronique du Service cantonal des contributions du canton de Fribourg",
+    "og_desc": "Téléchargez FriTax, la déclaration d'impôt électronique  du Service cantonal des contributions du canton de Fribourg"
   },
   {
     "token": "front",
@@ -30100,6 +30170,13 @@
     "og_desc": ""
   },
   {
+    "token": "gp-connect",
+    "homepage": "https://gpgui.com/",
+    "title": "GP Connect - Connect with confidence",
+    "meta_desc": "Connect to your GlobalProtect VPN on Windows, macOS, Linux, FreeBSD, and OpenBSD. Try GP Connect free for seven days.",
+    "og_desc": ""
+  },
+  {
     "token": "gpg-suite",
     "homepage": "https://gpgtools.org/",
     "title": "GPG Suite",
@@ -30781,6 +30858,13 @@
     "title": "Herdr: made for your agents, remade by them",
     "meta_desc": "Herdr is a native app for running coding agents. Your agent can change any part of it, from the sidebar to whole new panels. Close it and your agents keep working.",
     "og_desc": "Herdr is a native app for running coding agents. Your agent can change any part of it, from the sidebar to whole new panels. Close it and your agents keep working."
+  },
+  {
+    "token": "hermes-conduit",
+    "homepage": "https://hermesconduit.app/desktop/",
+    "title": "Hermes Agent for Mac, Windows and Linux: Conduit for desktop | Hermes Conduit",
+    "meta_desc": "Download Conduit for Mac, Windows and Linux: a free, open-source desktop app for Hermes Agent, with chats, bots, group chats, Quick Ask, voice and Conduit Studio.",
+    "og_desc": "Download Conduit for Mac, Windows and Linux: a free, open-source desktop app for Hermes Agent, with chats, bots, group chats, Quick Ask, voice and Conduit Studio."
   },
   {
     "token": "hermes-desktop",
@@ -34853,6 +34937,13 @@
     "og_desc": "Get all the power of a high-end studio mixing board, right inside your Mac!"
   },
   {
+    "token": "loopcraft",
+    "homepage": "https://github.com/storytold/loopcraft",
+    "title": "GitHub - storytold/loopcraft: LoopCraft: An open-source music production studio and beat maker written from scratch in pure Rust · GitHub",
+    "meta_desc": "LoopCraft: An open-source music production studio and beat maker written from scratch in pure Rust - storytold/loopcraft",
+    "og_desc": "LoopCraft: An open-source music production studio and beat maker written from scratch in pure Rust - storytold/loopcraft"
+  },
+  {
     "token": "losslesscut",
     "homepage": "https://github.com/mifi/lossless-cut",
     "title": "GitHub - mifi/lossless-cut: The swiss army knife of lossless video/audio editing · GitHub",
@@ -35593,6 +35684,13 @@
     "og_desc": "Automatically close unused apps on your Mac for better focus and efficiency."
   },
   {
+    "token": "magnitude",
+    "homepage": "https://magnitude.dev/",
+    "title": "Run powerful open models on the hardware you already own | Magnitude",
+    "meta_desc": "Magnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs.",
+    "og_desc": "Magnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs."
+  },
+  {
     "token": "magpie",
     "homepage": "https://usemagpie.ai/",
     "title": "magpie",
@@ -36039,6 +36137,13 @@
     "title": "GitHub - milisp/mcp-linker: mcp store manager, add & syncs MCP server configurations across clients like Claude code, Cursor💡mcphub · GitHub",
     "meta_desc": "mcp store manager, add & syncs MCP server configurations across clients like Claude code, Cursor💡mcphub - milisp/mcp-linker",
     "og_desc": "mcp store manager, add & syncs MCP server configurations across clients like Claude code, Cursor💡mcphub - milisp/mcp-linker"
+  },
+  {
+    "token": "mcpsafari",
+    "homepage": "https://github.com/Epistates/MCPSafari",
+    "title": "GitHub - Epistates/MCPSafari: MCPSafari: Native Safari MCP Server for AI Agents · GitHub",
+    "meta_desc": "MCPSafari: Native Safari MCP Server for AI Agents. Contribute to Epistates/MCPSafari development by creating an account on GitHub.",
+    "og_desc": "MCPSafari: Native Safari MCP Server for AI Agents. Contribute to Epistates/MCPSafari development by creating an account on GitHub."
   },
   {
     "token": "mcreator",
@@ -37990,6 +38095,13 @@
     "og_desc": "Get drivers, software, manual and other product support for your Canon Product."
   },
   {
+    "token": "myagents",
+    "homepage": "https://myagents.io/",
+    "title": "MyAgents - 开源 Agent 工作台与任务网络",
+    "meta_desc": "轻量开源（Apache-2.0）桌面 AI Agent 助理工作台与自主任务网络。支持 macOS 与 Windows，统一使用 Claude Code、Codex、Antigravity CLI 与 DeepSeek Harness，切换运行环境可一键接续上下文；提供本地条件脚本零 Token 空转监测、微信/飞书/钉钉/Telegram 统一主对话与 AgentNet 多设备组网。",
+    "og_desc": "轻量开源（Apache-2.0）桌面 AI Agent 助理工作台与自主任务网络。支持 macOS 与 Windows，统一使用 Claude Code、Codex、Antigravity CLI 与 DeepSeek Harness，切换运行环境可一键接续上下文；提供本地条件脚本零 Token 空转监测、微信/飞书/钉钉/Telegram 统一主对话与 AgentNet 多设备组网。"
+  },
+  {
     "token": "mycard",
     "homepage": "https://mycard.moe/",
     "title": "MyCard - 萌卡",
@@ -39346,6 +39458,20 @@
     "og_desc": "OmegaT is a free open-source translation memory application for professional translators written in Java."
   },
   {
+    "token": "omlx",
+    "homepage": "https://omlx.ai/",
+    "title": "oMLX - LLM inference, optimized for your Mac",
+    "meta_desc": "A native macOS inference server built on MLX. Paged SSD KV caching drops agent TTFT from 30-90s to under 5s. OpenAI & Anthropic compatible API for Apple Silicon.",
+    "og_desc": "Native macOS inference server built on MLX. Paged SSD KV caching, continuous batching, and drop-in API for Claude Code, OpenClaw, and Cursor."
+  },
+  {
+    "token": "omni",
+    "homepage": "https://hanxiao.io/omni/",
+    "title": "Omni: search your Mac by meaning",
+    "meta_desc": "A free, open source Mac app that finds files by what is in them: documents, code, photos, recordings and videos, in any language. It runs entirely on your Mac, and gives AI agents the same search over MCP and a command line.",
+    "og_desc": "Find documents, code, photos, recordings and videos by describing them. Free, open source, and entirely on your Mac."
+  },
+  {
     "token": "omnidisksweeper",
     "homepage": "https://www.omnigroup.com/more/",
     "title": "Forums",
@@ -39503,6 +39629,13 @@
     "title": "Titanium Software | Operating System Utilities for Mac - OnyX",
     "meta_desc": "OnyX is a multifunction utility that you can use to verify the startup disk and the structure of its system files, perform cleaning and computer maintenance tasks, uninstall applications, configure some hidden parameters of many Apple applications, and more.",
     "og_desc": ""
+  },
+  {
+    "token": "op-studio",
+    "homepage": "https://op.zseven.tech/",
+    "title": "OpenPencil - From Prompt to Editable Product UI",
+    "meta_desc": "Generate complete, multi-screen product interfaces on a live canvas. Refine every layer with AI, collaborate through agent teams and MCP, then export an editable design or code.",
+    "og_desc": "Generate complete, multi-screen interfaces on a live canvas, refine every layer with AI, and export an editable design or code."
   },
   {
     "token": "opal-app",
@@ -40773,6 +40906,13 @@
     "og_desc": "Download the Paperspace desktop app for Mac, Windows, or Linux. Enjoy increased performance and a seamless user experience."
   },
   {
+    "token": "paperweight",
+    "homepage": "https://www.paperweight.email/",
+    "title": "Manage Your Digital Footprint | Paperweight",
+    "meta_desc": "Take control of your personal data with Paperweight. Find forgotten accounts, unsubscribe in bulk and request data removal. Local-first and open source.",
+    "og_desc": "Take control of your personal data with Paperweight. Find forgotten accounts, unsubscribe in bulk and request data removal. Local-first and open source."
+  },
+  {
     "token": "papyrus",
     "homepage": "https://eclipse.org/papyrus/",
     "title": "Papyrus",
@@ -41362,6 +41502,13 @@
     "title": "Physics 101 - Praeter Software",
     "meta_desc": "",
     "og_desc": ""
+  },
+  {
+    "token": "pi-roam",
+    "homepage": "https://pi.dev/roam",
+    "title": "Pi Roam: craft anything, with anyone, anywhere",
+    "meta_desc": "Pi Roam is a shared space to craft software around the way you work, live and play, on your laptop, your phone or any device with a browser.",
+    "og_desc": "Pi Roam is a shared space to craft software around the way you work, live and play, on your laptop, your phone or any device with a browser."
   },
   {
     "token": "pia",
@@ -44154,6 +44301,13 @@
     "og_desc": "Remove image backgrounds automatically in 5 seconds with just one click. Don't spend hours manually picking pixels. Upload your photo now & see the magic."
   },
   {
+    "token": "removemacai",
+    "homepage": "https://github.com/omlahore/RemoveMacAI",
+    "title": "GitHub - omlahore/RemoveMacAI: Turn off Apple Intelligence and delete its models on your Mac. Optional tweaks for analytics, ads and pop-ups. A native app and CLI, and every change can be undone. · GitHub",
+    "meta_desc": "Turn off Apple Intelligence and delete its models on your Mac. Optional tweaks for analytics, ads and pop-ups. A native app and CLI, and every change can be undone. - omlahore/RemoveMacAI",
+    "og_desc": "Turn off Apple Intelligence and delete its models on your Mac. Optional tweaks for analytics, ads and pop-ups. A native app and CLI, and every change can be undone. - omlahore/RemoveMacAI"
+  },
+  {
     "token": "renameclick",
     "homepage": "https://rename.click/",
     "title": "LM Studio",
@@ -46462,6 +46616,13 @@
     "og_desc": ""
   },
   {
+    "token": "skyfall",
+    "homepage": "https://skyfallmac.github.io/",
+    "title": "Skyfall for macOS",
+    "meta_desc": "A local-first computer-use agent for macOS. Say or type what you want; Skyfall reads the screen, plans on your Mac and shows you the next action.",
+    "og_desc": "A local-first computer-use agent for macOS."
+  },
+  {
     "token": "skyfonts",
     "homepage": "https://skyfonts.com/",
     "title": "Font Management, Licensing & Typography Platform | Monotype",
@@ -47839,6 +48000,13 @@
     "title": "Stellarium Astronomy Software",
     "meta_desc": "Stellarium is a planetarium software that shows exactly what you see when you look up at the stars. It's easy to use, and free.",
     "og_desc": ""
+  },
+  {
+    "token": "stencil-tern",
+    "homepage": "https://stencil.so/tern",
+    "title": "Tern · Stencil",
+    "meta_desc": "Tern is an open-source native terminal from Stencil whose sessions outlive the window: shells, omp and browser panes keep running in a daemon, shared live across the Mac, iOS and a WebGPU browser tab, with git, SQLite, Jupyter, kanban, task-manager and screen-sharing blocks beside them.",
+    "og_desc": "Tern is an open-source native terminal from Stencil whose sessions outlive the window: shells, omp and browser panes keep running in a daemon, shared live across the Mac, iOS and a WebGPU browser tab, with git, SQLite, Jupyter, kanban, task-manager and screen-sharing blocks beside them."
   },
   {
     "token": "stillcolor",
