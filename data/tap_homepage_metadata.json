@@ -632,6 +632,13 @@
     "meta_desc": "Open Source, Google Zanzibar-inspired database for scalably storing and querying fine-grained authorization data - authzed/spicedb",
     "og_desc": "Open Source, Google Zanzibar-inspired database for scalably storing and querying fine-grained authorization data - authzed/spicedb"
   },
+  "authzed/tap/spicedb@1.58.0": {
+    "token": "authzed/tap/spicedb@1.58.0",
+    "homepage": "https://github.com/authzed/spicedb",
+    "title": "GitHub - authzed/spicedb: Open Source, Google Zanzibar-inspired database for scalably storing and querying fine-grained authorization data · GitHub",
+    "meta_desc": "Open Source, Google Zanzibar-inspired database for scalably storing and querying fine-grained authorization data - authzed/spicedb",
+    "og_desc": "Open Source, Google Zanzibar-inspired database for scalably storing and querying fine-grained authorization data - authzed/spicedb"
+  },
   "automic-vault/isotopes/automic-vault": {
     "token": "automic-vault/isotopes/automic-vault",
     "homepage": "https://www.automicvault.com/",
@@ -3326,6 +3333,13 @@
     "meta_desc": "A lightweight, read-only iBroadcast desktop player - cyberdeliaAI/tagcast-lite",
     "og_desc": "A lightweight, read-only iBroadcast desktop player - cyberdeliaAI/tagcast-lite"
   },
+  "cyberdeliaai/apps/tweeblad": {
+    "token": "cyberdeliaai/apps/tweeblad",
+    "homepage": "https://github.com/cyberdeliaAI/tweeblad-releases",
+    "title": "GitHub - cyberdeliaAI/tweeblad-releases: Downloads of Tweeblad, a personal agenda for the Mac. Your day, on two pages. · GitHub",
+    "meta_desc": "Downloads of Tweeblad, a personal agenda for the Mac. Your day, on two pages. - cyberdeliaAI/tweeblad-releases",
+    "og_desc": "Downloads of Tweeblad, a personal agenda for the Mac. Your day, on two pages. - cyberdeliaAI/tweeblad-releases"
+  },
   "cyberlesterr/antify/antify": {
     "token": "cyberlesterr/antify/antify",
     "homepage": "https://antifyapp.com",
@@ -3888,6 +3902,13 @@
   },
   "docker/tap/sbx@0.56.0": {
     "token": "docker/tap/sbx@0.56.0",
+    "homepage": "https://github.com/docker/sbx-releases",
+    "title": "GitHub - docker/sbx-releases: Docker Sandboxes run AI coding agents in isolated environments on your machine or on Docker-managed cloud infrastructure · GitHub",
+    "meta_desc": "Docker Sandboxes run AI coding agents in isolated environments on your machine or on Docker-managed cloud infrastructure - docker/sbx-releases",
+    "og_desc": "Docker Sandboxes run AI coding agents in isolated environments on your machine or on Docker-managed cloud infrastructure - docker/sbx-releases"
+  },
+  "docker/tap/sbx@0.57.0": {
+    "token": "docker/tap/sbx@0.57.0",
     "homepage": "https://github.com/docker/sbx-releases",
     "title": "GitHub - docker/sbx-releases: Docker Sandboxes run AI coding agents in isolated environments on your machine or on Docker-managed cloud infrastructure · GitHub",
     "meta_desc": "Docker Sandboxes run AI coding agents in isolated environments on your machine or on Docker-managed cloud infrastructure - docker/sbx-releases",
@@ -4578,6 +4599,13 @@
     "meta_desc": "Quick Look previews and thumbnails for EPS files on macOS.",
     "og_desc": "Quick Look previews and thumbnails for EPS files on macOS."
   },
+  "flewgg/tap/flew-splice": {
+    "token": "flewgg/tap/flew-splice",
+    "homepage": "https://flew.gg/splice",
+    "title": "Splice - Inline Emoji Autocomplete and GIFs for Mac",
+    "meta_desc": "Type : and a word in any Mac app and matching emoji appear at your cursor. Kaomoji, symbols and GIF search too, with your own keywords. Try it free.",
+    "og_desc": "Type : and a word in any Mac app and matching emoji appear at your cursor. Kaomoji, symbols and GIF search too, with your own keywords. Try it free."
+  },
   "flewgg/tap/shear": {
     "token": "flewgg/tap/shear",
     "homepage": "https://flew.gg/shear",
@@ -4741,6 +4769,13 @@
   },
   "gerlero/openfoam/openfoam@2606": {
     "token": "gerlero/openfoam/openfoam@2606",
+    "homepage": "https://github.com/gerlero/openfoam-app/",
+    "title": "GitHub - gerlero/openfoam-app: 🖥️ Native OpenFOAM for macOS · GitHub",
+    "meta_desc": "🖥️ Native OpenFOAM for macOS. Contribute to gerlero/openfoam-app development by creating an account on GitHub.",
+    "og_desc": "🖥️ Native OpenFOAM for macOS. Contribute to gerlero/openfoam-app development by creating an account on GitHub."
+  },
+  "gerlero/openfoam/openfoam@2612": {
+    "token": "gerlero/openfoam/openfoam@2612",
     "homepage": "https://github.com/gerlero/openfoam-app/",
     "title": "GitHub - gerlero/openfoam-app: 🖥️ Native OpenFOAM for macOS · GitHub",
     "meta_desc": "🖥️ Native OpenFOAM for macOS. Contribute to gerlero/openfoam-app development by creating an account on GitHub.",
@@ -5728,6 +5763,20 @@
     "title": "Verso for Immich: your Immich library in a native app on the iPhone, the iPad, the Apple TV, the Mac and Linux",
     "meta_desc": "Verso is a native app for a self-hosted Immich library on the iPhone, the iPad, the Apple TV, the Mac and the Linux desktop: browse, search, organise and share it, back your phone up to it, and keep the whole library as a drive in Files or Finder. Free and MIT licensed. Unofficial and independent.",
     "og_desc": "Your Immich library in a native app on the iPhone, the iPad, the Apple TV, the Mac and the Linux desktop. Unofficial and independent."
+  },
+  "jakobhviid/tap/vox-nubis": {
+    "token": "jakobhviid/tap/vox-nubis",
+    "homepage": "https://github.com/jakobhviid/vox-nubis",
+    "title": "GitHub - jakobhviid/vox-nubis: Vox Nubis for Nextcloud Talk: a native client for Talk's chat and calls on GNOME and the Mac, on one Rust core. Unofficial. · GitHub",
+    "meta_desc": "Vox Nubis for Nextcloud Talk: a native client for Talk's chat and calls on GNOME and the Mac, on one Rust core. Unofficial. - jakobhviid/vox-nubis",
+    "og_desc": "Vox Nubis for Nextcloud Talk: a native client for Talk's chat and calls on GNOME and the Mac, on one Rust core. Unofficial. - jakobhviid/vox-nubis"
+  },
+  "jakobhviid/tap/vox-nubis@beta": {
+    "token": "jakobhviid/tap/vox-nubis@beta",
+    "homepage": "https://github.com/jakobhviid/vox-nubis",
+    "title": "GitHub - jakobhviid/vox-nubis: Vox Nubis for Nextcloud Talk: a native client for Talk's chat and calls on GNOME and the Mac, on one Rust core. Unofficial. · GitHub",
+    "meta_desc": "Vox Nubis for Nextcloud Talk: a native client for Talk's chat and calls on GNOME and the Mac, on one Rust core. Unofficial. - jakobhviid/vox-nubis",
+    "og_desc": "Vox Nubis for Nextcloud Talk: a native client for Talk's chat and calls on GNOME and the Mac, on one Rust core. Unofficial. - jakobhviid/vox-nubis"
   },
   "jandedobbeleer/oh-my-posh/oh-my-posh": {
     "token": "jandedobbeleer/oh-my-posh/oh-my-posh",
@@ -6995,6 +7044,13 @@
     "meta_desc": "Open-source desktop app that runs Claude Code, GitHub Copilot CLI, Antigravity, Grok Build, Pi, Kimi Code and OpenCode as tasks on one kanban board: a git branch per task, plan first, AI review, and every agent's tokens and quota in one place. Local, no API keys.",
     "og_desc": "Open-source desktop app that runs Claude Code, GitHub Copilot CLI, Antigravity, Grok Build, Pi, Kimi Code and OpenCode as tasks on one kanban board: a git branch per task, plan first, AI review, and every agent's tokens and quota in one place. Local, no API keys."
   },
+  "lzhgus/tap/daydreamer": {
+    "token": "lzhgus/tap/daydreamer",
+    "homepage": "https://github.com/lzhgus/daydreamer",
+    "title": "GitHub - lzhgus/daydreamer: Open-source macOS eye-care & focus suite - smart breaks, tactile paper texture, ambient desk lamp, and GPU Metal rest scenes. · GitHub",
+    "meta_desc": "Open-source macOS eye-care & focus suite - smart breaks, tactile paper texture, ambient desk lamp, and GPU Metal rest scenes. - lzhgus/daydreamer",
+    "og_desc": "Open-source macOS eye-care & focus suite - smart breaks, tactile paper texture, ambient desk lamp, and GPU Metal rest scenes. - lzhgus/daydreamer"
+  },
   "lzhgus/tap/menubloom": {
     "token": "lzhgus/tap/menubloom",
     "homepage": "https://menubloom.lzhgus.com/",
@@ -7700,6 +7756,13 @@
     "meta_desc": "macOS text snippet expander. Contribute to mikker/Poof development by creating an account on GitHub.",
     "og_desc": "macOS text snippet expander. Contribute to mikker/Poof development by creating an account on GitHub."
   },
+  "mikker/tap/superego": {
+    "token": "mikker/tap/superego",
+    "homepage": "https://githubnext.github.io/superego/",
+    "title": "Superego",
+    "meta_desc": "A desktop app for working with coding agents on macOS, Linux and Windows: tell a project what you want, and it splits the work across agents in their own git worktrees, asks when it needs you, and merges what's done.",
+    "og_desc": "A desktop app for working with coding agents on macOS, Linux and Windows: tell a project what you want, and it splits the work across agents in their own git worktrees, asks when it needs you, and merges what's done."
+  },
   "mikker/tap/wt": {
     "token": "mikker/tap/wt",
     "homepage": "https://github.com/mikker/wt",
@@ -7723,6 +7786,20 @@
   },
   "mnemon-dev/tap/mnemon": {
     "token": "mnemon-dev/tap/mnemon",
+    "homepage": "https://github.com/mnemon-dev/mnemon",
+    "title": "GitHub - mnemon-dev/mnemon: LLM-supervised persistent memory for AI agents - graph-based recall, cross-session knowledge, single binary. Works with DeepSeek Harness, Claude Code, OpenClaw, and any agent runtime. · GitHub",
+    "meta_desc": "LLM-supervised persistent memory for AI agents - graph-based recall, cross-session knowledge, single binary. Works with DeepSeek Harness, Claude Code, OpenClaw, and any agent runtime. - mnemon-dev/mnemon",
+    "og_desc": "LLM-supervised persistent memory for AI agents - graph-based recall, cross-session knowledge, single binary. Works with DeepSeek Harness, Claude Code, OpenClaw, and any agent runtime. - mnemon-dev/..."
+  },
+  "mnemon-dev/tap/mnemon-horizon": {
+    "token": "mnemon-dev/tap/mnemon-horizon",
+    "homepage": "https://github.com/mnemon-dev/mnemon",
+    "title": "GitHub - mnemon-dev/mnemon: LLM-supervised persistent memory for AI agents - graph-based recall, cross-session knowledge, single binary. Works with DeepSeek Harness, Claude Code, OpenClaw, and any agent runtime. · GitHub",
+    "meta_desc": "LLM-supervised persistent memory for AI agents - graph-based recall, cross-session knowledge, single binary. Works with DeepSeek Harness, Claude Code, OpenClaw, and any agent runtime. - mnemon-dev/mnemon",
+    "og_desc": "LLM-supervised persistent memory for AI agents - graph-based recall, cross-session knowledge, single binary. Works with DeepSeek Harness, Claude Code, OpenClaw, and any agent runtime. - mnemon-dev/..."
+  },
+  "mnemon-dev/tap/mnemon-index": {
+    "token": "mnemon-dev/tap/mnemon-index",
     "homepage": "https://github.com/mnemon-dev/mnemon",
     "title": "GitHub - mnemon-dev/mnemon: LLM-supervised persistent memory for AI agents - graph-based recall, cross-session knowledge, single binary. Works with DeepSeek Harness, Claude Code, OpenClaw, and any agent runtime. · GitHub",
     "meta_desc": "LLM-supervised persistent memory for AI agents - graph-based recall, cross-session knowledge, single binary. Works with DeepSeek Harness, Claude Code, OpenClaw, and any agent runtime. - mnemon-dev/mnemon",
@@ -8265,6 +8342,13 @@
     "meta_desc": "CLI tools for Atlassian products and capabilities. Contribute to open-cli-collective/atlassian-cli development by creating an account on GitHub.",
     "og_desc": "CLI tools for Atlassian products and capabilities. Contribute to open-cli-collective/atlassian-cli development by creating an account on GitHub."
   },
+  "open-cli-collective/tap/mac-relay": {
+    "token": "open-cli-collective/tap/mac-relay",
+    "homepage": "https://github.com/open-cli-collective/mac-relay",
+    "title": "GitHub - open-cli-collective/mac-relay: On-demand macOS GitHub Actions runners in disposable Apple Silicon VMs, controlled from the menu bar. · GitHub",
+    "meta_desc": "On-demand macOS GitHub Actions runners in disposable Apple Silicon VMs, controlled from the menu bar. - open-cli-collective/mac-relay",
+    "og_desc": "On-demand macOS GitHub Actions runners in disposable Apple Silicon VMs, controlled from the menu bar. - open-cli-collective/mac-relay"
+  },
   "open-cli-collective/tap/newrelic-cli": {
     "token": "open-cli-collective/tap/newrelic-cli",
     "homepage": "https://github.com/open-cli-collective/newrelic-cli",
@@ -8486,6 +8570,11 @@
     "title": "Collect - Open Foris",
     "meta_desc": "Open Foris unites communities and practitioners with open-source tools, making forest and land monitoring accessible, transparent, and collaborative for people and the planet",
     "og_desc": ""
+  },
+  "open-tap/casks/pass-simple": {
+    "token": "open-tap/casks/pass-simple",
+    "homepage": "https://sourceforge.net/projects/pass-simple/",
+    "error": "HTTP 403"
   },
   "open-tap/casks/piliplus": {
     "token": "open-tap/casks/piliplus",
@@ -12627,6 +12716,13 @@
     "meta_desc": "Shadowsocks GUI application made for Ubuntu / Mac / Win users and powered by Electron. - nojsja/shadowsocks-electron",
     "og_desc": "Shadowsocks GUI application made for Ubuntu / Mac / Win users and powered by Electron. - nojsja/shadowsocks-electron"
   },
+  "romankurnovskii/awesome-brew/snapapp": {
+    "token": "romankurnovskii/awesome-brew/snapapp",
+    "homepage": "https://snapapp.im/",
+    "title": "SnapApp: Free Snipping Tool for Mac with Annotations and OCR",
+    "meta_desc": "SnapApp is a native snipping tool for Mac: capture any area with one shortcut and mark it up with arrows, shapes and text for free. Pro adds blur, solid redaction, numbered steps and offline OCR, as a subscription or one Lifetime payment.",
+    "og_desc": "SnapApp is a native snipping tool for Mac: capture any area with one shortcut and mark it up with arrows, shapes and text for free. Pro adds blur, solid redaction, numbered steps and offline OCR, as a subscription or one Lifetime payment."
+  },
   "romankurnovskii/awesome-brew/sqlectron-gui-arm": {
     "token": "romankurnovskii/awesome-brew/sqlectron-gui-arm",
     "homepage": "https://github.com/sqlectron/sqlectron-gui",
@@ -12710,6 +12806,11 @@
     "title": "GitHub - Conxt/WindowGlue: A simple macOS menu bar utility that lets you glue two windows together so that they behave (mostly) as one. · GitHub",
     "meta_desc": "A simple macOS menu bar utility that lets you glue two windows together so that they behave (mostly) as one. - Conxt/WindowGlue",
     "og_desc": "A simple macOS menu bar utility that lets you glue two windows together so that they behave (mostly) as one. - Conxt/WindowGlue"
+  },
+  "romankurnovskii/awesome-brew/yap": {
+    "token": "romankurnovskii/awesome-brew/yap",
+    "homepage": "https://yapapp.cc/mac",
+    "error": "HTTP 429"
   },
   "romankurnovskii/awesome-brew/youtube-music-arm": {
     "token": "romankurnovskii/awesome-brew/youtube-music-arm",
@@ -14059,6 +14160,13 @@
     "meta_desc": "Powerful menu bar manager for macOS. Contribute to teddychan/ice-2-macos development by creating an account on GitHub.",
     "og_desc": "Powerful menu bar manager for macOS. Contribute to teddychan/ice-2-macos development by creating an account on GitHub."
   },
+  "teddychan/tap/orca-needs-you": {
+    "token": "teddychan/tap/orca-needs-you",
+    "homepage": "https://github.com/teddychan/orca-needs-you-macos",
+    "title": "GitHub - teddychan/orca-needs-you-macos · GitHub",
+    "meta_desc": "Contribute to teddychan/orca-needs-you-macos development by creating an account on GitHub.",
+    "og_desc": "Contribute to teddychan/orca-needs-you-macos development by creating an account on GitHub."
+  },
   "teddychan/tap/spectacle-2": {
     "token": "teddychan/tap/spectacle-2",
     "homepage": "https://github.com/teddychan/spectacle-2-macos",
@@ -14673,6 +14781,16 @@
     "meta_desc": "Easily tweak your PHP code",
     "og_desc": ""
   },
+  "ublue-os/experimental-tap/blender-linux": {
+    "token": "ublue-os/experimental-tap/blender-linux",
+    "homepage": "https://www.blender.org/",
+    "error": "HTTP 403"
+  },
+  "ublue-os/experimental-tap/blender-linux@lts": {
+    "token": "ublue-os/experimental-tap/blender-linux@lts",
+    "homepage": "https://www.blender.org/",
+    "error": "HTTP 403"
+  },
   "ublue-os/experimental-tap/chatgpt-linux": {
     "token": "ublue-os/experimental-tap/chatgpt-linux",
     "homepage": "https://chatgpt.com/",
@@ -15119,6 +15237,13 @@
     "meta_desc": "",
     "og_desc": ""
   },
+  "veridynn/tap/tapstick": {
+    "token": "veridynn/tap/tapstick",
+    "homepage": "https://github.com/veridynn/tapstick",
+    "title": "GitHub - veridynn/tapstick: macOS menu bar app that swaps the cursor for a comic pointer that taps on every click · GitHub",
+    "meta_desc": "macOS menu bar app that swaps the cursor for a comic pointer that taps on every click - veridynn/tapstick",
+    "og_desc": "macOS menu bar app that swaps the cursor for a comic pointer that taps on every click - veridynn/tapstick"
+  },
   "viarotel-org/escrcpy/escrcpy": {
     "token": "viarotel-org/escrcpy/escrcpy",
     "homepage": "https://github.com/viarotel-org/escrcpy",
@@ -15258,6 +15383,13 @@
     "title": "GitHub - xiaolai/cubus · GitHub",
     "meta_desc": "Contribute to xiaolai/cubus development by creating an account on GitHub.",
     "og_desc": "Contribute to xiaolai/cubus development by creating an account on GitHub."
+  },
+  "xiaolai/tap/faber": {
+    "token": "xiaolai/tap/faber",
+    "homepage": "https://github.com/xiaolai/faber",
+    "title": "GitHub - xiaolai/faber: CLI-first cross-platform UI verification, live VM/device workbench, and 7-OS design conformance engine · GitHub",
+    "meta_desc": "CLI-first cross-platform UI verification, live VM/device workbench, and 7-OS design conformance engine - xiaolai/faber",
+    "og_desc": "CLI-first cross-platform UI verification, live VM/device workbench, and 7-OS design conformance engine - xiaolai/faber"
   },
   "xiaolai/tap/gravitas": {
     "token": "xiaolai/tap/gravitas",
