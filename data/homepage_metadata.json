@@ -8514,6 +8514,13 @@
     "og_desc": ""
   },
   {
+    "token": "druva-insync",
+    "homepage": "https://www.druva.com/",
+    "title": "Druva Resilience Cloud | Fully Managed SaaS Platform | Druva",
+    "meta_desc": "Druva's AI-powered, cloud-native SaaS platform delivers data security, identity resilience, backup protection, and fast ransomware recovery. Try it today!",
+    "og_desc": "Druva's AI-powered, cloud-native SaaS platform delivers data security, identity resilience, backup protection, and fast ransomware recovery. Try it today!"
+  },
+  {
     "token": "ds4-control",
     "homepage": "https://github.com/notatestuser/ds4-control",
     "title": "GitHub - notatestuser/ds4-control: macOS menubar app for fast local DeepSeek V4 Pro/Flash, with 1M context. · GitHub",
@@ -9334,6 +9341,13 @@
     "title": "Empoche on Pinterest",
     "meta_desc": "Empoche combines automatic time-tracking with task and project management. See where your time goes, where you loose it and how to improve your productivity",
     "og_desc": "Empoche combines automatic time-tracking with task and project management. See where your time goes, where you loose it and how to improve your productivity"
+  },
+  {
+    "token": "empryo",
+    "homepage": "https://empryo.com/",
+    "title": "Empryo | AI coding harness for your subscription and your phone",
+    "meta_desc": "Run many coding agents at once on the subscription you already pay for, and control them from your phone. An AI coding harness for macOS, Windows and Linux.",
+    "og_desc": "Run many coding agents at once on the subscription you already pay for, and control them from your phone. An AI coding harness for macOS, Windows and Linux."
   },
   {
     "token": "enclave",
@@ -29705,6 +29719,13 @@
     "og_desc": ""
   },
   {
+    "token": "githalo",
+    "homepage": "https://github.com/chobitsX/githalo",
+    "title": "GitHub - chobitsX/githalo: A fast, open-source Git client built with Rust & GPUI. Automatic nested repository discovery, multi-repo workspaces, cross-repository search, and visual diffs. Windows, macOS & Linux. · GitHub",
+    "meta_desc": "A fast, open-source Git client built with Rust & GPUI. Automatic nested repository discovery, multi-repo workspaces, cross-repository search, and visual diffs. Windows, macOS & Linux. - chobitsX/githalo",
+    "og_desc": "A fast, open-source Git client built with Rust &amp; GPUI. Automatic nested repository discovery, multi-repo workspaces, cross-repository search, and visual diffs. Windows, macOS &amp; Linux. - cho..."
+  },
+  {
     "token": "github",
     "homepage": "https://desktop.github.com/",
     "title": "GitHub Desktop | Simple collaboration from your desktop · GitHub",
@@ -44909,6 +44930,13 @@
     "title": "Rolisteam - The virtual table for your TTRPG sessions.",
     "meta_desc": "Rolisteam is virtual table for TTRPG.",
     "og_desc": "Rolisteam is virtual table for TTRPG."
+  },
+  {
+    "token": "rooftop",
+    "homepage": "https://rooftop.gg/",
+    "title": "Rooftop · Just you, your friends, and voice",
+    "meta_desc": "Free voice, chat, and up to 1440p 60 fps screen share with no paywall, end-to-end encryption, local AI mic, and native apps + browser.",
+    "og_desc": "Up to 1440p 60 fps screen share with no paywall, native apps, end-to-end encryption, local AI mic, one link to join."
   },
   {
     "token": "roon",
