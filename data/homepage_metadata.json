@@ -7705,6 +7705,13 @@
     "og_desc": "The Dialpad App is available on iOS, Android, Chrome, and as an Extension. Download the app on any device and work the way you feel most comfortable!"
   },
   {
+    "token": "dictator",
+    "homepage": "https://macos.telegram.org/dictator/",
+    "title": "Dictator for macOS",
+    "meta_desc": "Dictator is an AI agent for Telegram and your Mac. It runs in its own Linux machine, works with your apps and types what you say.",
+    "og_desc": ""
+  },
+  {
     "token": "dictionaries",
     "homepage": "https://dictionaries.io/",
     "title": "Dictionaries for Mac",
@@ -9948,6 +9955,13 @@
     "title": "Podium",
     "meta_desc": "Build faster with AI coding agents. Factory Droids automate coding, testing, and deployment for startups and enterprises.",
     "og_desc": "Build faster with AI coding agents. Factory Droids automate coding, testing, and deployment for startups and enterprises."
+  },
+  {
+    "token": "fanbar",
+    "homepage": "https://getfanbar.com/",
+    "title": "FanBar - Free, Open-Source Mac Fan Control",
+    "meta_desc": "FanBar is a free, open-source Mac fan control app for the menu bar. Monitor temperatures and fan speeds, set a fixed RPM, or create temperature-based fan curves.",
+    "og_desc": "Free, open-source Mac fan control from the menu bar, with live temperatures, fixed RPM, and editable temperature-based fan curves."
   },
   {
     "token": "fanny",
@@ -29467,6 +29481,13 @@
     "og_desc": ""
   },
   {
+    "token": "geospoof-gps",
+    "homepage": "https://geospoof.com/gps",
+    "title": "Download GeoSpoof GPS for Mac and Windows",
+    "meta_desc": "GeoSpoof GPS is a Mac and Windows app that sets your connected iPhone's real GPS location to match your spoofed location. Free to download, no account needed.",
+    "og_desc": "GeoSpoof GPS is a Mac and Windows app that sets your connected iPhone's real GPS location to match your spoofed location. Free to download, no account needed."
+  },
+  {
     "token": "geotag",
     "homepage": "https://www.snafu.org/GeoTag/",
     "title": "GeoTag: A macOS Application to tag photo locations",
@@ -35684,6 +35705,13 @@
     "og_desc": "Run AI coding agents autonomously for days."
   },
   {
+    "token": "magic-switch",
+    "homepage": "https://github.com/MegaManSec/magic-switch",
+    "title": "GitHub - MegaManSec/magic-switch: Magic Switch is a simple macOS menu bar utility that lets you quickly (and securely) switch Magic Keyboard, Magic Trackpad, Magic Mouse, and other Bluetooth peripherals between Macs with one click. · GitHub",
+    "meta_desc": "Magic Switch is a simple macOS menu bar utility that lets you quickly (and securely) switch Magic Keyboard, Magic Trackpad, Magic Mouse, and other Bluetooth peripherals between Macs with one click. - MegaManSec/magic-switch",
+    "og_desc": "Magic Switch is a simple macOS menu bar utility that lets you quickly (and securely) switch Magic Keyboard, Magic Trackpad, Magic Mouse, and other Bluetooth peripherals between Macs with one click...."
+  },
+  {
     "token": "magicavoxel",
     "homepage": "https://ephtracy.github.io/",
     "title": "MagicaVoxel",
@@ -39764,6 +39792,13 @@
     "og_desc": ""
   },
   {
+    "token": "openbot",
+    "homepage": "https://openbot.run/",
+    "title": "OpenBot: Run a team of AI agents on your computer",
+    "meta_desc": "A free desktop app that runs AI agents as a team on your own computer, with the ChatGPT, Claude, Gemini or Grok plan you already pay for, or your own model.",
+    "og_desc": "A free desktop app that runs AI agents as a team on your own computer, with the ChatGPT, Claude, Gemini or Grok plan you already pay for, or your own model."
+  },
+  {
     "token": "opencat",
     "homepage": "https://opencat.app/",
     "title": "OpenCat - ChatGPT app client for Mac/iOS/iPad",
@@ -41822,6 +41857,13 @@
     "title": "PixiEditor",
     "meta_desc": "PixiEditor is a free and open-source universal 2D graphics editor, powered by innovative Node Graph workflow. Create vectors, edit photos, design graphics, make pixel art and animate - all in one app!",
     "og_desc": "PixiEditor is a free and open-source universal 2D graphics editor, powered by innovative Node Graph workflow. Create vectors, edit photos, design graphics, make pixel art and animate - all in one app!"
+  },
+  {
+    "token": "pixivbiu-app",
+    "homepage": "https://biu.tls.moe/",
+    "title": "PixivBiu - Open-source Pixiv browser & downloader",
+    "meta_desc": "PixivBiu is a free, open-source Pixiv browser and downloader. Sort by popularity without Premium, download in bulk, and let scheduled tasks fetch new works. Desktop apps, or deploy with Docker.",
+    "og_desc": "PixivBiu is a free, open-source Pixiv browser and downloader. Sort by popularity without Premium, download in bulk, and let scheduled tasks fetch new works. Desktop apps, or deploy with Docker."
   },
   {
     "token": "pixpin",
