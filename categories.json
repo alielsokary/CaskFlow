@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedDate": "2026-12-26",
-  "totalCasks": 5149,
+  "generatedDate": "2026-12-27",
+  "totalCasks": 5155,
   "categories": {
     "developerTools": {
       "displayName": "Developer Tools",
@@ -4984,6 +4984,12 @@
       "primary": "communication",
       "secondary": []
     },
+    "dictator": {
+      "primary": "productivity",
+      "secondary": [
+        "ai"
+      ]
+    },
     "dictionaries": {
       "primary": "productivity",
       "secondary": []
@@ -6360,6 +6366,12 @@
         "ai"
       ]
     },
+    "fanbar": {
+      "primary": "menuBar",
+      "secondary": [
+        "utilities"
+      ]
+    },
     "fanny": {
       "primary": "menuBar",
       "secondary": []
@@ -7499,6 +7511,12 @@
     "geomap": {
       "primary": "scienceEducation",
       "secondary": []
+    },
+    "geospoof-gps": {
+      "primary": "menuBar",
+      "secondary": [
+        "utilities"
+      ]
     },
     "geotag": {
       "primary": "designGraphics",
@@ -11530,6 +11548,12 @@
         "ai"
       ]
     },
+    "magic-switch": {
+      "primary": "menuBar",
+      "secondary": [
+        "utilities"
+      ]
+    },
     "magicavoxel": {
       "primary": "designGraphics",
       "secondary": []
@@ -14161,6 +14185,13 @@
         "utilities"
       ]
     },
+    "openbot": {
+      "primary": "productivity",
+      "secondary": [
+        "ai",
+        "developerTools"
+      ]
+    },
     "opencat": {
       "primary": "productivity",
       "secondary": [
@@ -15482,6 +15513,12 @@
     "pixieditor": {
       "primary": "designGraphics",
       "secondary": []
+    },
+    "pixivbiu-app": {
+      "primary": "designGraphics",
+      "secondary": [
+        "utilities"
+      ]
     },
     "pixpin": {
       "primary": "utilities",
