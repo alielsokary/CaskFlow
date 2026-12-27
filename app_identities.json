@@ -54767,6 +54767,159 @@
           "reason": "unreadable Info.plist: ExpatError"
         }
       ]
+    },
+    "pixivbiu-app": {
+      "caskVersion": "3.3.0",
+      "sourceURL": "https://github.com/txperl/PixivBiu/releases/download/v3.3.0/PixivBiu-Desktop-3.3.0-darwin-arm64.dmg",
+      "artifactSHA256": "b399d847839d07459fe9640f29e9556a18798f77922065cc1ea65bc24dead7d5",
+      "apps": [
+        {
+          "bundleName": "PixivBiu.app",
+          "bundleIdentifier": "moe.tls.pixivbiu"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "magic-switch": {
+      "caskVersion": "3.5.1",
+      "sourceURL": "https://github.com/MegaManSec/magic-switch/releases/download/v3.5.1/app.zip",
+      "artifactSHA256": "da7531ff28941f69afc5965cc432f64e21a6073852170c4ee6910189f81786e7",
+      "apps": [
+        {
+          "bundleName": "Magic Switch.app",
+          "bundleIdentifier": "com.megamansec.magic-switch"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "geospoof-gps": {
+      "caskVersion": "0.2.4",
+      "sourceURL": "https://cdn.geospoof.com/gps/GeoSpoof-GPS-v0.2.4.dmg",
+      "artifactSHA256": "0141eeb54f8997125c9b98eda938f94d7517b78d5cdd7077195d05624638bd1d",
+      "apps": [
+        {
+          "bundleName": "GeoSpoof GPS.app",
+          "bundleIdentifier": "com.moonloaf.geospoof.gps"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "empryo": {
+      "caskVersion": "4.2.2",
+      "sourceURL": "https://dl.empryo.com/v4.2.2/Empryo-4.2.2-mac-arm64.dmg",
+      "artifactSHA256": "1ba41522aa4d3c233ae56c4634b7421c4401e6a34165956a6ca8ce20e1847e26",
+      "apps": [
+        {
+          "bundleName": "Empryo.app",
+          "bundleIdentifier": "dev.empryo.desktop"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "githalo": {
+      "caskVersion": "0.10.20",
+      "sourceURL": "https://github.com/chobitsX/githalo/releases/download/v0.10.20/GitHalo-0.10.20-macos-arm64.dmg",
+      "artifactSHA256": "4dd0a9996fc7b527c98e5d6719bfece699575ab831caf181d2a279c8ae81b7d5",
+      "apps": [
+        {
+          "bundleName": "GitHalo.app",
+          "bundleIdentifier": "dev.githalo.app"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "druva-insync": {
+      "caskVersion": "8.2.1,111006",
+      "sourceURL": "https://downloads.druva.com/downloads/inSync/MAC/8.2.1/inSync-8.2.1-r111006.dmg",
+      "artifactSHA256": "2ef80d94ab158a097d9d8c3eeb02b7cfc7a17dfa68ced3109d4ea6a06bc5200f",
+      "apps": [],
+      "extractionVersion": 5,
+      "diagnostics": [
+        {
+          "artifact": "Distribution",
+          "reason": "package selection requires installed receipt verification",
+          "element": "script",
+          "attributes": {}
+        }
+      ],
+      "packageCandidates": [
+        {
+          "bundleName": "Druva inSync.app",
+          "bundleIdentifier": "com.druva.inSync",
+          "packageIdentifier": "com.druva.inSync.pkg",
+          "installedPath": "/Applications/Druva inSync.app"
+        }
+      ]
+    },
+    "openbot": {
+      "caskVersion": "0.96.7",
+      "sourceURL": "https://github.com/openbot-hub/openbot/releases/download/v0.96.7/OpenBot-0.96.7-arm64.dmg",
+      "artifactSHA256": "379e98f7b0e14495527fc4880ae2a2a841e0fa4ee8f5a46552a820d968b38ea1",
+      "apps": [
+        {
+          "bundleName": "OpenBot.app",
+          "bundleIdentifier": "app.openbot.desktop"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "mcbopomofo": {
+      "caskVersion": "3.1.1,2510",
+      "sourceURL": "https://github.com/openvanilla/McBopomofo/releases/download/3.1.1/McBopomofo-Installer-3.1.1.zip",
+      "artifactSHA256": "7e6ae8b717d2c36cbd11a4ad0d23cb8dbaeb6b9e6c48b2de1c4f83655203827a",
+      "apps": [],
+      "extractionVersion": 5,
+      "diagnostics": [
+        {
+          "artifact": "mcbopomofo",
+          "reason": "no supported application bundles in declared artifacts"
+        }
+      ]
+    },
+    "dictator": {
+      "caskVersion": "5055",
+      "sourceURL": "https://mac-updates.telegram.org/updates/Dictator-5055.dmg",
+      "artifactSHA256": "d0a73de165d094b76c1953dac739069439da5e2f6b55d5a6a02aad24757d1ce7",
+      "apps": [
+        {
+          "bundleName": "Dictator.app",
+          "bundleIdentifier": "org.telegram.agent-harness"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "rooftop": {
+      "caskVersion": "3581.0.0",
+      "sourceURL": "https://dl.rooftop.gg/rooftop-3581.0.0-mac-arm64.zip",
+      "artifactSHA256": "cc1913cb8101ede6b9b3aef860afe6553545e6a3b111a1cc5a8c8a177e5c614e",
+      "apps": [
+        {
+          "bundleName": "Rooftop.app",
+          "bundleIdentifier": "gg.rooftop.Rooftop"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "fanbar": {
+      "caskVersion": "0.16.0",
+      "sourceURL": "https://github.com/helson-lin/FanBar/releases/download/v0.16.0/FanBar-0.16.0.dmg",
+      "artifactSHA256": "8563b8436c8456cdba73718dd07affbefaa7d6fe1efa195600511f74ac3cf7b5",
+      "apps": [
+        {
+          "bundleName": "FanBar.app",
+          "bundleIdentifier": "local.fanbar.app"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     }
   }
 }
