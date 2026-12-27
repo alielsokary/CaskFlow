@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedDate": "2026-12-14",
+  "generatedDate": "2026-12-21",
   "casks": {
     "0xjemm/youtube-music-macos/youtube-music-macos": {
       "primary": "audioMusic",
@@ -521,6 +521,12 @@
         "securityPrivacy"
       ]
     },
+    "authzed/tap/spicedb@1.58.0": {
+      "primary": "developerTools",
+      "secondary": [
+        "securityPrivacy"
+      ]
+    },
     "automic-vault/isotopes/automic-vault": {
       "primary": "securityPrivacy",
       "secondary": [
@@ -1019,12 +1025,6 @@
       ]
     },
     "betterleaks/tap/betterleaks@1": {
-      "primary": "developerTools",
-      "secondary": [
-        "securityPrivacy"
-      ]
-    },
-    "betterleaks/tap/betterleaks@next": {
       "primary": "developerTools",
       "secondary": [
         "securityPrivacy"
@@ -2010,10 +2010,6 @@
         "utilities"
       ]
     },
-    "caligraltd/tap/asdbctl": {
-      "primary": "utilities",
-      "secondary": []
-    },
     "caligraltd/tap/cursor-linux": {
       "primary": "developerTools",
       "secondary": [
@@ -2533,19 +2529,16 @@
         "utilities"
       ]
     },
-    "cyberdeliaai/apps/scene-director": {
-      "primary": "designGraphics",
-      "secondary": [
-        "ai",
-        "developerTools"
-      ]
-    },
     "cyberdeliaai/apps/tagcast": {
       "primary": "audioMusic",
       "secondary": []
     },
     "cyberdeliaai/apps/tagcast-lite": {
       "primary": "audioMusic",
+      "secondary": []
+    },
+    "cyberdeliaai/apps/tweeblad": {
+      "primary": "productivity",
       "secondary": []
     },
     "cyberlesterr/antify/antify": {
@@ -3009,6 +3002,12 @@
       ]
     },
     "docker/tap/sbx@0.56.0": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
+    "docker/tap/sbx@0.57.0": {
       "primary": "developerTools",
       "secondary": [
         "ai"
@@ -3587,16 +3586,16 @@
         "designGraphics"
       ]
     },
+    "flewgg/tap/flew-splice": {
+      "primary": "productivity",
+      "secondary": [
+        "utilities"
+      ]
+    },
     "flewgg/tap/shear": {
       "primary": "utilities",
       "secondary": [
         "menuBar"
-      ]
-    },
-    "flewgg/tap/splice": {
-      "primary": "productivity",
-      "secondary": [
-        "utilities"
       ]
     },
     "flewgg/tap/unfold": {
@@ -3727,6 +3726,12 @@
       ]
     },
     "gerlero/openfoam/openfoam@2606": {
+      "primary": "scienceEducation",
+      "secondary": [
+        "developerTools"
+      ]
+    },
+    "gerlero/openfoam/openfoam@2612": {
       "primary": "scienceEducation",
       "secondary": [
         "developerTools"
@@ -4406,6 +4411,16 @@
       "secondary": [
         "cloudStorage"
       ]
+    },
+    "jakobhviid/tap/vox-nubis": {
+      "primary": "communication",
+      "secondary": [
+        "cloudStorage"
+      ]
+    },
+    "jakobhviid/tap/vox-nubis@beta": {
+      "primary": "communication",
+      "secondary": []
     },
     "jandedobbeleer/oh-my-posh/oh-my-posh": {
       "primary": "developerTools",
@@ -5424,6 +5439,12 @@
         "productivity"
       ]
     },
+    "lzhgus/tap/daydreamer": {
+      "primary": "productivity",
+      "secondary": [
+        "utilities"
+      ]
+    },
     "lzhgus/tap/menubloom": {
       "primary": "utilities",
       "secondary": [
@@ -5966,6 +5987,12 @@
         "utilities"
       ]
     },
+    "mikker/tap/superego": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
     "mikker/tap/wt": {
       "primary": "developerTools",
       "secondary": []
@@ -5981,6 +6008,18 @@
       "secondary": []
     },
     "mnemon-dev/tap/mnemon": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
+    "mnemon-dev/tap/mnemon-horizon": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
+    "mnemon-dev/tap/mnemon-index": {
       "primary": "developerTools",
       "secondary": [
         "ai"
@@ -6428,6 +6467,12 @@
         "productivity"
       ]
     },
+    "open-cli-collective/tap/mac-relay": {
+      "primary": "developerTools",
+      "secondary": [
+        "menuBar"
+      ]
+    },
     "open-cli-collective/tap/newrelic-cli": {
       "primary": "developerTools",
       "secondary": []
@@ -6584,6 +6629,12 @@
       "primary": "scienceEducation",
       "secondary": [
         "productivity"
+      ]
+    },
+    "open-tap/casks/pass-simple": {
+      "primary": "securityPrivacy",
+      "secondary": [
+        "utilities"
       ]
     },
     "open-tap/casks/piliplus": {
@@ -7194,12 +7245,6 @@
       "secondary": []
     },
     "resonative/proaudio/aquarius": {
-      "primary": "audioMusic",
-      "secondary": [
-        "utilities"
-      ]
-    },
-    "resonative/proaudio/auracle-x": {
       "primary": "audioMusic",
       "secondary": [
         "utilities"
@@ -9237,12 +9282,6 @@
         "utilities"
       ]
     },
-    "romankurnovskii/awesome-brew/pass-simple": {
-      "primary": "securityPrivacy",
-      "secondary": [
-        "utilities"
-      ]
-    },
     "romankurnovskii/awesome-brew/photos-desktop": {
       "primary": "cloudStorage",
       "secondary": [
@@ -9317,6 +9356,12 @@
         "utilities"
       ]
     },
+    "romankurnovskii/awesome-brew/snapapp": {
+      "primary": "designGraphics",
+      "secondary": [
+        "utilities"
+      ]
+    },
     "romankurnovskii/awesome-brew/sqlectron-gui-arm": {
       "primary": "developerTools",
       "secondary": []
@@ -9374,6 +9419,12 @@
     },
     "romankurnovskii/awesome-brew/windowglue": {
       "primary": "menuBar",
+      "secondary": [
+        "utilities"
+      ]
+    },
+    "romankurnovskii/awesome-brew/yap": {
+      "primary": "productivity",
       "secondary": [
         "utilities"
       ]
@@ -9452,12 +9503,6 @@
       "primary": "utilities",
       "secondary": [
         "productivity"
-      ]
-    },
-    "sane-apps/tap/sanebar": {
-      "primary": "menuBar",
-      "secondary": [
-        "utilities"
       ]
     },
     "sane-apps/tap/saneclick": {
@@ -10350,6 +10395,12 @@
         "utilities"
       ]
     },
+    "teddychan/tap/orca-needs-you": {
+      "primary": "menuBar",
+      "secondary": [
+        "productivity"
+      ]
+    },
     "teddychan/tap/spectacle-2": {
       "primary": "utilities",
       "secondary": [
@@ -10784,6 +10835,18 @@
       "primary": "developerTools",
       "secondary": []
     },
+    "ublue-os/experimental-tap/blender-linux": {
+      "primary": "designGraphics",
+      "secondary": [
+        "developerTools"
+      ]
+    },
+    "ublue-os/experimental-tap/blender-linux@lts": {
+      "primary": "designGraphics",
+      "secondary": [
+        "developerTools"
+      ]
+    },
     "ublue-os/experimental-tap/chatgpt-linux": {
       "primary": "productivity",
       "secondary": [
@@ -11109,6 +11172,12 @@
         "securityPrivacy"
       ]
     },
+    "veridynn/tap/tapstick": {
+      "primary": "menuBar",
+      "secondary": [
+        "utilities"
+      ]
+    },
     "viarotel-org/escrcpy/escrcpy": {
       "primary": "utilities",
       "secondary": [
@@ -11221,6 +11290,12 @@
       "primary": "games",
       "secondary": [
         "scienceEducation"
+      ]
+    },
+    "xiaolai/tap/faber": {
+      "primary": "developerTools",
+      "secondary": [
+        "designGraphics"
       ]
     },
     "xiaolai/tap/gravitas": {
@@ -11528,12 +11603,6 @@
       "primary": "developerTools",
       "secondary": [
         "utilities"
-      ]
-    },
-    "zseven-w/openpencil/openpencil": {
-      "primary": "designGraphics",
-      "secondary": [
-        "ai"
       ]
     },
     "zzet/tap/gortex": {
@@ -12209,6 +12278,7 @@
     "playcover/playcover/playcover-community": "playcover-community",
     "productdevbook/tap/portkiller": "portkiller",
     "rashn/ruswitcher/ruswitcher": "ruswitcher",
+    "resonative/proaudio/auracle-x": "auracle-x",
     "resonative/proaudio/auto-tune-central": "auto-tune-central",
     "resonative/proaudio/mpluginmanager": "mpluginmanager",
     "resonative/proaudio/sononym": "sononym",
@@ -12216,9 +12286,7 @@
     "resonative/proaudio/tal-drum": "tal-drum",
     "resonative/proaudio/valhalla-freq-echo": "valhalla-freq-echo",
     "rokartur/betteraudio/betteraudio": "betteraudio",
-    "romankurnovskii/awesome-brew/cakebrewjs": "cakebrewjs",
     "romankurnovskii/awesome-brew/halloy": "halloy",
-    "romankurnovskii/awesome-brew/midi-router-client": "midi-router-client",
     "romankurnovskii/awesome-brew/rotki": "rotki",
     "starhaven-io/tap/brewy": "brewy",
     "steipete/tap/codexbar": "codexbar",
@@ -12868,6 +12936,7 @@
     "wunderlandmedia/tap/hotkeyclash": "hotkeyclash",
     "ybeapps/sourcegit/sourcegit": "sourcegit",
     "yuuichieguchi/calyx/calyx": "calyx",
-    "zacharytgray/hyprmac/hyprmac": "hyprmac"
+    "zacharytgray/hyprmac/hyprmac": "hyprmac",
+    "zseven-w/openpencil/op-studio": "op-studio"
   }
 }
