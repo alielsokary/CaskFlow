@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedDate": "2026-12-24",
-  "totalCasks": 5145,
+  "generatedDate": "2026-12-26",
+  "totalCasks": 5149,
   "categories": {
     "developerTools": {
       "displayName": "Developer Tools",
@@ -5467,6 +5467,13 @@
       "primary": "developerTools",
       "secondary": []
     },
+    "druva-insync": {
+      "primary": "utilities",
+      "secondary": [
+        "cloudStorage",
+        "securityPrivacy"
+      ]
+    },
     "ds4-control": {
       "primary": "menuBar",
       "secondary": [
@@ -5966,6 +5973,12 @@
     "empoche": {
       "primary": "productivity",
       "secondary": []
+    },
+    "empryo": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
     },
     "enclave": {
       "primary": "securityPrivacy",
@@ -7639,6 +7652,10 @@
       "secondary": []
     },
     "gitfox": {
+      "primary": "developerTools",
+      "secondary": []
+    },
+    "githalo": {
       "primary": "developerTools",
       "secondary": []
     },
@@ -17472,6 +17489,12 @@
       "primary": "games",
       "secondary": [
         "communication"
+      ]
+    },
+    "rooftop": {
+      "primary": "communication",
+      "secondary": [
+        "videoMedia"
       ]
     },
     "roon": {
