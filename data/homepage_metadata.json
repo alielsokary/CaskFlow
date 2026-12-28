@@ -4576,6 +4576,13 @@
     "og_desc": "Orchestrate thousands of agents on any model, across the cloud and your machines."
   },
   {
+    "token": "capybar",
+    "homepage": "https://github.com/stepn1k/CapyBar",
+    "title": "GitHub - stepn1k/CapyBar: Lightweight menu bar manager for macOS 27 · GitHub",
+    "meta_desc": "Lightweight menu bar manager for macOS 27. Contribute to stepn1k/CapyBar development by creating an account on GitHub.",
+    "og_desc": "Lightweight menu bar manager for macOS 27. Contribute to stepn1k/CapyBar development by creating an account on GitHub."
+  },
+  {
     "token": "carbide-create",
     "homepage": "https://carbide3d.com/carbidecreate/",
     "title": "Carbide Create CAD/CAM Software for CNC Routers | Carbide 3D",
@@ -8976,6 +8983,13 @@
     "og_desc": ""
   },
   {
+    "token": "egron",
+    "homepage": "https://getegron.com/",
+    "title": "Egron: Free, Open-Source Firewall for Mac",
+    "meta_desc": "Egron is a free, open-source firewall and network monitor for Mac. See which apps connect to the internet, where they go, and block what you don't allow.",
+    "og_desc": "Egron is a free, open-source firewall and network monitor for Mac. See which apps connect to the internet, where they go, and block what you don't allow."
+  },
+  {
     "token": "eigent",
     "homepage": "https://www.eigent.ai/",
     "title": "Eigent Open Source Cowork: the open source cowork desktop | Eigent AI",
@@ -10523,6 +10537,13 @@
     "title": "W1HKJ Software",
     "meta_desc": "",
     "og_desc": ""
+  },
+  {
+    "token": "flectar-mail",
+    "homepage": "https://flectar.com/mail/",
+    "title": "Flectar Mail, a fast and native email app",
+    "meta_desc": "A free, open source email app written in Rust for Windows, macOS, Linux, Android and iOS. It opens in an instant, runs on about 20 MB of memory and can look like your system.",
+    "og_desc": "A free, open source email app written in Rust for Windows, macOS, Linux, Android and iOS. It opens in an instant, runs on about 20 MB of memory and can look like your system."
   },
   {
     "token": "fleet",
@@ -31054,6 +31075,13 @@
     "og_desc": "Wish you could access worldwide content anytime, anywhere? With Hola you can! Experience uninterrupted content at the tip of your fingers! Discover more."
   },
   {
+    "token": "holeberry",
+    "homepage": "https://github.com/pedrovieira/Holeberry",
+    "title": "GitHub - pedrovieira/Holeberry: A native and modern macOS menu bar app to monitor and control your Pi-hole instances · GitHub",
+    "meta_desc": "A native and modern macOS menu bar app to monitor and control your Pi-hole instances - pedrovieira/Holeberry",
+    "og_desc": "A native and modern macOS menu bar app to monitor and control your Pi-hole instances - pedrovieira/Holeberry"
+  },
+  {
     "token": "holst",
     "homepage": "https://holst.so/",
     "title": "Онлайн-доска Holst. Визуальное рабочее пространство для команд",
@@ -46217,6 +46245,13 @@
     "title": "石墨文档官网-在线协同办公系统平台,支持云端多人在线协作文档,表格,幻灯片",
     "meta_desc": "石墨文档-全新一代云Office办公软件,支持多人在线文档协同办公,实现多终端、跨地域、随时随地在线办公,涵盖在线文档、在线表格、应用表格等8大办公套件即写即存统一管理、高效共享是企业云协同办公系统与在线办公平台的更好选择。",
     "og_desc": ""
+  },
+  {
+    "token": "shiyin",
+    "homepage": "https://shiyin.weibuilds.com/",
+    "title": "拾音 Shiyin｜Mac 會議記錄、逐字稿 app，免費開源、錄音不上傳",
+    "meta_desc": "在 Mac 上錄音、轉逐字稿、整理成會議紀錄。Zoom、Meet、Teams 不用機器人也錄得到，中文夾英文也轉得準，錄音不會上傳。每一條紀錄都附時間點，點一下就聽得到原話。免費、開源。",
+    "og_desc": "在 Mac 上錄音、轉逐字稿、整理成會議紀錄。Zoom、Meet、Teams 不用機器人也錄得到，中文夾英文也轉得準，錄音不會上傳。每一條紀錄都附時間點，點一下就聽得到原話。免費、開源。"
   },
   {
     "token": "shop-different",
