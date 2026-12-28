@@ -142,3 +142,59 @@ def test_release_publishes_tap_categories_with_tap_icon_manifest():
     assert "git show FETCH_HEAD:icons.json > /tmp/icons.json) || echo null > /tmp/icons.json" in release
     assert "{iconCasks: ($icons[0].taps // {} | keys)}" in release
     assert "data/tap_categories.json > tap-categories.json" in release
+
+
+def _tests_step(anchor: str) -> str:
+    """The shell script of the tests.yml step that starts at `anchor`."""
+    step = _workflow("tests.yml").split(anchor, 1)[1].split("        run: |\n", 1)[1]
+    lines = []
+    for line in step.splitlines():
+        if line and not line.startswith(" " * 10):
+            break
+        lines.append(line)
+    return textwrap.dedent("\n".join(lines))
+
+
+@pytest.mark.parametrize("pull_request,files,expected", [
+    ("7", "README.md\nscripts/extract_icons.py", "true"),
+    ("7", "scripts/unpack.py\nscripts/icons_state.py", "true"),  # a rename lists the old path too
+    ("7", ".github/workflows/tests.yml", "true"),
+    ("7", "categories.json\ndata/classification_report.md", "false"),
+    ("7", "scripts/extract_icons_py\ndocs/scripts/extract_icons.py", "false"),
+    ("", "scripts/extract_icons.py", "false"),  # a push: the pull request already ran them
+])
+def test_macos_tests_run_only_for_pull_requests_that_touch_extraction(tmp_path, pull_request, files, expected):
+    output = tmp_path / "output"
+    subprocess.run(["bash", "-ec", 'gh() { printf "%s\\n" "$FILES"; };\n' + _tests_step("- id: filter")],
+                   env={**os.environ, "PR": pull_request, "FILES": files, "GITHUB_REPOSITORY": "o/r",
+                        "GITHUB_OUTPUT": str(output)}, check=True)
+    assert output.read_text(encoding="utf-8") == f"extraction={expected}\n"
+    assert ".previous_filename // empty" in _workflow("tests.yml")
+
+
+def test_an_unreadable_file_list_fails_instead_of_skipping_the_macos_tests(tmp_path):
+    result = subprocess.run(["bash", "-ec", "gh() { return 1; };\n" + _tests_step("- id: filter")],
+                            env={**os.environ, "PR": "7", "GITHUB_REPOSITORY": "o/r",
+                                 "GITHUB_OUTPUT": str(tmp_path / "output")}, check=False)
+    assert result.returncode != 0
+
+
+@pytest.mark.parametrize("changes,extraction,passes", [
+    ("success", "success", True), ("success", "skipped", True),
+    ("success", "failure", False), ("success", "cancelled", False),  # cancelled: GitHub had no Mac free
+    ("failure", "skipped", False), ("cancelled", "skipped", False),
+])
+def test_required_check_fails_unless_the_macos_tests_passed_or_did_not_apply(changes, extraction, passes):
+    result = subprocess.run(["bash", "-ec", _tests_step("- name: Require the extraction tests")],
+                            env={**os.environ, "CHANGES": changes, "EXTRACTION": extraction}, check=False)
+    assert (result.returncode == 0) == passes
+
+
+def test_required_check_runs_on_ubuntu_even_when_the_macos_job_is_dropped():
+    required = _workflow("tests.yml").split("\n  test:\n", 1)[1]
+    assert "needs: [changes, extraction]" in required
+    # Without always(), a dropped macOS job skips this one, and a skipped check does not block merging.
+    assert "    if: always()\n" in required
+    assert "runs-on: ubuntu-latest" in required
+    assert "CHANGES: ${{ needs.changes.result }}" in required
+    assert "EXTRACTION: ${{ needs.extraction.result }}" in required

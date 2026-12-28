@@ -5,10 +5,59 @@ on:
     branches: [master, develop]
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
-  test:
-    # macos: extract_icons relies on bsdtar/ditto/hdiutil - the pipeline's real runtime
+  changes:
+    runs-on: ubuntu-latest
+    permissions:
+      pull-requests: read
+    outputs:
+      extraction: ${{ steps.filter.outputs.extraction }}
+    steps:
+      - id: filter
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          # Pushes skip the macOS tests: the pull request already ran them.
+          if [ -z "$PR" ]; then
+            echo "extraction=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          files=$(gh api "repos/$GITHUB_REPOSITORY/pulls/$PR/files" --paginate \
+            --jq '.[] | .filename, (.previous_filename // empty)')
+          if grep -qxE 'scripts/(extract_icons|app_identities|icons_state|style_standards)\.py|scripts/car_icon\.swift|tests/test_(extract_icons|app_identities)\.py|requirements\.txt|pyproject\.toml|\.github/workflows/tests\.yml' <<< "$files"; then
+            echo "extraction=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "extraction=false" >> "$GITHUB_OUTPUT"
+          fi
+
+  # GitHub often has no Mac free, so only pull requests that touch extraction wait for one.
+  extraction:
+    needs: changes
+    if: needs.changes.outputs.extraction == 'true'
     runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run extraction tests with the real macOS tools
+        run: pytest -rs tests/test_app_identities.py tests/test_extract_icons.py
+
+  # The required check. always() matters: a dropped macOS job would otherwise skip
+  # this one, and a skipped check does not block merging.
+  test:
+    needs: [changes, extraction]
+    if: always()
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
 
@@ -26,9 +75,18 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Run tests with coverage
-        run: pytest --cov=scripts --cov-report=term-missing --cov-report=xml
+        run: pytest -rs --cov=scripts --cov-report=term-missing --cov-report=xml
 
       - name: Upload coverage to Codecov
         uses: codecov/codecov-action@v5
         with:
           token: ${{ secrets.CODECOV_TOKEN }}
+
+      - name: Require the extraction tests when they apply
+        env:
+          CHANGES: ${{ needs.changes.result }}
+          EXTRACTION: ${{ needs.extraction.result }}
+        run: |
+          echo "changes: $CHANGES, extraction: $EXTRACTION"
+          [ "$CHANGES" = success ]
+          [ "$EXTRACTION" = success ] || [ "$EXTRACTION" = skipped ]
