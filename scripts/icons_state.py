@@ -11,6 +11,7 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parent.parent
 REPORT_FILE = "icon_report.json"  # lives on the icons branch, beside the PNGs
 ICONS_BRANCH = "icons"
+CURATED_FILE = REPO_ROOT / "data" / "curated_icons.json"
 
 
 class ExtractError(Exception):  # noqa: D203 - Codacy also enforces the conflicting D211
@@ -49,6 +50,11 @@ def record(report: dict, token: str, status: str, reason: str) -> None:
         "attempts": prev.get("attempts", 0) + (1 if status == "failed" else 0),
         "updated": str(date.today()),
     }
+
+
+def curated_tokens() -> set[str]:
+    """Tokens whose icon is a reviewed vendor asset, never an extracted one."""
+    return set(json.loads(CURATED_FILE.read_text(encoding="utf-8")))
 
 
 def published_tokens() -> set[str]:

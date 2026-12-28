@@ -501,6 +501,35 @@ def test_main_reports_identities_independently_of_icon_success(monkeypatch, tmp_
     assert "Identity inspection incomplete: uninspected" in output
 
 
+@pytest.mark.parametrize("flags", [["--tokens", "microsoft-office", "other"], ["--identity-backfill"]])
+@pytest.mark.parametrize("outcome", [("ok", "shallowest"), ("no_icon", "none"), ("failed", "download failed")])
+def test_extraction_keeps_curated_icons(tmp_path, monkeypatch, flags, outcome):
+    from types import SimpleNamespace
+    casks = [{"token": token, "url": "https://example.com/x.pkg", "artifacts": [{"pkg": ["x.pkg"]}]}
+             for token in ("microsoft-office", "other")]
+    curated = {"status": "curated", "reason": "vendor asset", "attempts": 0, "updated": "2026-07-08"}
+    published = {}
+
+    def publish(pngs, report, dirty, *args, **kwargs):
+        published.update(pngs=set(pngs), report=dict(report), dirty=set(dirty))
+    monkeypatch.setattr(extract_icons, "_load_api_casks", lambda _: casks)
+    monkeypatch.setattr(extract_icons, "load_report", lambda: {"microsoft-office": curated})
+    monkeypatch.setattr(extract_icons, "_git", lambda *a: SimpleNamespace(returncode=1))
+    monkeypatch.setattr(extract_icons, "load_install_counts", dict)
+    monkeypatch.setattr(extract_icons, "purge_file", lambda _: None)
+    monkeypatch.setattr(extract_icons, "publish_batch", publish)
+    monkeypatch.setattr(extract_icons, "_extract_status",
+                        lambda cask, _: outcome if cask["token"] == "microsoft-office" else ("ok", "exact"))
+    assert extract_icons.main(["--output-dir", str(tmp_path), "--publish", *flags]) == 0
+    assert published["pngs"] == {"other"}
+    assert published["report"]["microsoft-office"] == curated
+    assert "microsoft-office" in published["dirty"]  # identities still refresh
+
+
+def test_office_suites_have_curated_icons():
+    assert {"microsoft-office", "microsoft-office-businesspro"} <= extract_icons.curated_tokens()
+
+
 # --- retry-parked ----------------------------------------------------------
 
 def test_build_batch_retry_parked_selects_failed_parked_only():
