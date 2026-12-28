@@ -1458,10 +1458,16 @@
     "updated": "2026-12-02"
   },
   "microsoft-office": {
-    "status": "review",
-    "reason": "non-exact .app selection: shallowest",
+    "status": "curated",
+    "reason": "official vendor asset: https://github.com/OfficeDev.png?size=256",
     "attempts": 0,
-    "updated": "2026-11-27"
+    "updated": "2026-12-29"
+  },
+  "microsoft-office-businesspro": {
+    "status": "curated",
+    "reason": "official vendor asset: https://github.com/OfficeDev.png?size=256",
+    "attempts": 0,
+    "updated": "2026-12-29"
   },
   "microsoft-openjdk": {
     "status": "curated",
