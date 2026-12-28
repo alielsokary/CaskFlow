@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import hashlib
+import sys
 
 import pytest
 
@@ -15,6 +16,8 @@ from extract_icons import (
     resolve_icns_name,
 )
 import extract_icons
+
+macos_only = pytest.mark.skipif(sys.platform != "darwin", reason="needs ditto or pkgutil")
 
 
 def _cask(**kw) -> dict:
@@ -181,6 +184,7 @@ import zipfile
 from extract_icons import icns_to_png, sniff_container
 
 
+@macos_only
 def test_locate_app_opens_nested_archive_beside_an_uninstaller(tmp_path):
     root = tmp_path / "dmg"
     _mk_app(root, "Fender Hardware Uninstaller.app")
@@ -193,6 +197,7 @@ def test_locate_app_opens_nested_archive_beside_an_uninstaller(tmp_path):
     assert (app.name, selection) == ("Universal Control.app", "token")
 
 
+@macos_only
 def test_locate_app_keeps_installer_only_when_nested_archive_has_no_app(tmp_path):
     root = tmp_path / "dmg"
     _mk_app(root, "Install TeamViewer.app")
@@ -226,6 +231,7 @@ def test_locate_app_resolves_a_declared_bundle_path_inside_an_installer(tmp_path
     assert (app, selection) == (target, "exact")
 
 
+@macos_only
 def test_locate_app_expands_the_declared_nested_container(tmp_path):
     root = tmp_path / "zip"
     resources = root / "DoubaoImeInstaller.app" / "Contents" / "Resources"
@@ -287,6 +293,7 @@ def test_sniff_unknown_is_none(tmp_path):
     assert sniff_container(f) is None
 
 
+@macos_only
 def test_expand_bare_compressed_payload(tmp_path):
     # comet: an xz/gzip-wrapped DMG is not a tarball - tar fails, the
     # fallback decompresses and expands whatever is inside (here: a zip).

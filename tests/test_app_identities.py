@@ -4,12 +4,15 @@
 import hashlib
 import json
 import plistlib
+import sys
 
 import pytest
 
 from app_identities import (EXTRACTION_VERSION, MANIFEST, compose_release, extract_identities,
                             load_manifest, merge_extractions)
 from style_standards import write_json
+
+macos_only = pytest.mark.skipif(sys.platform != "darwin", reason="needs ditto or pkgutil")
 
 
 def app(root, name, identifier):
@@ -262,6 +265,7 @@ def test_suite_uses_only_declared_directory_and_excludes_embedded_helpers(tmp_pa
     assert bool(result["diagnostics"]) == (case != "valid")
 
 
+@macos_only
 @pytest.mark.parametrize("location", ["/", "/Applications", "/Applications/Installed.app"])
 def test_real_package_payload_and_nested_archive_through_extraction(tmp_path, monkeypatch, location):
     import shutil
@@ -269,8 +273,6 @@ def test_real_package_payload_and_nested_archive_through_extraction(tmp_path, mo
     import zipfile
     import extract_icons
 
-    if shutil.which("pkgbuild") is None:
-        pytest.skip("macOS package tools required")
     payload = tmp_path / "payload"
     if location.endswith(".app"):
         bundle = app(tmp_path, "Installed.app", "com.example.installed")
@@ -368,7 +370,8 @@ def test_package_info_rejects_dtd_entities_before_interpreting_install_location(
 
 
 @pytest.mark.parametrize("target, accepted", [
-    ("$APPDIR/Original.app", True), ("/Applications/Original.app", True),
+    pytest.param("$APPDIR/Original.app", True, marks=macos_only),
+    pytest.param("/Applications/Original.app", True, marks=macos_only),
     ("/Library/Original.app", False), ("/Applications/Suite/Original.app", False),
     ("/Applications/../Library/Original.app", False), ("/Applications/*.app", False),
     ("$HOMEBREW_PREFIX/Original.app", False), ("/Applications/Tool.jar", False), ("/Applications/Renamed.app", False)
@@ -486,6 +489,7 @@ def test_distribution_with_scripts_is_fully_validated_before_candidates_are_acce
         assert result["diagnostics"]
 
 
+@macos_only
 def test_native_product_package_retains_conditional_identity_and_original_metadata(tmp_path, monkeypatch):
     import subprocess
     import zipfile
