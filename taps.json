@@ -206,6 +206,9 @@
       "name": "browseros-ai/tap"
     },
     {
+      "name": "browsers-software/tap"
+    },
+    {
       "name": "bryanroscoe/shield-optimizer"
     },
     {
@@ -610,6 +613,9 @@
     },
     {
       "name": "jandedobbeleer/oh-my-posh"
+    },
+    {
+      "name": "jandiradmin/tap"
     },
     {
       "name": "jarvis322/tap"
@@ -1348,6 +1354,9 @@
     },
     {
       "name": "tmuxpack/tpack"
+    },
+    {
+      "name": "tomasmprado/tap"
     },
     {
       "name": "tonisives/tap"
