@@ -1931,6 +1931,13 @@
     "meta_desc": "OBS (Open Broadcaster Software) is free and open source software for video recording and live streaming. Stream to Twitch, YouTube and many other providers or record your own videos with high quality H264 / AAC encoding.",
     "og_desc": ""
   },
+  "brewforge/chinese/pax-connect": {
+    "token": "brewforge/chinese/pax-connect",
+    "homepage": "https://paxproxy.org/",
+    "title": "Mac 代理客户端（免费开源）：点选分流与防漏｜Pax Connect",
+    "meta_desc": "免写规则，免费开源 Mac 代理客户端支持按 App 与终端单独选线；节点断开立即停连，不偷偷直连。直导 Clash 与 VLESS，自带出口检测。",
+    "og_desc": "免写规则，免费开源 Mac 代理客户端支持按 App 与终端单独选线；节点断开立即停连，不偷偷直连。直导 Clash 与 VLESS，自带出口检测。"
+  },
   "brewforge/chinese/project-graph": {
     "token": "brewforge/chinese/project-graph",
     "homepage": "https://github.com/graphif/project-graph",
@@ -2214,6 +2221,13 @@
     "meta_desc": "Gopeed is a free, open-source download manager supporting HTTP, HTTPS, BitTorrent, magnet, and ed2k links. Multi-threaded high-speed downloads across Windows, macOS, Linux, Android, and iOS. Built with Golang and Flutter.",
     "og_desc": "Gopeed is a free, open-source download manager supporting HTTP, HTTPS, BitTorrent, magnet, and ed2k links. Multi-threaded high-speed downloads across Windows, macOS, Linux, Android, and iOS. Built with Golang and Flutter."
   },
+  "brewforge/extras/gpower": {
+    "token": "brewforge/extras/gpower",
+    "homepage": "https://www.psychologie.hhu.de/arbeitsgruppen/allgemeine-psychologie-und-arbeitspsychologie/gpower",
+    "title": "G*Power",
+    "meta_desc": "",
+    "og_desc": ""
+  },
   "brewforge/extras/gridplayer": {
     "token": "brewforge/extras/gridplayer",
     "homepage": "https://github.com/vzhd1701/gridplayer",
@@ -2491,6 +2505,13 @@
     "title": "Download",
     "meta_desc": "BrowserOS neo, formerly BrowserClaw, is a local, open-source browser your AI agents (Claude, Cowork, Codex, Cursor) drive using your logged-in accounts. Watch every step, run agents in parallel, replay any session. Free.",
     "og_desc": "BrowserOS neo, formerly BrowserClaw, is a local, open-source browser your AI agents (Claude, Cowork, Codex, Cursor) drive using your logged-in accounts. Watch every step, run agents in parallel, replay any session. Free."
+  },
+  "browsers-software/tap/browsers": {
+    "token": "browsers-software/tap/browsers",
+    "homepage": "https://browsers.software/",
+    "title": "Browsers - Open the Right Browser at the Right Time",
+    "meta_desc": "",
+    "og_desc": ""
   },
   "bryanroscoe/shield-optimizer/atv-optimizer": {
     "token": "bryanroscoe/shield-optimizer/atv-optimizer",
@@ -3178,6 +3199,13 @@
     "meta_desc": "Convert any video/image/audio into a tiny size. 100% free & open-source. Available for Mac, Windows & Linux. - codeforreal1/compressO",
     "og_desc": "Convert any video/image/audio into a tiny size. 100% free & open-source. Available for Mac, Windows & Linux. - codeforreal1/compressO"
   },
+  "codeforreal1/tap/compresso@beta": {
+    "token": "codeforreal1/tap/compresso@beta",
+    "homepage": "https://github.com/codeforreal1/compressO",
+    "title": "GitHub - codeforreal1/compressO: Convert any video/image/audio into a tiny size. 100% free & open-source. Available for Mac, Windows & Linux. · GitHub",
+    "meta_desc": "Convert any video/image/audio into a tiny size. 100% free & open-source. Available for Mac, Windows & Linux. - codeforreal1/compressO",
+    "og_desc": "Convert any video/image/audio into a tiny size. 100% free & open-source. Available for Mac, Windows & Linux. - codeforreal1/compressO"
+  },
   "coder/coder/coder-desktop": {
     "token": "coder/coder/coder-desktop",
     "homepage": "https://github.com/coder/coder-desktop-macos",
@@ -3288,6 +3316,11 @@
     "meta_desc": "An efficient open-source automatic theorem prover for satisfiability modulo theories (SMT) problems.",
     "og_desc": "An efficient open-source automatic theorem prover for satisfiability modulo theories (SMT) problems."
   },
+  "cyberdeliaai/apps/boekblok": {
+    "token": "cyberdeliaai/apps/boekblok",
+    "homepage": "https://boekblok.app/",
+    "error": "Remote end closed connection without response"
+  },
   "cyberdeliaai/apps/cardwright": {
     "token": "cyberdeliaai/apps/cardwright",
     "homepage": "https://github.com/cyberdeliaAI/Cardwright",
@@ -3318,6 +3351,13 @@
     "token": "cyberdeliaai/apps/scene-director",
     "homepage": "https://github.com/cyberdeliaAI/Scene-Director",
     "error": "HTTP 404"
+  },
+  "cyberdeliaai/apps/sprokkel": {
+    "token": "cyberdeliaai/apps/sprokkel",
+    "homepage": "https://github.com/cyberdeliaAI/sprokkel-releases",
+    "title": "GitHub - cyberdeliaAI/sprokkel-releases: Downloads of Sprokkel, a Mac app that collects the pictures of a website, one careful page at a time. · GitHub",
+    "meta_desc": "Downloads of Sprokkel, a Mac app that collects the pictures of a website, one careful page at a time. - cyberdeliaAI/sprokkel-releases",
+    "og_desc": "Downloads of Sprokkel, a Mac app that collects the pictures of a website, one careful page at a time. - cyberdeliaAI/sprokkel-releases"
   },
   "cyberdeliaai/apps/tagcast": {
     "token": "cyberdeliaai/apps/tagcast",
@@ -4465,6 +4505,13 @@
     "title": "GitHub - fayazara/BucketList: Native Cloudflare R2 client · GitHub",
     "meta_desc": "Native Cloudflare R2 client. Contribute to fayazara/BucketList development by creating an account on GitHub.",
     "og_desc": "Native Cloudflare R2 client. Contribute to fayazara/BucketList development by creating an account on GitHub."
+  },
+  "fayazara/tap/designer": {
+    "token": "fayazara/tap/designer",
+    "homepage": "https://github.com/fayazara/Designer",
+    "title": "GitHub - fayazara/Designer · GitHub",
+    "meta_desc": "Contribute to fayazara/Designer development by creating an account on GitHub.",
+    "og_desc": "Contribute to fayazara/Designer development by creating an account on GitHub."
   },
   "fayazara/tap/lotion": {
     "token": "fayazara/tap/lotion",
@@ -5694,6 +5741,13 @@
     "meta_desc": "Simple Hotkey Daemon for macOS, ported from skhd by asmvik - jackielii/skhd.zig",
     "og_desc": "Simple Hotkey Daemon for macOS, ported from skhd by asmvik - jackielii/skhd.zig"
   },
+  "jakobhviid/tap/cera@beta": {
+    "token": "jakobhviid/tap/cera@beta",
+    "homepage": "https://github.com/jakobhviid/cera",
+    "title": "GitHub - jakobhviid/cera: Cera for Proton: a native Proton Mail, Calendar and Contacts client for GNOME and the Mac · GitHub",
+    "meta_desc": "Cera for Proton: a native Proton Mail, Calendar and Contacts client for GNOME and the Mac - jakobhviid/cera",
+    "og_desc": "Cera for Proton: a native Proton Mail, Calendar and Contacts client for GNOME and the Mac - jakobhviid/cera"
+  },
   "jakobhviid/tap/claude-desktop-linux": {
     "token": "jakobhviid/tap/claude-desktop-linux",
     "homepage": "https://github.com/aaddrick/claude-desktop-debian",
@@ -5707,6 +5761,13 @@
     "title": "Immich Mount: your Immich photos and videos as a drive",
     "meta_desc": "Immich Mount shows a self-hosted Immich library as a drive in Files, Dolphin and Finder and in every file dialog, with thumbnails from the server and originals downloaded only when opened. For Linux and macOS. Unofficial and independent.",
     "og_desc": ""
+  },
+  "jakobhviid/tap/mistral-vibe-app-linux": {
+    "token": "jakobhviid/tap/mistral-vibe-app-linux",
+    "homepage": "https://mistral.ai/products/vibe/",
+    "title": "Mistral Vibe (formerly Le Chat) - AI chat and coding agent",
+    "meta_desc": "Vibe (formerly Le Chat) is Mistral's AI chat and agent for work and code. Chat, think, search, write, code, and automate your most meaningful work.",
+    "og_desc": "Vibe (formerly Le Chat) is Mistral's AI chat and agent for work and code. Chat, think, search, write, code, and automate your most meaningful work."
   },
   "jakobhviid/tap/nextcloud-office-linux": {
     "token": "jakobhviid/tap/nextcloud-office-linux",
@@ -5784,6 +5845,34 @@
     "title": "Home | Oh My Posh",
     "meta_desc": "The most customizable and fastest prompt engine for any shell.",
     "og_desc": "The most customizable and fastest prompt engine for any shell."
+  },
+  "jandiradmin/tap/exocalc": {
+    "token": "jandiradmin/tap/exocalc",
+    "homepage": "https://github.com/jandiradmin/ExoCalc",
+    "title": "GitHub - jandiradmin/ExoCalc: Notepad calculator for macOS, Windows, iPhone, iPad, Android and Google Sheets: currencies, crypto, units, plain words · Калькулятор-блокнот для macOS, Windows, iPhone, iPad, Android і Google Таблиць: валюти, крипта, одиниці · Калькулятор-блокнот для macOS, Windows, iPh",
+    "meta_desc": "Notepad calculator for macOS, Windows, iPhone, iPad, Android and Google Sheets: currencies, crypto, units, plain words · Калькулятор-блокнот для macOS, Windows, iPhone, iPad, Android і Google Таблиць: валюти, крипта, одиниці · Калькулятор-блокнот для macOS, Windows, iPhone, iPad, Android и Google Таблиц: валюты, крипта, единицы - jandiradmin/ExoCalc",
+    "og_desc": "Notepad calculator for macOS, Windows, iPhone, iPad, Android and Google Sheets: currencies, crypto, units, plain words · Калькулятор-блокнот для macOS, Windows, iPhone, iPad, Android і Google Табли..."
+  },
+  "jandiradmin/tap/exocommander": {
+    "token": "jandiradmin/tap/exocommander",
+    "homepage": "https://exocommander.top/",
+    "title": "Two-Panel File Manager for Mac, Free - ExoCommander",
+    "meta_desc": "Free native two-panel file manager for macOS 13+, in the spirit of Total Commander and Far Manager: SFTP, zip/rar/7z, terminal, batch rename.",
+    "og_desc": "Free native two-panel file manager for macOS 13+, in the spirit of Total Commander and Far Manager: SFTP, zip/rar/7z, terminal, batch rename."
+  },
+  "jandiradmin/tap/exokey": {
+    "token": "jandiradmin/tap/exokey",
+    "homepage": "https://exokey.top/",
+    "title": "Перемикач розкладки для Mac з ШІ, безкоштовно | ExoKey",
+    "meta_desc": "Набрали ghbdsn - отримали «привіт». ExoKey сам перемикає розкладку на Mac, виправляє помилки й підказує слова. Працює без хмари, відкритий код, macOS 13+.",
+    "og_desc": "Набрали ghbdsn - отримали «привіт». ExoKey сам перемикає розкладку на Mac, виправляє помилки й підказує слова. Працює без хмари, відкритий код, macOS 13+."
+  },
+  "jandiradmin/tap/exotools": {
+    "token": "jandiradmin/tap/exotools",
+    "homepage": "https://exokey.top/exotools/",
+    "title": "ExoIPtools - мережеві утиліти для macOS, iPhone, Windows і Android",
+    "meta_desc": "ExoIPtools (Exo Network Tools) - безкоштовна програма з відкритим кодом: ping, traceroute, MTR, Geo MTR з картою, DNS, NSLookup, whois, сканер портів, тест швидкості. macOS, iPhone, iPad, Windows і Android. Network tools for macOS, iPhone, iPad, Windows and Android.",
+    "og_desc": "Ping, traceroute, MTR, Geo MTR, DNS, whois, port scan, LAN scan, per-app traffic monitor and speed test in one window. macOS, iPhone, iPad, Windows & Android, open source."
   },
   "jarvis322/tap/macwake": {
     "token": "jarvis322/tap/macwake",
@@ -6751,6 +6840,13 @@
     "title": "GitHub - lihaoyun6/Topit: Pin any window to the top of your screen / 在Mac上将你的任何窗口强制置顶 · GitHub",
     "meta_desc": "Pin any window to the top of your screen / 在Mac上将你的任何窗口强制置顶 - lihaoyun6/Topit",
     "og_desc": "Pin any window to the top of your screen / 在Mac上将你的任何窗口强制置顶 - lihaoyun6/Topit"
+  },
+  "lihaoyun6/tap/touche": {
+    "token": "lihaoyun6/tap/touche",
+    "homepage": "https://github.com/lihaoyun6/Touche",
+    "title": "GitHub - lihaoyun6/Touche: A better on-screen virtual keyboard for macOS · GitHub",
+    "meta_desc": "A better on-screen virtual keyboard for macOS. Contribute to lihaoyun6/Touche development by creating an account on GitHub.",
+    "og_desc": "A better on-screen virtual keyboard for macOS. Contribute to lihaoyun6/Touche development by creating an account on GitHub."
   },
   "lihaoyun6/tap/xhistory": {
     "token": "lihaoyun6/tap/xhistory",
@@ -8146,12 +8242,26 @@
     "meta_desc": "AeroSpace is an i3-like tiling window manager for macOS - nikitabobko/AeroSpace",
     "og_desc": "AeroSpace is an i3-like tiling window manager for macOS - nikitabobko/AeroSpace"
   },
+  "nikitabobko/tap/aerospace@0.22.2": {
+    "token": "nikitabobko/tap/aerospace@0.22.2",
+    "homepage": "https://github.com/nikitabobko/AeroSpace",
+    "title": "GitHub - nikitabobko/AeroSpace: AeroSpace is an i3-like tiling window manager for macOS · GitHub",
+    "meta_desc": "AeroSpace is an i3-like tiling window manager for macOS - nikitabobko/AeroSpace",
+    "og_desc": "AeroSpace is an i3-like tiling window manager for macOS - nikitabobko/AeroSpace"
+  },
   "nkzw-tech/tap/codiff": {
     "token": "nkzw-tech/tap/codiff",
     "homepage": "https://github.com/nkzw-tech/codiff",
     "title": "GitHub - nkzw-tech/codiff: a fast local diff viewer · GitHub",
     "meta_desc": "a fast local diff viewer. Contribute to nkzw-tech/codiff development by creating an account on GitHub.",
     "og_desc": "a fast local diff viewer. Contribute to nkzw-tech/codiff development by creating an account on GitHub."
+  },
+  "nkzw-tech/tap/idee": {
+    "token": "nkzw-tech/tap/idee",
+    "homepage": "https://github.com/nkzw-tech/idee",
+    "title": "GitHub - nkzw-tech/idee: A beautiful notes app for your thoughts. · GitHub",
+    "meta_desc": "A beautiful notes app for your thoughts. Contribute to nkzw-tech/idee development by creating an account on GitHub.",
+    "og_desc": "A beautiful notes app for your thoughts. Contribute to nkzw-tech/idee development by creating an account on GitHub."
   },
   "nkzw-tech/tap/notes": {
     "token": "nkzw-tech/tap/notes",
@@ -8790,6 +8900,13 @@
     "title": "Fader - per-app volume & audio output switcher for Mac",
     "meta_desc": "Free, open-source macOS menu bar app: per-app volume faders, one-click output switching, audio on two devices at once. Zero telemetry. macOS 15+, Apple silicon.",
     "og_desc": "Free, open-source macOS menu bar app: per-app volume faders, one-click output switching, audio on two devices at once. Zero telemetry. macOS 15+, Apple silicon."
+  },
+  "pantafive/tap/gitika": {
+    "token": "pantafive/tap/gitika",
+    "homepage": "https://gitika.app/",
+    "title": "Gitika: keeps AI agents posted on GitHub/GitLab events",
+    "meta_desc": "Free, open-source app. It keeps AI agents posted on GitHub and GitLab events and pulls you in only when there's no way around it.",
+    "og_desc": "Agents hear what matters right away. You're pulled in only as a last resort."
   },
   "pantafive/tap/stenografista": {
     "token": "pantafive/tap/stenografista",
@@ -12468,6 +12585,13 @@
     "meta_desc": "Frostline is a free, open-source snow app for Mac and Windows. Snow falls on your desktop, piles up on your windows, and a little red snowplow clears it.",
     "og_desc": "Frostline is a free, open-source snow app for Mac and Windows. Snow falls on your desktop, piles up on your windows, and a little red snowplow clears it."
   },
+  "romankurnovskii/awesome-brew/gitika": {
+    "token": "romankurnovskii/awesome-brew/gitika",
+    "homepage": "https://gitika.app/",
+    "title": "Gitika: keeps AI agents posted on GitHub/GitLab events",
+    "meta_desc": "Free, open-source app. It keeps AI agents posted on GitHub and GitLab events and pulls you in only when there's no way around it.",
+    "og_desc": "Agents hear what matters right away. You're pulled in only as a last resort."
+  },
   "romankurnovskii/awesome-brew/hup": {
     "token": "romankurnovskii/awesome-brew/hup",
     "homepage": "https://yorben.me/hup/",
@@ -12702,6 +12826,13 @@
     "meta_desc": "Rime freezes everything outside the page into frosted ice for distraction-free reading, markup, and deep focus on macOS.",
     "og_desc": "Rime freezes everything outside the page into frosted ice for distraction-free reading, markup, and deep focus on macOS."
   },
+  "romankurnovskii/awesome-brew/selkie": {
+    "token": "romankurnovskii/awesome-brew/selkie",
+    "homepage": "https://yorben.me/selkie/",
+    "title": "Selkie - Free Mac App: Trackpad Edges as Volume & Brightness Sliders",
+    "meta_desc": "Hold right ⌘ and slide along the edge of your trackpad: volume on the right, brightness on the left. Free, open source and native, with no permissions to start with.",
+    "og_desc": "Hold right ⌘ and slide along the edge of your trackpad: volume on the right, brightness on the left. Free, open source and native, with no permissions to start with."
+  },
   "romankurnovskii/awesome-brew/shadowsocks-electron-arm": {
     "token": "romankurnovskii/awesome-brew/shadowsocks-electron-arm",
     "homepage": "https://github.com/nojsja/shadowsocks-electron",
@@ -12722,6 +12853,26 @@
     "title": "SnapApp: Free Snipping Tool for Mac with Annotations and OCR",
     "meta_desc": "SnapApp is a native snipping tool for Mac: capture any area with one shortcut and mark it up with arrows, shapes and text for free. Pro adds blur, solid redaction, numbered steps and offline OCR, as a subscription or one Lifetime payment.",
     "og_desc": "SnapApp is a native snipping tool for Mac: capture any area with one shortcut and mark it up with arrows, shapes and text for free. Pro adds blur, solid redaction, numbered steps and offline OCR, as a subscription or one Lifetime payment."
+  },
+  "romankurnovskii/awesome-brew/snapapp-draw": {
+    "token": "romankurnovskii/awesome-brew/snapapp-draw",
+    "homepage": "https://snapapp.im/draw-on-screen-mac",
+    "error": "HTTP 429"
+  },
+  "romankurnovskii/awesome-brew/snapapp-paint": {
+    "token": "romankurnovskii/awesome-brew/snapapp-paint",
+    "homepage": "https://snapapp.im/paint-for-mac",
+    "error": "HTTP 429"
+  },
+  "romankurnovskii/awesome-brew/snapapp-resize": {
+    "token": "romankurnovskii/awesome-brew/snapapp-resize",
+    "homepage": "https://snapapp.im/resize-images-mac",
+    "error": "HTTP 429"
+  },
+  "romankurnovskii/awesome-brew/snapapp-translate": {
+    "token": "romankurnovskii/awesome-brew/snapapp-translate",
+    "homepage": "https://snapapp.im/translate-screen-mac",
+    "error": "HTTP 429"
   },
   "romankurnovskii/awesome-brew/sqlectron-gui-arm": {
     "token": "romankurnovskii/awesome-brew/sqlectron-gui-arm",
@@ -13452,6 +13603,13 @@
     "meta_desc": "SuperCmd is a fast, native macOS launcher built in Swift with AI agents, unlimited clipboard history, snippets, window management, and Raycast extensions.",
     "og_desc": "A fast, native Mac launcher with AI agents, unlimited clipboard history, window management, snippets, and Raycast extensions."
   },
+  "shobhit99/tap/supercmd@beta": {
+    "token": "shobhit99/tap/supercmd@beta",
+    "homepage": "https://supercmd.sh/",
+    "title": "SuperCmd: Fast Mac Launcher & Raycast Alternative",
+    "meta_desc": "Open apps, find files and ask AI from one search bar. SuperCmd is a fast Mac launcher with clipboard history and window management. Free 7-day trial.",
+    "og_desc": "Open apps, find files and ask AI from one search bar. SuperCmd is a fast Mac launcher with clipboard history and window management. Free 7-day trial."
+  },
   "shobhit99/tap/superisland": {
     "token": "shobhit99/tap/superisland",
     "homepage": "https://dynamicisland.app/",
@@ -13465,6 +13623,13 @@
     "title": "The ecommerce platform to power your online business | Shopware",
     "meta_desc": "Shopware is a trendsetting ecommerce platform for building and customizing a fully responsive online store with the perfect blend of design and functionality.",
     "og_desc": "Shopware is a trendsetting ecommerce platform for building and customizing a fully responsive online store with the perfect blend of design and functionality."
+  },
+  "shopware/tap/shopware-lsp": {
+    "token": "shopware/tap/shopware-lsp",
+    "homepage": "https://github.com/shopware/shopware-lsp",
+    "title": "GitHub - shopware/shopware-lsp · GitHub",
+    "meta_desc": "Contribute to shopware/shopware-lsp development by creating an account on GitHub.",
+    "og_desc": "Contribute to shopware/shopware-lsp development by creating an account on GitHub."
   },
   "siddharthvaddem/openscreen/openscreen": {
     "token": "siddharthvaddem/openscreen/openscreen",
@@ -13784,6 +13949,20 @@
     "meta_desc": "🪞 Agentic AI chat client for macOS, iOS, and watchOS, built with SwiftUI - sozercan/ayna",
     "og_desc": "🪞 Agentic AI chat client for macOS, iOS, and watchOS, built with SwiftUI - sozercan/ayna"
   },
+  "sozercan/repo/helio": {
+    "token": "sozercan/repo/helio",
+    "homepage": "https://github.com/sozercan/helio",
+    "title": "GitHub - sozercan/helio: 🌞 A beautiful and native Reddit client for iOS, iPadOS and macOS · GitHub",
+    "meta_desc": "🌞 A beautiful and native Reddit client for iOS, iPadOS and macOS - sozercan/helio",
+    "og_desc": "🌞 A beautiful and native Reddit client for iOS, iPadOS and macOS - sozercan/helio"
+  },
+  "sozercan/repo/kafes": {
+    "token": "sozercan/repo/kafes",
+    "homepage": "https://github.com/sozercan/kafes",
+    "title": "GitHub - sozercan/kafes: 😶‍🌫️ Windows apps as native Mac windows, via RDP RemoteApp · GitHub",
+    "meta_desc": "😶‍🌫️ Windows apps as native Mac windows, via RDP RemoteApp - sozercan/kafes",
+    "og_desc": "😶‍🌫️ Windows apps as native Mac windows, via RDP RemoteApp - sozercan/kafes"
+  },
   "sozercan/repo/kaset": {
     "token": "sozercan/repo/kaset",
     "homepage": "https://github.com/sozercan/kaset",
@@ -13970,6 +14149,13 @@
     "title": "SuperCmd - Native macOS Launcher & Raycast Alternative",
     "meta_desc": "SuperCmd is a fast, native macOS launcher built in Swift with AI agents, unlimited clipboard history, snippets, window management, and Raycast extensions.",
     "og_desc": "A fast, native Mac launcher with AI agents, unlimited clipboard history, window management, snippets, and Raycast extensions."
+  },
+  "supercmdlabs/supercmd/supercmd@beta": {
+    "token": "supercmdlabs/supercmd/supercmd@beta",
+    "homepage": "https://supercmd.sh/",
+    "title": "SuperCmd: Fast Mac Launcher & Raycast Alternative",
+    "meta_desc": "Open apps, find files and ask AI from one search bar. SuperCmd is a fast Mac launcher with clipboard history and window management. Free 7-day trial.",
+    "og_desc": "Open apps, find files and ask AI from one search bar. SuperCmd is a fast Mac launcher with clipboard history and window management. Free 7-day trial."
   },
   "supersonic-app/supersonic/supersonic": {
     "token": "supersonic-app/supersonic/supersonic",
@@ -14209,6 +14395,13 @@
     "meta_desc": "TheBoringNotch: Not so boring notch That Rocks 🎸🎶. Contribute to TheBoredTeam/boring.notch development by creating an account on GitHub.",
     "og_desc": "TheBoringNotch: Not so boring notch That Rocks 🎸🎶. Contribute to TheBoredTeam/boring.notch development by creating an account on GitHub."
   },
+  "thebusydev/linux/deckcraft-linux": {
+    "token": "thebusydev/linux/deckcraft-linux",
+    "homepage": "https://getartcraft.com/apps/deckcraft",
+    "title": "DeckCraft: Fast, dynamic slide presentations, in pure Rust. - ArtCraft",
+    "meta_desc": "Slide masters, themes, 150+ vector shapes, transitions, animations and presenter view in a native app that opens and saves presentation files. No subscription, no cloud.",
+    "og_desc": "Build and deliver dynamic slide presentations, in pure Rust."
+  },
   "thebusydev/linux/firefox": {
     "token": "thebusydev/linux/firefox",
     "homepage": "https://www.mozilla.org/firefox/",
@@ -14222,6 +14415,20 @@
     "title": "Firefox: The fast, private browser that keeps you safe - Firefox.com",
     "meta_desc": "The independent browser that has your back. Firefox blocks trackers, has a free built-in VPN, puts you in control of AI, and never sells your personal data.",
     "og_desc": "The independent browser that has your back. Firefox blocks trackers, has a free built-in VPN, puts you in control of AI, and never sells your personal data."
+  },
+  "thebusydev/linux/fresh-editor-linux": {
+    "token": "thebusydev/linux/fresh-editor-linux",
+    "homepage": "https://getfresh.dev/",
+    "title": "Fresh - The Terminal IDE",
+    "meta_desc": "Fresh is a terminal IDE. One static binary, instant startup, broad LSP coverage, magit-style diff review, project-wide search, huge-file editing, SSH remote editing, and TypeScript plugins.",
+    "og_desc": "A modern terminal IDE. Easy to use, with the keys you already know, and designed for driving coding agents alongside a full-blown IDE and text editor."
+  },
+  "thebusydev/linux/gridcraft-linux": {
+    "token": "thebusydev/linux/gridcraft-linux",
+    "homepage": "https://getartcraft.com/apps/gridcraft",
+    "title": "GridCraft: Fast, native spreadsheets, rebuilt in pure Rust. - ArtCraft",
+    "meta_desc": "Ribbon tabs, formula bar, 500+ calculation functions, dynamic arrays, PivotTables and charts in a native spreadsheet app that reads and writes .xlsx files.",
+    "og_desc": "Fast, open-source spreadsheets and data analysis, rebuilt in pure Rust."
   },
   "thebusydev/linux/msedit": {
     "token": "thebusydev/linux/msedit",
@@ -14285,6 +14492,13 @@
     "title": "VSCodium - Open Source Binaries of VSCode",
     "meta_desc": "Free/Libre Open Source Software Binaries of VSCode",
     "og_desc": ""
+  },
+  "thebusydev/linux/wordcraft-linux": {
+    "token": "thebusydev/linux/wordcraft-linux",
+    "homepage": "https://getartcraft.com/apps/wordcraft",
+    "title": "WordCraft: A fast, open-source word processor, rebuilt in pure Rust. - ArtCraft",
+    "meta_desc": "The ribbon, styles, tables, track changes, references and mail merge in a native word processor that reads and writes .docx. Open source, offline, and fast.",
+    "og_desc": "Fast, open-source word processing, rebuilt in pure Rust."
   },
   "thedavidweng/tap/apple-say": {
     "token": "thedavidweng/tap/apple-say",
@@ -14710,6 +14924,13 @@
     "title": "GitHub - tmuxpack/tpack: A drop-in replacement for tmux-plugin-manager (tpm) with a TUI. Written in Go. · GitHub",
     "meta_desc": "A drop-in replacement for tmux-plugin-manager (tpm) with a TUI. Written in Go. - tmuxpack/tpack",
     "og_desc": "A drop-in replacement for tmux-plugin-manager (tpm) with a TUI. Written in Go. - tmuxpack/tpack"
+  },
+  "tomasmprado/tap/openshelf": {
+    "token": "tomasmprado/tap/openshelf",
+    "homepage": "https://tomasmprado.github.io/OpenShelf/",
+    "title": "OpenShelf - a Mac app for your reading",
+    "meta_desc": "A free, native Mac app for your Goodreads library: track what you're reading, suggestions that know your taste, a swipe deck to discover books, a bookcase view, widgets, Shortcuts, AI assistants (MCP), iCloud sync between Macs, stats and your year in books.",
+    "og_desc": "Track what you're reading, get suggestions that know your taste, swipe through books to discover, see your shelves as a bookcase, and more. Free, for macOS 13 and later."
   },
   "tonisives/tap/bmux": {
     "token": "tonisives/tap/bmux",
@@ -15431,6 +15652,13 @@
     "meta_desc": "Personal macOS tool for my own use. Contribute to xiaolai/sonovo development by creating an account on GitHub.",
     "og_desc": "Personal macOS tool for my own use. Contribute to xiaolai/sonovo development by creating an account on GitHub."
   },
+  "xiaolai/tap/tonus": {
+    "token": "xiaolai/tap/tonus",
+    "homepage": "https://github.com/xiaolai/tonus",
+    "title": "GitHub - xiaolai/tonus: Native multi-platform chromatic tuner, metronome, chord & rhythm studio · GitHub",
+    "meta_desc": "Native multi-platform chromatic tuner, metronome, chord & rhythm studio - xiaolai/tonus",
+    "og_desc": "Native multi-platform chromatic tuner, metronome, chord & rhythm studio - xiaolai/tonus"
+  },
   "xiaolai/tap/tsundoku": {
     "token": "xiaolai/tap/tsundoku",
     "homepage": "https://github.com/xiaolai/tsundoku",
@@ -15718,6 +15946,13 @@
     "title": "GitHub - zoispag/valsenv: Resolve ref+ secret references in dotenv files using helmfile/vals · GitHub",
     "meta_desc": "Resolve ref+ secret references in dotenv files using helmfile/vals - zoispag/valsenv",
     "og_desc": "Resolve ref+ secret references in dotenv files using helmfile/vals - zoispag/valsenv"
+  },
+  "zqxwce/tap/usbip": {
+    "token": "zqxwce/tap/usbip",
+    "homepage": "https://github.com/karstx/usbip-macos",
+    "title": "GitHub - karstx/usbip-macos: A USB/IP client for macOS · GitHub",
+    "meta_desc": "A USB/IP client for macOS. Contribute to karstx/usbip-macos development by creating an account on GitHub.",
+    "og_desc": "A USB/IP client for macOS. Contribute to karstx/usbip-macos development by creating an account on GitHub."
   },
   "zqxwce/tap/vphone-cli": {
     "token": "zqxwce/tap/vphone-cli",
