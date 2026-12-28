@@ -181,7 +181,8 @@ def test_an_unreadable_file_list_fails_instead_of_skipping_the_macos_tests(tmp_p
 
 @pytest.mark.parametrize("changes,extraction,passes", [
     ("success", "success", True), ("success", "skipped", True),
-    ("success", "failure", False), ("success", "cancelled", False),  # cancelled: GitHub had no Mac free
+    ("success", "failure", False), ("success", "cancelled", False),
+    ("success", "abandoned", False),  # undocumented: what GitHub reports when no Mac was free
     ("failure", "skipped", False), ("cancelled", "skipped", False),
 ])
 def test_required_check_fails_unless_the_macos_tests_passed_or_did_not_apply(changes, extraction, passes):
