@@ -970,10 +970,6 @@
     "status": "no_icon",
     "reason": "no app/suite/pkg artifact"
   },
-  "compozy/compozy/compozy": {
-    "status": "no_icon",
-    "reason": "no app/suite/pkg artifact"
-  },
   "compozy/compozy/skeeper": {
     "status": "no_icon",
     "reason": "no app/suite/pkg artifact"
