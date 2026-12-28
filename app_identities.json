@@ -54920,6 +54920,58 @@
       ],
       "extractionVersion": 5,
       "diagnostics": []
+    },
+    "egron": {
+      "caskVersion": "1.8.1",
+      "sourceURL": "https://github.com/Azzurriii/egron/releases/download/v1.8.1/Egron-1.8.1.dmg",
+      "artifactSHA256": "8fd50930c057de9f1f65b69eb02cd4c3fee08a2e68f10fb3294f2a22649cf836",
+      "apps": [
+        {
+          "bundleName": "Egron.app",
+          "bundleIdentifier": "io.egron.app"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "flectar-mail": {
+      "caskVersion": "0.1.0-beta.2",
+      "sourceURL": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.2/flectar-mail-0.1.0-beta.2-macos-arm64.dmg",
+      "artifactSHA256": "ca80791a798d38ac5fdbd873afa88eb45fb40ba91da8f4c6416cbdf583d4d110",
+      "apps": [
+        {
+          "bundleName": "Flectar Mail.app",
+          "bundleIdentifier": "com.flectar.mail"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "holeberry": {
+      "caskVersion": "1.6.0",
+      "sourceURL": "https://github.com/pedrovieira/Holeberry/releases/download/v1.6.0/Holeberry-1.6.0.dmg",
+      "artifactSHA256": "1abbc2f7d3b5049bbfb42f2ea7f09f22847636111a3fe935f2cad454526bfb26",
+      "apps": [
+        {
+          "bundleName": "Holeberry.app",
+          "bundleIdentifier": "me.pedrovieira.holeberry"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "shiyin": {
+      "caskVersion": "6.4.2",
+      "sourceURL": "https://github.com/juinwei7/Shiyin/releases/download/v6.4.2/Shiyin-6.4.2.dmg",
+      "artifactSHA256": "04354c4a186671bcf7665dfa00f90288afde45e5505f2a22e44f31aba7c13af5",
+      "apps": [
+        {
+          "bundleName": "Shiyin.app",
+          "bundleIdentifier": "com.weiwei.shiyin"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     }
   }
 }
