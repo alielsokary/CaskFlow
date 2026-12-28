@@ -25,11 +25,13 @@ from app_identities import (MANIFEST, _safe_relative, artifact_matches, declared
                             needs_refresh, needs_targeted_refresh, record_extraction)
 
 from icons_state import (  # noqa: F401  (re-exported for curate_icons/tests)
+    CURATED_FILE,
     ICONS_BRANCH,
     REPO_ROOT,
     REPORT_FILE,
     ExtractError,
     _git,
+    curated_tokens,
     load_report,
     published_tokens,
     record,
@@ -910,6 +912,7 @@ def main(argv: list[str] | None = None) -> int:
     by_token = {c["token"]: c for c in api_casks}
 
     report = load_report()
+    curated = curated_tokens()
     if (args.identity_backfill or args.identity_refresh) and not args.tokens and not args.retry_parked:
         show = _git(REPO_ROOT, "show", f"FETCH_HEAD:{MANIFEST}")
         identities = json.loads(show.stdout).get("casks", {}) if show.returncode == 0 else {}
@@ -944,6 +947,9 @@ def main(argv: list[str] | None = None) -> int:
             dirty.add(token)
             if status == "ok":
                 ok += 1
+            if token in curated:
+                detail += " (curated icon kept)"
+            elif status == "ok":
                 _record_ok(token, detail, report)
                 if args.publish:
                     pending[token] = args.output_dir / f"{token}.png"
@@ -954,7 +960,7 @@ def main(argv: list[str] | None = None) -> int:
             if args.publish:
                 _flush_if_due(report, pending, dirty, identity_file)
             note = ""
-            if status == "failed":
+            if status == "failed" and token not in curated:
                 attempts = report[token]["attempts"]
                 note = (f" [attempt {attempts} - parked]" if attempts >= MAX_ATTEMPTS
                         else f" [attempt {attempts}/{MAX_ATTEMPTS}]")
