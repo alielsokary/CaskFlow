@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedDate": "2026-12-27",
-  "totalCasks": 5155,
+  "generatedDate": "2026-12-28",
+  "totalCasks": 5160,
   "categories": {
     "developerTools": {
       "displayName": "Developer Tools",
@@ -2948,6 +2948,12 @@
         "ai"
       ]
     },
+    "capybar": {
+      "primary": "menuBar",
+      "secondary": [
+        "utilities"
+      ]
+    },
     "carbide-create": {
       "primary": "designGraphics",
       "secondary": []
@@ -5770,6 +5776,12 @@
       "primary": "developerTools",
       "secondary": []
     },
+    "egron": {
+      "primary": "securityPrivacy",
+      "secondary": [
+        "utilities"
+      ]
+    },
     "eigent": {
       "primary": "developerTools",
       "secondary": [
@@ -6716,6 +6728,10 @@
     },
     "fldigi": {
       "primary": "scienceEducation",
+      "secondary": []
+    },
+    "flectar-mail": {
+      "primary": "communication",
       "secondary": []
     },
     "fleet": {
@@ -8525,6 +8541,13 @@
     "holavpn": {
       "primary": "securityPrivacy",
       "secondary": []
+    },
+    "holeberry": {
+      "primary": "menuBar",
+      "secondary": [
+        "securityPrivacy",
+        "utilities"
+      ]
     },
     "holst": {
       "primary": "productivity",
@@ -18318,6 +18341,12 @@
     "shimonote": {
       "primary": "productivity",
       "secondary": []
+    },
+    "shiyin": {
+      "primary": "productivity",
+      "secondary": [
+        "audioMusic"
+      ]
     },
     "shop-different": {
       "primary": "designGraphics",
