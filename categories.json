@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedDate": "2026-12-28",
+  "generatedDate": "2026-12-29",
   "totalCasks": 5160,
   "categories": {
     "developerTools": {
@@ -11045,7 +11045,7 @@
       "primary": "utilities",
       "secondary": []
     },
-    "longbridge-pro": {
+    "longbridge": {
       "primary": "financeCrypto",
       "secondary": []
     },
