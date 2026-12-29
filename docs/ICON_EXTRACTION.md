@@ -11,7 +11,8 @@ https://raw.githubusercontent.com/alielsokary/CaskFlow/icons/<token>.png   (fall
 ```
 
 256×256 PNG per cask token. Scheduled runs skip existing icons; explicit
-`--tokens` re-extracts them. Publishing purges changed PNGs from jsDelivr;
+`--tokens` re-extracts them. Tokens in `data/curated_icons.json` only refresh their
+identities; `scripts/curate_icons.py` publishes their icons. Publishing purges changed PNGs from jsDelivr;
 purge failures are reported without undoing publication. jsDelivr caches branch refs for 12h at the edge and mirrors
 served files permanently to its own storage; new icons are visible within
 minutes on first request, cached aggressively thereafter.
