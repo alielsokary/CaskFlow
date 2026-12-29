@@ -9,6 +9,7 @@ import tempfile
 from pathlib import Path
 
 from extract_icons import (
+    CURATED_FILE,
     DEFAULT_UA,
     ICON_SIZE,
     REPO_ROOT,
@@ -17,8 +18,6 @@ from extract_icons import (
     record,
     run,
 )
-
-MAPPING_FILE = REPO_ROOT / "data" / "curated_icons.json"
 
 
 def fetch_icon(url: str, dest_png: Path) -> str | None:
@@ -43,7 +42,7 @@ def _select_mapping(mapping: dict[str, str], tokens: list[str] | None) -> dict[s
         return mapping
     missing = [t for t in tokens if t not in mapping]
     if missing:
-        raise SystemExit(f"not in {MAPPING_FILE.name}: {missing}")
+        raise SystemExit(f"not in {CURATED_FILE.name}: {missing}")
     return {t: mapping[t] for t in tokens}
 
 
@@ -68,13 +67,12 @@ def main(argv: list[str] | None = None) -> int:
                         default=REPO_ROOT / "icons_out" / "curated")
     args = parser.parse_args(argv)
 
-    mapping = _select_mapping(json.loads(MAPPING_FILE.read_text(encoding="utf-8")), args.tokens)
+    mapping = _select_mapping(json.loads(CURATED_FILE.read_text(encoding="utf-8")), args.tokens)
     pngs = _download_all(mapping, args.output_dir)
 
     if args.publish and pngs:
         report = load_report()
         for token in pngs:
-            # Provenance also keeps curated tokens out of extractor selection.
             record(report, token, "curated", f"official vendor asset: {mapping[token]}")
         publish_batch(pngs, report, dirty=set(pngs))
     elif not args.publish:
