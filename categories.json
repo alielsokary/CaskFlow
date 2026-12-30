@@ -1,7 +1,7 @@
 {
   "version": 2,
   "generatedDate": "2026-12-30",
-  "totalCasks": 5166,
+  "totalCasks": 5167,
   "categories": {
     "developerTools": {
       "displayName": "Developer Tools",
@@ -7632,6 +7632,10 @@
     },
     "gifox": {
       "primary": "utilities",
+      "secondary": []
+    },
+    "gigperformer": {
+      "primary": "audioMusic",
       "secondary": []
     },
     "gimp": {
