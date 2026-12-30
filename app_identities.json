@@ -54972,6 +54972,146 @@
       ],
       "extractionVersion": 5,
       "diagnostics": []
+    },
+    "spaceeye": {
+      "caskVersion": "3.0.2",
+      "sourceURL": "https://github.com/KYDronePilot/SpaceEye/releases/download/v3.0.2/SpaceEye-3.0.2-arm64.dmg",
+      "artifactSHA256": "572f917ad31aae8306f767d2011c74eaee2825a3d340579ba1c1708a43d55bec",
+      "apps": [
+        {
+          "bundleName": "SpaceEye.app",
+          "bundleIdentifier": "com.kydronepilot.spaceeye"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "elevenai": {
+      "caskVersion": "1.1.7",
+      "sourceURL": "https://eleven-apps-public-cdn-elevenscribe.elevenlabs.io/ElevenAI-1.1.7-arm64-mac.zip",
+      "artifactSHA256": "0869e943137a7924df0eccc7b432460931d5aca84179a5fcf32acecca407305f",
+      "apps": [
+        {
+          "bundleName": "ElevenAI.app",
+          "bundleIdentifier": "io.elevenlabs.elevenscribe"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "gigperformer": {
+      "caskVersion": "5.4.2",
+      "sourceURL": "https://files.gigperformer.com/GP5Pro/GigPerformer5-Universal-5.4.2.dmg",
+      "artifactSHA256": "1bb1ffc3d7d6f48c008558b0ebb3a35f66def3a318fe61052b49bf9fc07fe29e",
+      "apps": [
+        {
+          "bundleName": "GigPerformer5.app",
+          "bundleIdentifier": "com.deskew.gigperformer5",
+          "packageIdentifier": "com.deskew.pkg.GP5",
+          "installedPath": "/Applications/GigPerformer5.app"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": [
+        {
+          "artifact": "GPRelayer.pkg/PackageInfo",
+          "reason": "no application payload under /Applications"
+        },
+        {
+          "artifact": "Install+TH-U+for+Gig+Performer+2.0.15+Mac.pkg/PackageInfo",
+          "reason": "no application payload under /Applications"
+        },
+        {
+          "artifact": "LostIn70s.pkg/PackageInfo",
+          "reason": "no application payload under /Applications"
+        },
+        {
+          "artifact": "SynthMasterPlayerContentGP.pkg/PackageInfo",
+          "reason": "no application payload under /Applications"
+        },
+        {
+          "artifact": "SynthMasterPlayerVST3.pkg/PackageInfo",
+          "reason": "no application payload under /Applications"
+        }
+      ]
+    },
+    "capybar": {
+      "caskVersion": "0.13.0",
+      "sourceURL": "https://github.com/stepn1k/CapyBar/releases/download/v0.13.0/CapyBar.zip",
+      "artifactSHA256": "0d8f6f3171a66f53f4c300e49849736ed5dedddeb2ea30201212b8ecf6441e63",
+      "apps": [
+        {
+          "bundleName": "CapyBar.app",
+          "bundleIdentifier": "app.capybar.CapyBar"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "myxterm": {
+      "caskVersion": "1.0.1",
+      "sourceURL": "https://github.com/adramelech/MyXterm/releases/download/v1.0.1/myxterm-macos-arm64-v1.0.1.dmg",
+      "artifactSHA256": "3ee709185e59e5556fedeeff1ef6a635ffb67d963cfd45fe42c6715a0ca0f043",
+      "apps": [
+        {
+          "bundleName": "MyXterm.app",
+          "bundleIdentifier": "org.myxterm.MyXterm"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "kurlo": {
+      "caskVersion": "3.4.0",
+      "sourceURL": "https://github.com/stormhop/kurlo/releases/download/v3.4.0/kurlo-3.4.0-darwin-universal.dmg",
+      "artifactSHA256": "bb3528a31207dfe918d1304f9d9eed5a6e355e15ad44dc4d9bf6058afabd3a7b",
+      "apps": [
+        {
+          "bundleName": "Kurlo.app",
+          "bundleIdentifier": "dev.kurlo.app"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "elyx": {
+      "caskVersion": "1.0.3,d94a5338-2b18-4a8e-ad75-e986204b0d57",
+      "sourceURL": "https://updates.elyx.design/public/builds/d94a5338-2b18-4a8e-ad75-e986204b0d57/Elyx-1.0.3-arm64.dmg",
+      "artifactSHA256": "af1701256f09ccc2493f2a5b24cfd9395903d96a3c1c2a371d9496c1c95ea73a",
+      "apps": [
+        {
+          "bundleName": "Elyx.app",
+          "bundleIdentifier": "design.elyx.app"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "longbridge": {
+      "caskVersion": "1.4.1,ba8745c",
+      "sourceURL": "https://assets.lbkrs.com/github/release/longbridge-desktop/stable/longbridge-v1.4.1-gba8745c-macos-aarch64.dmg",
+      "artifactSHA256": "a957a2aa9f9530f5e1a635840dd2168fb2bb3decef15ed55aa91420fccf532ac",
+      "apps": [
+        {
+          "bundleName": "Longbridge.app",
+          "bundleIdentifier": "com.longbridge.app.desktop"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "stremio-native": {
+      "caskVersion": "2.1.5,30-216-1-06067244446b",
+      "sourceURL": "https://dl.strem.io/apple/macos/release/Stremio-2.1.5-30-216-1-06067244446b.zip",
+      "artifactSHA256": "e643a3b552b1e136ffc9af579e0200adc8d583837b20ef6d07b2c4949b236637",
+      "apps": [
+        {
+          "bundleName": "Stremio.app",
+          "bundleIdentifier": "com.stremio.pal"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     }
   }
 }
