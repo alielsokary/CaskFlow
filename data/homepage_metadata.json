@@ -9182,6 +9182,13 @@
     "og_desc": "GUI wrapper for png2icons. Contribute to sprout2000/elephicon development by creating an account on GitHub."
   },
   {
+    "token": "elevenai",
+    "homepage": "https://elevenlabs.io/elevenai",
+    "title": "ElevenAI: AI Meeting Notes And Dictation For Mac And Windows",
+    "meta_desc": "Meeting notes and dictation in 90+ languages, powered by our most accurate speech to text model. No bot in the call. Free in early access on Mac and Windows.",
+    "og_desc": "Meeting notes and dictation in 90+ languages, powered by our most accurate speech to text model. No bot in the call. Free in early access on Mac and Windows."
+  },
+  {
     "token": "elgato-camera-hub",
     "homepage": "https://www.elgato.com/ww/en/s/downloads",
     "title": "Chevron Up",
@@ -9264,6 +9271,13 @@
     "title": "Elpass - Personal Digital Vault",
     "meta_desc": "",
     "og_desc": ""
+  },
+  {
+    "token": "elyx",
+    "homepage": "https://elyx.design/",
+    "title": "Elyx - Design with your agents, right where you build",
+    "meta_desc": "With Elyx, designs live with your code, so agents can work with them directly. Free for macOS, Windows and Linux.",
+    "og_desc": "With Elyx, designs live with your code, so agents can work with them directly. Free for macOS, Windows and Linux."
   },
   {
     "token": "emacs-app",
@@ -33922,6 +33936,13 @@
     "og_desc": ""
   },
   {
+    "token": "kurlo",
+    "homepage": "https://kurlo.dev/",
+    "title": "Kurlo - free, open-source API client and Postman alternative",
+    "meta_desc": "A free, open-source desktop API client for HTTP, GraphQL, gRPC streams, Kafka, NATS, RabbitMQ, MQTT, SOAP, WebSocket, Socket.IO, SSE, MCP and AI requests. Capture browser traffic, browse the API specs you depend on, link variables to Vault, 1Password, AWS, Google Cloud, Azure or Passwork, and let the Kurlo agent with any model, Claude Code or Codex run your requests, explain failures and write tests, asking before every change. Saved as YAML in your repo. No account, no cloud, no telemetry.",
+    "og_desc": "A free, open-source desktop API client for HTTP, GraphQL, gRPC streams, Kafka, NATS, RabbitMQ, MQTT, SOAP, WebSocket, Socket.IO, SSE, MCP and AI requests. Capture browser traffic, browse the API specs you depend on, link variables to Vault, 1Password, AWS, Google Cloud, Azure or Passwork, and let the Kurlo agent with any model, Claude Code or Codex run your requests, explain failures and write tests, asking before every change. Saved as YAML in your repo. No account, no cloud, no telemetry."
+  },
+  {
     "token": "kvirc",
     "homepage": "https://www.kvirc.net/",
     "title": "KVIrc.net - The Visual IRC Client",
@@ -38236,6 +38257,13 @@
     "title": "Mythic | The elegant way to play Windows® games on Mac.",
     "meta_desc": "The elegant way to play Windows® games on Mac.",
     "og_desc": "The elegant way to play Windows® games on Mac."
+  },
+  {
+    "token": "myxterm",
+    "homepage": "https://myxterm.org/",
+    "title": "MyXterm: free open-source SSH client for Mac, Windows, Linux",
+    "meta_desc": "MyXterm 1.0 is a free, open-source SSH client and connection manager for Mac, Windows and Linux: SFTP panel, RDP and VNC tabs, tunnels, serial. No account.",
+    "og_desc": "MyXterm 1.0 is a free, open-source SSH client and connection manager for Mac, Windows and Linux: SFTP panel, RDP and VNC tabs, tunnels, serial. No account."
   },
   {
     "token": "n1ghtshade",
@@ -47438,6 +47466,13 @@
     "og_desc": "Spacedrive is an open source cross-platform file explorer, powered by a virtual distributed filesystem written in Rust. - spacedriveapp/spacedrive"
   },
   {
+    "token": "spaceeye",
+    "homepage": "https://spaceeye.app/",
+    "title": "SpaceEye: Live satellite wallpaper for Mac and Windows",
+    "meta_desc": "SpaceEye keeps the latest image of the Earth from a weather satellite on your desktop, with a new one every 15 to 20 minutes. Free and open source, for Mac and Windows.",
+    "og_desc": "SpaceEye keeps the latest image of the Earth from a weather satellite on your desktop, with a new one every 15 to 20 minutes. Free and open source, for Mac and Windows."
+  },
+  {
     "token": "spaceid",
     "homepage": "https://github.com/dshnkao/SpaceId/",
     "title": "GitHub - dshnkao/SpaceId: macOS space indicator · GitHub",
@@ -48207,6 +48242,13 @@
   {
     "token": "stremio",
     "homepage": "https://www.strem.io/",
+    "title": "Stremio - Freedom to Stream",
+    "meta_desc": "Watch videos, movies, TV series and TV channels instantly.",
+    "og_desc": "Watch your favorite videos, movies and TV series."
+  },
+  {
+    "token": "stremio-native",
+    "homepage": "https://www.stremio.com/",
     "title": "Stremio - Freedom to Stream",
     "meta_desc": "Watch videos, movies, TV series and TV channels instantly.",
     "og_desc": "Watch your favorite videos, movies and TV series."

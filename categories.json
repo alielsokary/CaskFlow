@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedDate": "2026-12-29",
-  "totalCasks": 5160,
+  "generatedDate": "2026-12-30",
+  "totalCasks": 5166,
   "categories": {
     "developerTools": {
       "displayName": "Developer Tools",
@@ -5894,6 +5894,12 @@
       "primary": "utilities",
       "secondary": []
     },
+    "elevenai": {
+      "primary": "productivity",
+      "secondary": [
+        "ai"
+      ]
+    },
     "elgato-camera-hub": {
       "primary": "other",
       "secondary": []
@@ -5943,6 +5949,13 @@
     "elpass": {
       "primary": "securityPrivacy",
       "secondary": []
+    },
+    "elyx": {
+      "primary": "designGraphics",
+      "secondary": [
+        "developerTools",
+        "ai"
+      ]
     },
     "emacs-app": {
       "primary": "developerTools",
@@ -10373,6 +10386,12 @@
         "productivity"
       ]
     },
+    "kurlo": {
+      "primary": "developerTools",
+      "secondary": [
+        "ai"
+      ]
+    },
     "kvirc": {
       "primary": "communication",
       "secondary": []
@@ -13162,6 +13181,12 @@
     "mythic": {
       "primary": "games",
       "secondary": []
+    },
+    "myxterm": {
+      "primary": "developerTools",
+      "secondary": [
+        "utilities"
+      ]
     },
     "n1ghtshade": {
       "primary": "utilities",
@@ -19090,6 +19115,10 @@
       "primary": "utilities",
       "secondary": []
     },
+    "spaceeye": {
+      "primary": "screensaverWallpaper",
+      "secondary": []
+    },
     "spaceid": {
       "primary": "menuBar",
       "secondary": [
@@ -19592,6 +19621,10 @@
       ]
     },
     "stremio": {
+      "primary": "videoMedia",
+      "secondary": []
+    },
+    "stremio-native": {
       "primary": "videoMedia",
       "secondary": []
     },
