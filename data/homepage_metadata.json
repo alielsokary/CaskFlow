@@ -29663,6 +29663,13 @@
     "og_desc": "Gifox for Mac is a simple GIF maker app to create high-quality animated GIFs from screen and videos - record, convert, capture, edit, compress, optimize."
   },
   {
+    "token": "gigperformer",
+    "homepage": "https://gigperformer.com/",
+    "title": "Gig Performer - live audio plugin host, AU, VST3 and VST host",
+    "meta_desc": "Gig Performer is a premium audio plugin host - AU host, VST3 host and VST host - for live performance and session musicians.",
+    "og_desc": "Gig Performer is a premium audio plugin host - AU host, VST3 host and VST host - for live performance and session musicians."
+  },
+  {
     "token": "gimp",
     "homepage": "https://www.gimp.org/",
     "title": "GIMP - GNU Image Manipulation Program",
