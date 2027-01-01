@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedDate": "2026-12-30",
-  "totalCasks": 5167,
+  "generatedDate": "2027-01-01",
+  "totalCasks": 5170,
   "categories": {
     "developerTools": {
       "displayName": "Developer Tools",
@@ -16779,6 +16779,10 @@
       "primary": "utilities",
       "secondary": []
     },
+    "quiver": {
+      "primary": "games",
+      "secondary": []
+    },
     "quo": {
       "primary": "communication",
       "secondary": []
@@ -17063,6 +17067,12 @@
     "recents": {
       "primary": "productivity",
       "secondary": []
+    },
+    "recognizeme": {
+      "primary": "securityPrivacy",
+      "secondary": [
+        "utilities"
+      ]
     },
     "recordly": {
       "primary": "videoMedia",
@@ -20283,6 +20293,12 @@
     },
     "tapmap": {
       "primary": "securityPrivacy",
+      "secondary": [
+        "utilities"
+      ]
+    },
+    "tart": {
+      "primary": "developerTools",
       "secondary": [
         "utilities"
       ]
