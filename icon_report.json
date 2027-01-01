@@ -950,8 +950,8 @@
   "gpxsee": {
     "status": "failed",
     "reason": "download failed: curl: (56) The requested URL returned error: 404",
-    "attempts": 4,
-    "updated": "2026-12-02"
+    "attempts": 5,
+    "updated": "2027-01-01"
   },
   "graalvm-jdk": {
     "status": "curated",
@@ -968,8 +968,8 @@
   "green-go-control": {
     "status": "failed",
     "reason": "sha256 mismatch (got 7e5bf0886337...)",
-    "attempts": 9,
-    "updated": "2026-12-02"
+    "attempts": 10,
+    "updated": "2027-01-01"
   },
   "grid-clock": {
     "status": "no_icon",
@@ -992,8 +992,8 @@
   "guitar-pro": {
     "status": "failed",
     "reason": "download failed: curl: (56) The requested URL returned error: 404",
-    "attempts": 4,
-    "updated": "2026-12-02"
+    "attempts": 5,
+    "updated": "2027-01-01"
   },
   "hashbackup": {
     "status": "no_icon",
@@ -1028,8 +1028,8 @@
   "huly": {
     "status": "failed",
     "reason": "download failed: curl: (56) The requested URL returned error: 403",
-    "attempts": 6,
-    "updated": "2026-12-02"
+    "attempts": 7,
+    "updated": "2027-01-01"
   },
   "hy-rpe2": {
     "status": "no_icon",
@@ -1058,8 +1058,8 @@
   "icollections": {
     "status": "failed",
     "reason": "download failed: curl: (56) The requested URL returned error: 403",
-    "attempts": 6,
-    "updated": "2026-12-02"
+    "attempts": 7,
+    "updated": "2027-01-01"
   },
   "id3-editor": {
     "status": "failed",
@@ -1070,14 +1070,14 @@
   "ideamaker": {
     "status": "failed",
     "reason": "download failed: curl: (56) The requested URL returned error: 403",
-    "attempts": 4,
-    "updated": "2026-12-02"
+    "attempts": 5,
+    "updated": "2027-01-01"
   },
   "ifunbox": {
     "status": "failed",
     "reason": "download failed: curl: (56) The requested URL returned error: 403",
-    "attempts": 4,
-    "updated": "2026-12-02"
+    "attempts": 5,
+    "updated": "2027-01-01"
   },
   "ijhttp": {
     "status": "no_icon",
@@ -1106,14 +1106,8 @@
   "ioquake3": {
     "status": "failed",
     "reason": "download failed: curl: (56) The requested URL returned error: 403",
-    "attempts": 9,
-    "updated": "2026-12-02"
-  },
-  "ipremoteutility": {
-    "status": "failed",
-    "reason": "download failed: curl: (22) The requested URL returned error: 404",
-    "attempts": 6,
-    "updated": "2026-12-02"
+    "attempts": 10,
+    "updated": "2027-01-01"
   },
   "ipynb-quicklook": {
     "status": "no_icon",
@@ -1196,14 +1190,14 @@
   "konica-minolta-bizhub-c750i-driver": {
     "status": "failed",
     "reason": "download failed:                                                                 ^",
-    "attempts": 8,
-    "updated": "2026-12-02"
+    "attempts": 9,
+    "updated": "2027-01-01"
   },
   "konica-minolta-bizhub-c759-c658-c368-c287-c3851-driver": {
     "status": "failed",
     "reason": "download failed:                                                                 ^",
-    "attempts": 8,
-    "updated": "2026-12-02"
+    "attempts": 9,
+    "updated": "2027-01-01"
   },
   "kotlin-lsp": {
     "status": "curated",
@@ -1214,8 +1208,8 @@
   "langgraph-studio": {
     "status": "failed",
     "reason": "download failed: curl: (56) The requested URL returned error: 404",
-    "attempts": 4,
-    "updated": "2026-12-02"
+    "attempts": 5,
+    "updated": "2027-01-01"
   },
   "lego-mindstorms-ev3": {
     "status": "no_icon",
@@ -1268,8 +1262,8 @@
   "limitless": {
     "status": "failed",
     "reason": "download failed:   0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0curl: (6) Could not resolve host: download.limitless.ai",
-    "attempts": 4,
-    "updated": "2026-12-02"
+    "attempts": 5,
+    "updated": "2027-01-01"
   },
   "livetail": {
     "status": "no_icon",
@@ -1280,8 +1274,8 @@
   "lo-rain": {
     "status": "failed",
     "reason": "download failed: curl: (56) The requested URL returned error: 404",
-    "attempts": 6,
-    "updated": "2026-12-02"
+    "attempts": 7,
+    "updated": "2027-01-01"
   },
   "logdna-cli": {
     "status": "no_icon",
@@ -1315,21 +1309,21 @@
   },
   "lotus": {
     "status": "failed",
-    "reason": "download failed: curl: (7) Failed to connect to app-updates.vadimdemedes.com port 443 after 153 ms: Couldn't connect to server",
-    "attempts": 9,
-    "updated": "2026-12-02"
+    "reason": "download failed: how to fix it, please visit the web page mentioned above.",
+    "attempts": 10,
+    "updated": "2027-01-01"
   },
   "ludwig": {
     "status": "failed",
-    "reason": "download failed: curl: (56) The requested URL returned error: 403",
-    "attempts": 9,
-    "updated": "2026-12-02"
+    "reason": "download failed: curl: (6) Could not resolve host: assets.ludwig.guru",
+    "attempts": 10,
+    "updated": "2027-01-01"
   },
   "lumen": {
     "status": "failed",
     "reason": "sha256 mismatch (got 32f7a616f25e...)",
-    "attempts": 4,
-    "updated": "2026-12-02"
+    "attempts": 5,
+    "updated": "2027-01-01"
   },
   "lw-scanner": {
     "status": "no_icon",
@@ -1340,8 +1334,8 @@
   "macdive": {
     "status": "failed",
     "reason": "download failed: curl: (56) The requested URL returned error: 403",
-    "attempts": 6,
-    "updated": "2026-12-02"
+    "attempts": 7,
+    "updated": "2027-01-01"
   },
   "macfuse": {
     "status": "no_icon",
@@ -1357,9 +1351,9 @@
   },
   "macpar-deluxe": {
     "status": "failed",
-    "reason": "download failed: curl: (56) The requested URL returned error: 404",
-    "attempts": 8,
-    "updated": "2026-12-02"
+    "reason": "hdiutil attach failed: hdiutil: attach failed - image not recognized",
+    "attempts": 9,
+    "updated": "2027-01-01"
   },
   "macs-fan-control": {
     "status": "failed",
@@ -1399,9 +1393,9 @@
   },
   "makemkv": {
     "status": "failed",
-    "reason": "sha256 mismatch (got e3adad095fb9...)",
-    "attempts": 4,
-    "updated": "2026-12-02"
+    "reason": "sha256 mismatch (got 0757119283b4...)",
+    "attempts": 5,
+    "updated": "2027-01-01"
   },
   "markdown-service-tools": {
     "status": "no_icon",
@@ -1424,8 +1418,8 @@
   "mechvibes": {
     "status": "failed",
     "reason": "download failed: curl: (56) The requested URL returned error: 404",
-    "attempts": 4,
-    "updated": "2026-12-02"
+    "attempts": 5,
+    "updated": "2027-01-01"
   },
   "messenger": {
     "status": "failed",
@@ -1442,8 +1436,8 @@
   "micro-sniff": {
     "status": "failed",
     "reason": "download failed: curl: (56) The requested URL returned error: 404",
-    "attempts": 6,
-    "updated": "2026-12-02"
+    "attempts": 7,
+    "updated": "2027-01-01"
   },
   "microsoft-office": {
     "status": "curated",
@@ -1466,8 +1460,8 @@
   "mimecast": {
     "status": "failed",
     "reason": "download failed: curl: (23) Failure writing output to destination, passed 16100 returned 4294967295",
-    "attempts": 9,
-    "updated": "2026-12-02"
+    "attempts": 10,
+    "updated": "2027-01-01"
   },
   "miniconda": {
     "status": "curated",
@@ -1610,8 +1604,8 @@
   "olympus": {
     "status": "failed",
     "reason": "download failed: curl: (56) The requested URL returned error: 404",
-    "attempts": 4,
-    "updated": "2026-12-02"
+    "attempts": 5,
+    "updated": "2027-01-01"
   },
   "openforis-collect": {
     "status": "no_icon",
@@ -1694,8 +1688,8 @@
   "outguess": {
     "status": "failed",
     "reason": "download failed: curl: (56) The requested URL returned error: 403",
-    "attempts": 4,
-    "updated": "2026-12-02"
+    "attempts": 5,
+    "updated": "2027-01-01"
   },
   "output-factory": {
     "status": "no_icon",

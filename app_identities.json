@@ -55138,6 +55138,19 @@
       ],
       "extractionVersion": 5,
       "diagnostics": []
+    },
+    "ipremoteutility": {
+      "caskVersion": "1.11.0",
+      "sourceURL": "https://flandersscientific.s3.us-east-2.amazonaws.com/ip-remote/release/IPRemoteUtility-1.11.0-macOS.zip",
+      "artifactSHA256": "0c429fab7602e33f6035859208156b5809870b424a42849e77c9ebc4857b34c7",
+      "apps": [
+        {
+          "bundleName": "IPRemoteUtility.app",
+          "bundleIdentifier": "Flanders.IPRemoteUtility"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     }
   }
 }
