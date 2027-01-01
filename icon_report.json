@@ -13,9 +13,9 @@
   },
   "abstract": {
     "status": "failed",
-    "reason": "sha256 mismatch (got 43b73f9dbfb6...)",
-    "attempts": 6,
-    "updated": "2026-12-02"
+    "reason": "sha256 mismatch (got fe7aba8050ab...)",
+    "attempts": 7,
+    "updated": "2027-01-01"
   },
   "acronis-true-image-cleanup-tool": {
     "status": "no_icon",
@@ -32,20 +32,20 @@
   "after-dark-classic": {
     "status": "failed",
     "reason": "download failed: curl: (56) The requested URL returned error: 404",
-    "attempts": 4,
-    "updated": "2026-12-02"
+    "attempts": 5,
+    "updated": "2027-01-01"
   },
   "aifun": {
     "status": "failed",
     "reason": "download failed: how to fix it, please visit the web page mentioned above.",
-    "attempts": 4,
-    "updated": "2026-12-02"
+    "attempts": 5,
+    "updated": "2027-01-01"
   },
   "algodoo": {
     "status": "failed",
     "reason": "download failed: curl: (56) The requested URL returned error: 403",
-    "attempts": 9,
-    "updated": "2026-12-02"
+    "attempts": 10,
+    "updated": "2027-01-01"
   },
   "alisma": {
     "status": "no_icon",
@@ -103,9 +103,9 @@
   },
   "apache-directory-studio": {
     "status": "failed",
-    "reason": "sha256 mismatch (got bfa10deba4a4...)",
-    "attempts": 6,
-    "updated": "2026-12-02"
+    "reason": "sha256 mismatch (got 27f943d2618b...)",
+    "attempts": 7,
+    "updated": "2027-01-01"
   },
   "apple-hewlett-packard-printer-drivers": {
     "status": "no_icon",
@@ -152,20 +152,14 @@
   "assinador-serpro": {
     "status": "failed",
     "reason": "download failed: curl: (56) The requested URL returned error: 504",
-    "attempts": 4,
-    "updated": "2026-12-02"
+    "attempts": 5,
+    "updated": "2027-01-01"
   },
   "atok": {
     "status": "no_icon",
     "reason": "no .icns in Resources",
     "attempts": 0,
     "updated": "2026-07-08"
-  },
-  "attachecase": {
-    "status": "failed",
-    "reason": "download failed: curl: (56) The requested URL returned error: 404",
-    "attempts": 9,
-    "updated": "2026-12-02"
   },
   "autodesk-fusion": {
     "status": "review",
@@ -176,8 +170,8 @@
   "avast-secure-browser": {
     "status": "failed",
     "reason": "download failed: curl: (22) The requested URL returned error: 404",
-    "attempts": 6,
-    "updated": "2026-12-02"
+    "attempts": 7,
+    "updated": "2027-01-01"
   },
   "avast-security": {
     "status": "curated",
@@ -242,8 +236,8 @@
   "blurred": {
     "status": "failed",
     "reason": "download failed: curl: (56) The requested URL returned error: 404",
-    "attempts": 4,
-    "updated": "2026-12-02"
+    "attempts": 5,
+    "updated": "2027-01-01"
   },
   "bonitastudiocommunity": {
     "status": "no_icon",
@@ -266,8 +260,8 @@
   "boxcryptor": {
     "status": "failed",
     "reason": "download failed:   0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0curl: (6) Could not resolve host: downloads.boxcryptor.com",
-    "attempts": 4,
-    "updated": "2026-12-02"
+    "attempts": 5,
+    "updated": "2027-01-01"
   },
   "brooklyn": {
     "status": "no_icon",
@@ -283,9 +277,9 @@
   },
   "cahier": {
     "status": "failed",
-    "reason": "sha256 mismatch (got a8c555fd5348...)",
-    "attempts": 4,
-    "updated": "2026-12-02"
+    "reason": "sha256 mismatch (got b7217ccf241e...)",
+    "attempts": 5,
+    "updated": "2027-01-01"
   },
   "caldigit-thunderbolt-charging": {
     "status": "no_icon",
@@ -313,9 +307,9 @@
   },
   "canon-mg2500-driver": {
     "status": "failed",
-    "reason": "download failed: curl: (56) The requested URL returned error: 404",
-    "attempts": 8,
-    "updated": "2026-12-02"
+    "reason": "pkgutil failed: Could not unarchive /var/folders/td/609dj45d7gl546wl1mn7dsbh0000gn/T/icon-canon-mg2500-driver-k0kixor5/mnt/PrinterDriver_MG2500 series_169200.pkg (The operation couldn’t be completed. Permission denie",
+    "attempts": 9,
+    "updated": "2027-01-01"
   },
   "canon-ufrii-driver": {
     "status": "no_icon",
@@ -332,8 +326,8 @@
   "cardpresso": {
     "status": "failed",
     "reason": "sha256 mismatch (got 4b251d7c469f...)",
-    "attempts": 6,
-    "updated": "2026-12-02"
+    "attempts": 7,
+    "updated": "2027-01-01"
   },
   "chatty": {
     "status": "curated",
@@ -380,14 +374,14 @@
   "circuitjs1": {
     "status": "failed",
     "reason": "download failed: curl: (56) The requested URL returned error: 404",
-    "attempts": 4,
-    "updated": "2026-12-02"
+    "attempts": 5,
+    "updated": "2027-01-01"
   },
   "cisco-proximity": {
     "status": "failed",
     "reason": "download failed: curl: (22) The requested URL returned error: 404",
-    "attempts": 4,
-    "updated": "2026-12-02"
+    "attempts": 5,
+    "updated": "2027-01-01"
   },
   "claude-code": {
     "status": "no_icon",
@@ -406,12 +400,6 @@
     "reason": "no app/suite/pkg artifact",
     "attempts": 0,
     "updated": "2026-11-01"
-  },
-  "cloud189": {
-    "status": "failed",
-    "reason": "download failed: curl: (35) LibreSSL/3.3.6: error:1404B42E:SSL routines:ST_CONNECT:tlsv1 alert protocol version",
-    "attempts": 9,
-    "updated": "2026-12-02"
   },
   "cmpxat": {
     "status": "no_icon",
@@ -518,8 +506,8 @@
   "detexify": {
     "status": "failed",
     "reason": "download failed: curl: (22) The requested URL returned error: 404",
-    "attempts": 4,
-    "updated": "2026-12-02"
+    "attempts": 5,
+    "updated": "2027-01-01"
   },
   "developerexcuses": {
     "status": "no_icon",
@@ -548,8 +536,8 @@
   "direqual": {
     "status": "failed",
     "reason": "download failed: curl: (56) The requested URL returned error: 403",
-    "attempts": 6,
-    "updated": "2026-12-02"
+    "attempts": 7,
+    "updated": "2027-01-01"
   },
   "discretescroll": {
     "status": "no_icon",
@@ -560,8 +548,8 @@
   "disk-inventory-x": {
     "status": "failed",
     "reason": "download failed: curl: (56) The requested URL returned error: 403",
-    "attempts": 4,
-    "updated": "2026-12-02"
+    "attempts": 5,
+    "updated": "2027-01-01"
   },
   "diskspace": {
     "status": "no_icon",
@@ -578,8 +566,8 @@
   "doppler-app": {
     "status": "failed",
     "reason": "download failed: curl: (56) The requested URL returned error: 403",
-    "attempts": 4,
-    "updated": "2026-12-02"
+    "attempts": 5,
+    "updated": "2027-01-01"
   },
   "dotnet-runtime": {
     "status": "curated",
@@ -650,8 +638,8 @@
   "energia": {
     "status": "failed",
     "reason": "download failed: curl: (22) The requested URL returned error: 403",
-    "attempts": 9,
-    "updated": "2026-12-02"
+    "attempts": 10,
+    "updated": "2027-01-01"
   },
   "enttec-emu": {
     "status": "review",
@@ -776,8 +764,8 @@
   "fantasy-grounds": {
     "status": "failed",
     "reason": "download failed: curl: (56) The requested URL returned error: 404",
-    "attempts": 4,
-    "updated": "2026-12-02"
+    "attempts": 5,
+    "updated": "2027-01-01"
   },
   "filemon": {
     "status": "no_icon",
@@ -818,8 +806,8 @@
   "fmail2": {
     "status": "failed",
     "reason": "download failed: curl: (56) The requested URL returned error: 404",
-    "attempts": 4,
-    "updated": "2026-12-02"
+    "attempts": 5,
+    "updated": "2027-01-01"
   },
   "folding-at-home": {
     "status": "no_icon",
@@ -848,8 +836,8 @@
   "ftdi-vcp-driver": {
     "status": "failed",
     "reason": "download failed: curl: (56) The requested URL returned error: 403",
-    "attempts": 4,
-    "updated": "2026-12-02"
+    "attempts": 5,
+    "updated": "2027-01-01"
   },
   "fx-cast-bridge": {
     "status": "no_icon",
@@ -890,8 +878,8 @@
   "geogebra": {
     "status": "failed",
     "reason": "download failed: curl: (56) The requested URL returned error: 404",
-    "attempts": 4,
-    "updated": "2026-12-02"
+    "attempts": 5,
+    "updated": "2027-01-01"
   },
   "ghdl": {
     "status": "no_icon",

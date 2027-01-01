@@ -55112,6 +55112,32 @@
       ],
       "extractionVersion": 5,
       "diagnostics": []
+    },
+    "attachecase": {
+      "caskVersion": "5.5.6",
+      "sourceURL": "https://hibara.jp/d/attachecase/mac/556/AtcMac556-arm64.dmg",
+      "artifactSHA256": "ddbe5de6d41f51805e55be0940ce5318db73e9ca9980984e5ce2aaee942fbb02",
+      "apps": [
+        {
+          "bundleName": "AttacheCase.app",
+          "bundleIdentifier": "jp.hibara.attachecase"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "cloud189": {
+      "caskVersion": "1.1.0",
+      "sourceURL": "https://download.cloud.189.cn/file/downloadFile.action?dlt=4&dt=1&expired=1924767326361&sk=297953828&ufi=61304212366059386&zyc=60&token=cloud4&sig=n05kxir%2FQ58S5zNOZ%2FFYJr4mtNY%3D",
+      "artifactSHA256": "d109d1f996654321b86ff014f5ab8cc86ec9a144518605e9889db0ed6922c935",
+      "apps": [
+        {
+          "bundleName": "天翼云盘.app",
+          "bundleIdentifier": "21cn.cloud.dist"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     }
   }
 }
