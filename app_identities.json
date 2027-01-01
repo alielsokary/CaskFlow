@@ -55190,6 +55190,88 @@
       ],
       "extractionVersion": 5,
       "diagnostics": []
+    },
+    "recognizeme": {
+      "caskVersion": "1.9.0",
+      "sourceURL": "https://github.com/RyoShiori/RecognizeMe/releases/download/v1.9.0/RecognizeMe-1.9.0-arm64.pkg",
+      "artifactSHA256": "819df9101ea1de6b9a2564b801117fd0267f1fafc414f138c4d20402613339a7",
+      "apps": [],
+      "extractionVersion": 5,
+      "diagnostics": [
+        {
+          "artifact": "Distribution",
+          "reason": "package selection requires installed receipt verification",
+          "element": "installation-check",
+          "attributes": {
+            "script": "pm_install_check();"
+          }
+        },
+        {
+          "artifact": "Distribution",
+          "reason": "package selection requires installed receipt verification",
+          "element": "script",
+          "attributes": {}
+        },
+        {
+          "artifact": "Distribution",
+          "reason": "package selection requires installed receipt verification",
+          "element": "choice",
+          "attributes": {
+            "enabled": "false",
+            "selected": "true",
+            "start_selected": "true"
+          }
+        },
+        {
+          "artifact": "Distribution",
+          "reason": "package selection requires installed receipt verification",
+          "element": "choice",
+          "attributes": {
+            "enabled": "pm_prefpane_enabled()",
+            "start_selected": "pm_default_select_prefpane()"
+          }
+        },
+        {
+          "artifact": "Distribution",
+          "reason": "package selection requires installed receipt verification",
+          "element": "choice",
+          "attributes": {
+            "enabled": "pm_settings_app_enabled()",
+            "start_selected": "pm_default_select_settings_app()"
+          }
+        },
+        {
+          "artifact": "RecognizeMePrefPane.pkg/PackageInfo",
+          "reason": "no application payload under /Applications"
+        }
+      ],
+      "packageCandidates": [
+        {
+          "bundleName": "RecognizeMe.app",
+          "bundleIdentifier": "ryo.RecognizeMe",
+          "packageIdentifier": "ryo.RecognizeMe.pkg.app",
+          "installedPath": "/Applications/RecognizeMe.app"
+        },
+        {
+          "bundleName": "RecognizeMe Settings.app",
+          "bundleIdentifier": "ryo.RecognizeMe.settingsApp",
+          "packageIdentifier": "ryo.RecognizeMe.pkg.settingsapp",
+          "installedPath": "/Applications/RecognizeMe Settings.app"
+        }
+      ]
+    },
+    "quiver": {
+      "caskVersion": "4.4.1",
+      "sourceURL": "https://github.com/QuiverLauncher/quiver-launcher/releases/download/v4.4.1/QuiverLauncher_4.4.1_universal.dmg",
+      "artifactSHA256": "6ac527ad34723e01723b12454b28a7f5ef5eba5696be8fa6b615533760bfff9e",
+      "apps": [
+        {
+          "bundleName": "Quiver Launcher.app",
+          "bundleIdentifier": "com.quiverlauncher.app"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     }
   }
 }
