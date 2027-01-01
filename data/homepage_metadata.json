@@ -43803,6 +43803,13 @@
     "og_desc": ""
   },
   {
+    "token": "quiver",
+    "homepage": "https://quiverlauncher.com/",
+    "title": "Quiver Launcher | Recomps, Source Ports and PC Ports",
+    "meta_desc": "Quiver Launcher is a free, open-source app for finding, installing and running community-built PC ports, recompilations and recreations of classic games.",
+    "og_desc": "Quiver Launcher is a free, open-source app for finding, installing and running community-built PC ports, recompilations and recreations of classic games."
+  },
+  {
     "token": "quo",
     "homepage": "https://www.quo.com/",
     "title": "Quo (formerly OpenPhone) | Best Phone System for Startups & Small Businesses",
@@ -44215,6 +44222,13 @@
     "title": "Recents - A file launcher designed for Mac",
     "meta_desc": "Recents is a file launcher designed for Mac. It boosts productivity by putting your recent files at your fingertips.",
     "og_desc": "Recents is a file launcher designed for Mac. It boosts productivity by putting your recent files at your fingertips."
+  },
+  {
+    "token": "recognizeme",
+    "homepage": "https://github.com/RyoShiori/RecognizeMe",
+    "title": "GitHub - RyoShiori/RecognizeMe: Unlock your Mac with a glance👀 · GitHub",
+    "meta_desc": "Unlock your Mac with a glance👀. Contribute to RyoShiori/RecognizeMe development by creating an account on GitHub.",
+    "og_desc": "Unlock your Mac with a glance👀. Contribute to RyoShiori/RecognizeMe development by creating an account on GitHub."
   },
   {
     "token": "recordly",
@@ -49271,6 +49285,13 @@
     "token": "tapmap",
     "homepage": "https://tip.no/tapmap/",
     "error": "[Errno 101] Network is unreachable"
+  },
+  {
+    "token": "tart",
+    "homepage": "https://tart.run/",
+    "title": "Toolset to build, run and manage macOS and Linux VMs - Tart Virtualization",
+    "meta_desc": "Native performance. Remote storage for Virtual Machines. Many integrations including GitHub, GitLab and more.",
+    "og_desc": "Native performance. Remote storage for Virtual Machines. Many integrations including GitHub, GitLab and more."
   },
   {
     "token": "tartelet",
