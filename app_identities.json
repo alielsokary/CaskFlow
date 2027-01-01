@@ -55151,6 +55151,45 @@
       ],
       "extractionVersion": 5,
       "diagnostics": []
+    },
+    "raven-reader": {
+      "caskVersion": "2.6.1",
+      "sourceURL": "https://github.com/mrgodhani/raven-reader/releases/download/v2.6.1/raven-reader-2.6.1-arm64.dmg",
+      "artifactSHA256": "c0d00fa8a53c95135fca3aa18c0cb57fcbebcd94ad253451d38813ed49974b7e",
+      "apps": [
+        {
+          "bundleName": "Raven Reader.app",
+          "bundleIdentifier": "app.ravenreader"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "roaringapps": {
+      "caskVersion": "1.8.0",
+      "sourceURL": "https://s3.us-east-1.amazonaws.com/s3.roaringapps.com/download/RoaringApps-1.8.0.zip",
+      "artifactSHA256": "ff6134fd5ba5d55ebacb48e8bc8d56ce8da299c0e55ad1a0611bbf9b390878d7",
+      "apps": [
+        {
+          "bundleName": "RoaringApps.app",
+          "bundleIdentifier": "com.brycecameron.RoaringApps"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
+    },
+    "sonic-lineup": {
+      "caskVersion": "1.1",
+      "sourceURL": "https://github.com/sonic-visualiser/sonic-lineup/releases/download/v1.1/Sonic.Lineup-1.1.dmg",
+      "artifactSHA256": "ebf5e90dbfd6cc5c3fcdd0004830d5cb7ff8b6f05ad9c7c4cac810d7a7b48c4c",
+      "apps": [
+        {
+          "bundleName": "Sonic Lineup.app",
+          "bundleIdentifier": "org.sonicvisualiser.SonicLineup"
+        }
+      ],
+      "extractionVersion": 5,
+      "diagnostics": []
     }
   }
 }
